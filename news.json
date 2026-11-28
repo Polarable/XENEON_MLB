@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-28T20:40:36.349Z",
+ "updated": "2026-11-28T20:50:31.076Z",
  "articles": [
+  {
+   "title": "White Sox Sign Nick Martinez",
+   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
+   "date": "2026-11-28T20:44:38.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "The White Sox have signed Nick Martinez to a two-year deal worth $44MM, according to Jon Heyman of the New York Post. The contract is a straight two-year pact without any opt-outs, USA Today’s Bob Nightengale adds. Martinez is represented by the Boras Corporation."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/09/2026-08-05T195633Z_794960391_MT1USATODAY29521425_RTRMADP_3_MLB-TAMPA-BAY-RAYS-AT-COLORADO-ROCKIES-1024x682.jpg",
+   "players": [
+    [
+     "Nick Martinez",
+     607259
+    ]
+   ]
+  },
   {
    "title": "Braves Re-Sign Mauricio Dubon",
    "link": "https://www.mlbtraderumors.com/2026/11/braves-re-sign-mauricio-dubon.html",
@@ -39,7 +57,12 @@
     "Takahashi has thrown over 1,300 innings for the Lions since debuting as an 18-year-old in 2015. He has a 3.30 earned run average for his career, along with 984 strikeouts. His strikeout rate typically sits in the teens, but he peaked at 20.7% this year. Takahashi also does a good job of limiting walks and keeping the ball on the ground. His 58.5% ground ball rate this year was a career high and second-best among qualified NPB starters."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2021/04/baseball-generic-1024x683.jpg",
-   "players": []
+   "players": [
+    [
+     "Kona Takahashi",
+     678537
+    ]
+   ]
   },
   {
    "title": "Blue Jays Sign Omar Martinez To Minors Contract",
@@ -4643,6 +4666,10 @@
     [
      "Brady Singer",
      663903
+    ],
+    [
+     "Kona Takahashi",
+     678537
     ]
    ]
   },
@@ -6184,43 +6211,6 @@
     [
      "Raymond Burgos",
      670103
-    ]
-   ]
-  },
-  {
-   "title": "White Sox Designate Joey Bart, Add Two To 40-Man Roster",
-   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-dfa-joey-bart-catcher.html",
-   "date": "2026-11-17T20:22:56.000Z",
-   "teams": [
-    "CWS"
-   ],
-   "body": [
-    "2:22pm: The Sox have now formally announced Bart’s DFA. Chicago also announced that infielder William Bergolla Jr. and lefty Jaden Woods have had their contracts selected. Both are now on the 40-man roster and protected from the Rule 5 Draft (if it happens).",
-    "1:51pm: The White Sox will designate catcher Joey Bart for assignment, reports Robert Murray of FanSided. The former No. 2 overall draft pick was eligible for arbitration one final time this winter and was projected by MLBTR contributor Matt Swartz to earn $2.9MM in 2027.",
-    "Bart, 30 next month, came to the White Sox from Atlanta in a deadline deal. The Braves received righty Duncan Davitt, who’d been designated for assignment himself, in that swap. Bart suffered a fractured left hand just days after joining the South Siders, when he was plunked by a 98 mph heater from Erik Miller, his former Triple-A teammate with the Giants organization. Bart played in only three games and went hitless in nine trips to the plate. That brief stint brought his season line to.214/.305/.357 in 128 plate appearances between Pittsburgh, Atlanta and Chicago.",
-    "Draft pedigree notwithstanding, Bart doesn’t bring much to the table offensively. He had a nice run with the Pirates from 2024-25, hitting.257/.347/.398 with 17 homers in a combined 614 plate appearances, but those are the only two occasions in seven seasons where he’s produced even average offense. On the whole, Bart is a lifetime.237/.319/.368 hitter."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/joey-bart-white-sox-catcher-1024x683.jpg",
-   "players": [
-    [
-     "Joey Bart",
-     663698
-    ],
-    [
-     "William Bergolla Jr.",
-     703151
-    ],
-    [
-     "Jaden Woods",
-     692243
-    ],
-    [
-     "Duncan Davitt",
-     701474
-    ],
-    [
-     "Erik Miller",
-     669062
     ]
    ]
   },
