@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-28T16:50:33.364Z",
+ "updated": "2026-11-28T17:00:37.343Z",
  "articles": [
+  {
+   "title": "Braves Sign Tyler Mahle",
+   "link": "https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html",
+   "date": "2026-11-28T16:58:00.000Z",
+   "teams": [
+    "ATL"
+   ],
+   "body": [
+    "The Braves have re-signed right-hander Tyler Mahle, The Athletic’s Ken Rosenthal reports. The team has now officially announced the signing, specifying that Mahle has signed a two-year, $40MM deal with an even $20MM salary in each season. Mahle is represented by ISE Baseball."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/TylerMahle-1024x683.jpg",
+   "players": [
+    [
+     "Tyler Mahle",
+     641816
+    ]
+   ]
+  },
   {
    "title": "NPB’s Hanshin Tigers Close To Signing Christopher Morel",
    "link": "https://www.mlbtraderumors.com/2026/11/npbs-hanshin-tigers-close-to-signing-christopher-morel.html",
@@ -9325,39 +9343,6 @@
     [
      "Luis Severino",
      622663
-    ]
-   ]
-  },
-  {
-   "title": "Braves Exercise Options On Ronald Acuña Jr., Ozzie Albies",
-   "link": "https://www.mlbtraderumors.com/2026/10/braves-exercise-options-on-ronald-acuna-ozzie-albies.html",
-   "date": "2026-10-29T22:49:32.000Z",
-   "teams": [
-    "ATL"
-   ],
-   "body": [
-    "The Braves announced they’ve picked up their options on Ronald Acuña Jr. and Ozzie Albies. Acuña will make $17MM next season, while Albies will match this year’s $7MM salary. Those were Atlanta’s only option decisions this year.",
-    "There wasn’t much suspense with either decision. The Braves weren’t going to cut either member of their core for what would’ve amounted to $7MM in savings. Acuña’s option came with a $10MM buyout that meant he’d only have been bought out had he suffered some kind of career-altering injury. Albies’ deal didn’t have a buyout but comes with a base salary akin to what solid utility infielders (e.g. Isiah Kiner-Falefa, Willi Castro) make as free agents.",
-    "The Braves have Acuña until team control for two seasons, as there’s another $17MM option on his deal for the 2028 campaign. That one doesn’t have a buyout, so it’d be a costlier decision, but it’s still highly likely to be exercised. Acuña hit 20 homers with a.255/.345/.451 slash line in a relative down year. He’s one season removed from a monster.290/.417/.518 showing after coming back from the second ACL tear of his career.",
-    "This will be the final season of the $35MM extension that Albies signed early in his career. Atlanta has tacked on $10MM by picking up two club options along the way — a $4MM buyout on his first option was already factored into that $35MM guarantee — so he made a total of $45MM over a nine-year stretch. Albies handily outperformed those salaries, though he’s been more serviceable than great going back to the start of the 2024 season."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/10/2026-08-18T082227Z_818289889_MT1USATODAY29608497_RTRMADP_3_MLB-ARIZONA-DIAMONDBACKS-AT-ATLANTA-BRAVES-1024x683.jpg",
-   "players": [
-    [
-     "Ronald Acuña Jr.",
-     660670
-    ],
-    [
-     "Ozzie Albies",
-     645277
-    ],
-    [
-     "Isiah Kiner-Falefa",
-     643396
-    ],
-    [
-     "Willi Castro",
-     650489
     ]
    ]
   },
