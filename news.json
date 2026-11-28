@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-28T20:50:31.076Z",
+ "updated": "2026-11-28T21:00:35.709Z",
  "articles": [
+  {
+   "title": "Cardinals To Sign Griffin Canning",
+   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-to-sign-griffin-canning.html",
+   "date": "2026-11-28T20:54:17.000Z",
+   "teams": [
+    "STL"
+   ],
+   "body": [
+    "The Cardinals have agreed to a one-year contract with free agent starter Griffin Canning, ESPN’s Jeff Passan reports. Canning is represented by THE TEAM. He’ll make $3.25MM, per Mark Feinsand of MLB.com."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/GriffinCanning-2026-1024x683.jpg",
+   "players": [
+    [
+     "Griffin Canning",
+     656288
+    ]
+   ]
+  },
   {
    "title": "White Sox Sign Nick Martinez",
    "link": "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
@@ -9,13 +27,26 @@
     "CWS"
    ],
    "body": [
-    "The White Sox have signed Nick Martinez to a two-year deal worth $44MM, according to Jon Heyman of the New York Post. The contract is a straight two-year pact without any opt-outs, USA Today’s Bob Nightengale adds. Martinez is represented by the Boras Corporation."
+    "The White Sox have signed Nick Martinez to a two-year deal worth $44MM, according to Jon Heyman of the New York Post. The contract is a straight two-year pact without any opt-outs, USA Today’s Bob Nightengale adds. Martinez is represented by the Boras Corporation.",
+    "It’s the third major rotation-related move for the AL Central champs this offseason, following their three-year, $52MM deal with Dustin May and the trade that sent both Davis Martin and Luis Castillo to the Rockies. It isn’t yet known of Martinez’s deal breaks down as an even $22MM in both seasons, but at least in average annual value, his contract is almost an exact match for the $22.75MM that was owed to Castillo in the final year of his deal."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/09/2026-08-05T195633Z_794960391_MT1USATODAY29521425_RTRMADP_3_MLB-TAMPA-BAY-RAYS-AT-COLORADO-ROCKIES-1024x682.jpg",
    "players": [
     [
      "Nick Martinez",
      607259
+    ],
+    [
+     "Dustin May",
+     669160
+    ],
+    [
+     "Davis Martin",
+     663436
+    ],
+    [
+     "Luis Castillo",
+     622491
     ]
    ]
   },
