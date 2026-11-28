@@ -1,6 +1,37 @@
 {
- "updated": "2026-11-28T18:00:36.949Z",
+ "updated": "2026-11-28T18:10:39.013Z",
  "articles": [
+  {
+   "title": "Yankees, Blue Jays “Among The Finalists” For Adrian Morejon",
+   "link": "https://www.mlbtraderumors.com/2026/11/yankees-blue-jays-among-the-finalists-for-adrian-morejon.html",
+   "date": "2026-11-28T18:10:09.000Z",
+   "teams": [
+    "SD",
+    "NYY",
+    "TOR"
+   ],
+   "body": [
+    "A “d ecision [is] possible as soon as today” from Adrian Morejon, Sportsnet’s Ben Nicholson-Smith writes, as the southpaw’s “market is very strong.” The Yankees and Blue Jays are “among the finalists” for the former All-Star’s services, though it isn’t known how many other clubs might still be in the running.",
+    "The Marlins are the only other team publicly linked to Morejon, though Miami’s interest seems to be more of the due-diligence variety. The Padres figure to have some interest in bringing the star southpaw back to their pen, though most of the San Diego-related rumors this winter have been focused around the Padres’ needs for rotation help, and their pursuit of Seiya Suzuki. Interestingly, Morejon was drawing some interest from unnamed teams as a starter, though he wants to remain in a relief role.",
+    "New York and Toronto are two of the game’s biggest spenders, so their presence in the race might be why Morejon could now sign for “close to $100MM,” according to the New York Post’s Jon Heyman. MLB Trade Rumors ranked Morejon eighth on our list of the offseason’s top 50 free agents and predicted him to land a five-year, $80MM contract. Only three relievers have ever topped the $80MM threshold, with Edwin Diaz’s five-year, $102MM deal with the Mets from the 2022-23 offseason setting the standard as the highest guarantee ever given to a reliever.",
+    "[Related: The Best Fits For Adrian Morejon]"
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/AdrianMorejon-1024x683.jpg",
+   "players": [
+    [
+     "Adrian Morejon",
+     670970
+    ],
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Edwin Diaz",
+     621242
+    ]
+   ]
+  },
   {
    "title": "Braves Sign Tyler Mahle",
    "link": "https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html",
@@ -7293,10 +7324,10 @@
    "link": "https://www.mlbtraderumors.com/2026/11/kaima-taira-rumors-cubs-white-sox-padres-giants-blue-jays.html",
    "date": "2026-11-13T19:03:29.000Z",
    "teams": [
-    "SD",
+    "SF",
     "CHC",
     "CWS",
-    "SF",
+    "SD",
     "TOR"
    ],
    "body": [
