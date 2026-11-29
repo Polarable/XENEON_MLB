@@ -1,6 +1,64 @@
 {
- "updated": "2026-11-29T02:30:31.672Z",
+ "updated": "2026-11-29T02:40:33.321Z",
  "articles": [
+  {
+   "title": "Mets To Sign Leody Taveras To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-leody-taveras-to-minor-league-deal.html",
+   "date": "2026-11-29T02:34:05.000Z",
+   "teams": [
+    "NYM"
+   ],
+   "body": [
+    "Veteran outfielder Leody Taveras is joining the Mets on a minor league deal, as first reported by Mike Rodriguez of Rompiendo Sports. The pact includes an invitation to MLB Spring Training.",
+    "Taveras spent the 2026 campaign as a near-regular with the Orioles. He played all three outfield spots and also made a cameo at third base. Taveras finished with a.633 OPS in 482 plate appearances. He hit eight homers and stole 11 bases.",
+    "Baltimore added Taveras as center field depth behind Colton Cowser. The club traded for Taylor Ward to man left field. With Tyler O’Neill and Dylan Beavers also in the mix, Taveras seemed headed toward a minimal role. Instead, injuries and another Ward trade led to consistent at-bats for Taveras.",
+    "The 28-year-old Taveras would be a better fit as a fourth outfielder if he could contribute more in the field. He’s been a subpar center fielder for three straight seasons, recording -18 Defensive Runs Saved. Taveras has posted neutral numbers in the corners and is likely better suited in left or right field.",
+    "The Mets are rock-solid in the outfield, especially after big extensions for A.J. Ewing and Carson Benge this week. Juan Soto rounds out a trio that will be in the lineup on an everyday basis. Taveras’ lone competition for a bench gig is currently Nick Morabito. The Mets only have four outfielders on the 40-man roster right now. Brett Baty has experience in the outfield, though he’ll be spending plenty of time at second base. Taveras could make the big-league squad with a strong showing in the spring."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/LeodyTaveras-1024x683.jpg",
+   "players": [
+    [
+     "Leody Taveras",
+     665750
+    ],
+    [
+     "Colton Cowser",
+     681297
+    ],
+    [
+     "Taylor Ward",
+     621493
+    ],
+    [
+     "Tyler O’Neill",
+     641933
+    ],
+    [
+     "Dylan Beavers",
+     687637
+    ],
+    [
+     "A.J. Ewing",
+     805999
+    ],
+    [
+     "Carson Benge",
+     701807
+    ],
+    [
+     "Juan Soto",
+     665742
+    ],
+    [
+     "Nick Morabito",
+     703492
+    ],
+    [
+     "Brett Baty",
+     683146
+    ]
+   ]
+  },
   {
    "title": "Guardians Designate José Tena For Assignment",
    "link": "https://www.mlbtraderumors.com/2026/11/guardians-designate-jose-tena-for-assignment.html",
@@ -3139,8 +3197,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/jonathan-loaisiga-had-offers-from-mets-blue-jays.html",
    "date": "2026-11-22T18:18:50.000Z",
    "teams": [
-    "NYM",
     "NYY",
+    "NYM",
     "TOR"
    ],
    "body": [
