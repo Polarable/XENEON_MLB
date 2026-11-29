@@ -1,6 +1,42 @@
 {
- "updated": "2026-11-29T20:10:30.389Z",
+ "updated": "2026-11-29T20:20:32.869Z",
  "articles": [
+  {
+   "title": "Rockies Sign Patrick Sandoval",
+   "link": "https://www.mlbtraderumors.com/2026/11/rockies-patrick-sandoval-agree-to-three-year-deal.html",
+   "date": "2026-11-29T20:16:42.000Z",
+   "teams": [
+    "COL"
+   ],
+   "body": [
+    "November 29: The Rockies officially announced Sandoval’s signing today. To clear 40-man roster space, the team designated right-hander Jeff Criswell for assignment. Criswell threw four innings of two-run ball for the Rockies this year but mostly pitched at Triple-A Albuquerque with poor results. He also missed time for a right shoulder strain. If Criswell clears waivers, he’ll need to accept an outright assignment to Albuquerque, as he does not have three years of service time and has not been outrighted in the past. The team’s roster is now at an even 40 players.",
+    "November 25: The Rockies are in agreement with free agent starter Patrick Sandoval on a three-year, $42MM contract, reports Jeff Passan of ESPN. The veteran left-hander joins David Peterson, Davis Martin and Luis Castillo in a rotation that has been completely overhauled within the last week. Sandoval is represented by THE TEAM. Colorado will need to make two cuts to open space on the 40-man roster for tonight’s signings.",
+    "It’s a stunning deal, both because of Sandoval’s recent track record and Colorado’s history of being unable to lure free agent arms to Coors Field. Those factors are surely related, as the term and $14MM average annual value were seemingly the cost of doing business to get Sandoval to sign up for pitching at altitude."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-27T233932Z_2064337651_MT1USATODAY29937080_RTRMADP_3_MLB-CHICAGO-CUBS-AT-BOSTON-RED-SOX-1024x683.jpg",
+   "players": [
+    [
+     "Patrick Sandoval",
+     663776
+    ],
+    [
+     "Jeff Criswell",
+     676105
+    ],
+    [
+     "David Peterson",
+     656849
+    ],
+    [
+     "Davis Martin",
+     663436
+    ],
+    [
+     "Luis Castillo",
+     622491
+    ]
+   ]
+  },
   {
    "title": "Marlins Sign Gary Sánchez",
    "link": "https://www.mlbtraderumors.com/2026/11/marlins-to-sign-gary-sanchez.html",
@@ -2169,55 +2205,6 @@
     [
      "Joshua Báez",
      695491
-    ]
-   ]
-  },
-  {
-   "title": "Rockies, Patrick Sandoval Agree To Three-Year Deal",
-   "link": "https://www.mlbtraderumors.com/2026/11/rockies-patrick-sandoval-agree-to-three-year-deal.html",
-   "date": "2026-11-26T02:28:42.000Z",
-   "teams": [
-    "COL"
-   ],
-   "body": [
-    "The Rockies are in agreement with free agent starter Patrick Sandoval on a three-year, $42MM contract, reports Jeff Passan of ESPN. The veteran left-hander joins David Peterson, Davis Martin and Luis Castillo in a rotation that has been completely overhauled within the last week. Sandoval is represented by THE TEAM. Colorado will need to make two cuts to open space on the 40-man roster for tonight’s signings.",
-    "It’s a stunning deal, both because of Sandoval’s recent track record and Colorado’s history of being unable to lure free agent arms to Coors Field. Those factors are surely related, as the term and $14MM average annual value were seemingly the cost of doing business to get Sandoval to sign up for pitching at altitude.",
-    "As MLBTR’s Tim Dierkes noted when covering the Peterson signing this evening, Colorado hadn’t previously signed a free agent starter to a multi-year contract in 16 years. Even that three-year deal was to re-sign their own free agent, Jorge De La Rosa. It has been over two decades since the Rockies landed starters from outside the organization on multi-year pacts.",
-    "Last offseason, Colorado tried bargain shopping with a series of one-year contracts. They brought in Michael Lorenzen, Tomoyuki Sugano and Jose Quintana for a combined $19.1MM. Their return on that investment was 66 starts with an even 6.00 earned run average. Their rotation as a whole allowed 6.28 earned runs per nine innings. It was the worst starting staff in MLB at home and on the road. Their only real bright spot early in the year, Chase Dollander, went down to UCL surgery in June."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-27T233932Z_2064337651_MT1USATODAY29937080_RTRMADP_3_MLB-CHICAGO-CUBS-AT-BOSTON-RED-SOX-1024x683.jpg",
-   "players": [
-    [
-     "Patrick Sandoval",
-     663776
-    ],
-    [
-     "David Peterson",
-     656849
-    ],
-    [
-     "Davis Martin",
-     663436
-    ],
-    [
-     "Luis Castillo",
-     622491
-    ],
-    [
-     "Michael Lorenzen",
-     547179
-    ],
-    [
-     "Tomoyuki Sugano",
-     608372
-    ],
-    [
-     "Jose Quintana",
-     500779
-    ],
-    [
-     "Chase Dollander",
-     801403
     ]
    ]
   },
