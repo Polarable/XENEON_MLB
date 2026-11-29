@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-29T17:30:35.007Z",
+ "updated": "2026-11-29T17:40:31.837Z",
  "articles": [
+  {
+   "title": "Reds, Jimmy Herget Agree To Major League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html",
+   "date": "2026-11-29T17:33:16.000Z",
+   "teams": [
+    "CIN"
+   ],
+   "body": [
+    "The Reds have made another bullpen addition after adding Enyel De Los Santos earlier this morning. Right-hander Jimmy Herget is in agreement with the club on a major league contract, per FanSided’s Robert Murray. Herget was recently non-tendered by the Rockies. He is a client of Paragon Sports International."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/jimmy-herget-rockies-2026-1024x683.jpg",
+   "players": [
+    [
+     "Jimmy Herget",
+     623474
+    ],
+    [
+     "Enyel De Los Santos",
+     660853
+    ]
+   ]
+  },
   {
    "title": "Rangers To Sign Luke Raley",
    "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
@@ -9341,48 +9363,6 @@
     [
      "Yohel Pozo",
      650968
-    ]
-   ]
-  },
-  {
-   "title": "Reds Claim Duncan Davitt, Paxton Schultz",
-   "link": "https://www.mlbtraderumors.com/2026/11/reds-claim-duncan-davitt-paxton-schultz.html",
-   "date": "2026-11-02T20:19:49.000Z",
-   "teams": [
-    "CIN",
-    "SF",
-    "WSH"
-   ],
-   "body": [
-    "The Reds announced a pair of waiver claims Monday. Cincinnati claimed right-hander Duncan Davitt off waivers from the Giants and fellow righty Paxton Schultz off waivers from the Nationals. They’ll both go right onto the Reds’ 40-man roster, which had five vacancies as of this morning.",
-    "Davitt entered the professional ranks as an 18th-round pick of the Rays in 2022. They wound up sending him (as well as Curtis Mead and Ben Peoples) to the White Sox in 2025 in a pre-deadline trade for righty Adrian Houser. Davitt made his major league debut this past April, but he only logged two appearances before the White Sox shipped him to the Braves for catcher Joey Bart in early August. He changed hands yet again when the Giants claimed him off waivers from the Braves in early September. Between the White Sox and Giants, he combined for eight innings of eight-run, 10-hit ball and recorded five strikeouts against four walks.",
-    "The 27-year-old Davitt still has two minor league options left, which is a plus for the Reds, though he had difficulty at the lower levels in 2026. While mostly leaning on a 93 mph fastball and an 84 mph slider, he registered a 6.04 ERA with an above-average 24.0% strikeout rate and slightly below-average 9.3% walk rate. He tossed 69 1/3 Triple-A innings and 6 2/3 in Double-A ball."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/duncan-davitt-giants-1024x683.jpg",
-   "players": [
-    [
-     "Duncan Davitt",
-     701474
-    ],
-    [
-     "Paxton Schultz",
-     687606
-    ],
-    [
-     "Curtis Mead",
-     678554
-    ],
-    [
-     "Ben Peoples",
-     687239
-    ],
-    [
-     "Adrian Houser",
-     605288
-    ],
-    [
-     "Joey Bart",
-     663698
     ]
    ]
   },
