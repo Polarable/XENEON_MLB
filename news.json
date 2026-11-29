@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-29T16:00:37.304Z",
+ "updated": "2026-11-29T16:10:31.374Z",
  "articles": [
+  {
+   "title": "Reds To Sign Enyel De Los Santos",
+   "link": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-enyel-de-los-santos.html",
+   "date": "2026-11-29T16:06:49.000Z",
+   "teams": [
+    "CIN"
+   ],
+   "body": [
+    "The Reds are in agreement with righty reliever Enyel De Los Santos on a one-year, $2.6MM deal with a mutual option for 2028, according to Novato Sports. The mutual option is valued at $3.6MM. De Los Santos is represented by Octagon."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/11/USATSI_27099781-1024x683.jpg",
+   "players": [
+    [
+     "Enyel De Los Santos",
+     660853
+    ]
+   ]
+  },
   {
    "title": "Rangers To Sign Luke Raley",
    "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
@@ -27,7 +45,7 @@
     "TEX"
    ],
    "body": [
-    "The Rangers are in agreement on a contract with free agent left-hander Shota Imanaga, according to ESPN’s Jesse Rogers. The deal guarantees Imanaga over $48MM, per The Athletic’s Ken Rosenthal. Rosenthal’s colleague Patrick Mooney lists the guarantee at $51MM. Imanaga is represented by Octagon.",
+    "The Rangers are in agreement on a contract with free agent left-hander Shota Imanaga, according to ESPN’s Jesse Rogers. The deal is for three years and guarantees Imanaga over $48MM, per The Athletic’s Ken Rosenthal. Rosenthal’s colleague Patrick Mooney lists the guarantee at $51MM. Imanaga is represented by Octagon.",
     "It’s the latest move in an active offseason for free agent pitching deals. It’s also the first notable strike by the Rangers. The club is expected to run a “very similar” payroll in 2027 as they did this year. They ended 2026 at $192.8MM in cash payroll and a $218.7MM luxury tax figure, according to MLBTR’s Payroll Tracker. The projections for 2027 are $173.6MM for cash payroll and $193.1MM for luxury tax purposes. Imanaga seems in line for an average annual value over $16MM, so with his signing, the Rangers are now within a few million of last year’s payroll.",
     "It’s possible that Imanaga will replace one of the Rangers’ other starters. Jacob deGrom and Nathan Eovaldi are speculative trade candidates and could offer salary relief to accommodate the Imanaga deal and future additions. deGrom is set to earn $37MM in his age-39 season. Eovaldi is a closer match for Imanaga at $20MM. The club is also exploring trade possibilities for shortstop Corey Seager. He is guaranteed $155MM through the 2031 season."
    ],
@@ -9464,35 +9482,6 @@
     [
      "Sammy Peralta",
      671111
-    ]
-   ]
-  },
-  {
-   "title": "Reds Decline Mutual Options For Eugenio Suárez, Pierce Johnson",
-   "link": "https://www.mlbtraderumors.com/2026/10/reds-decline-mutual-options-for-eugenio-suarez-pierce-johnson.html",
-   "date": "2026-10-31T21:57:06.000Z",
-   "teams": [
-    "CIN"
-   ],
-   "body": [
-    "The Reds have declined their 2027 mutual options for third baseman Eugenio Suárez and right-hander Pierce Johnson, the team announced. Both players are now free agents, leaving the Reds with five openings on their 40-man roster.",
-    "Neither decision comes as a surprise, especially considering it has been over a decade since both a team and a player triggered a mutual option. Suárez’s $16MM option did not come with a buyout. Meanwhile, the Reds chose to pay Johnson a $1MM buyout in lieu of the $8MM they would have owed him had both sides exercised the option.",
-    "Unless the 35-year-old Suárez sticks around on a new deal, this will wrap up his second stint in Cincinnati. The right-handed slugger previously played there from 2015-21, when he put together three seasons of at least 4.0 fWAR and two with 30-plus home runs. He also earned his first of two All-Star nods during that stretch.",
-    "The Reds first moved on from Suárez when they sent him (and outfielder Jesse Winker) to the Mariners in a blockbuster trade three weeks before the 2022 season opened. He then spent two seasons with Seattle before going to Arizona for one and a half. The Diamondbacks traded him back to the Mariners ahead of the 2025 deadline. Between the D-backs and pennant-contending Mariners last year, Suárez swatted 49 homers for the second time in his career and slashed.228/.298/.526. Despite a low batting average and on-base percentage, he put up a solidly above-average wRC+ of 125."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/08/eugenio-suarez-reds-1024x683.jpg",
-   "players": [
-    [
-     "Eugenio Suárez",
-     553993
-    ],
-    [
-     "Pierce Johnson",
-     572955
-    ],
-    [
-     "Jesse Winker",
-     608385
     ]
    ]
   },
