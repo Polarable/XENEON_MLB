@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:50:33.427Z",
+ "updated": "2026-11-29T01:00:35.467Z",
  "articles": [
   {
    "title": "Reds To Sign Frankie Montas",
@@ -93,7 +93,8 @@
     "CLE"
    ],
    "body": [
-    "The Guardians announced that they have designated infielder José Tena for assignment. That’s the corresponding move to open a 40-man spot for left-hander Foster Griffin, whose signing is now official."
+    "The Guardians announced that they have designated infielder José Tena for assignment. That’s the corresponding move to open a 40-man spot for left-hander Foster Griffin, whose signing is now official.",
+    "Tena’s return to Cleveland lasted just three weeks. He was claimed off waivers from the Nationals in early November. Tena had spent his entire career with the Guardians until he was traded to Washington in 2024 as part of the package for outfielder Lane Thomas. He was bumped off the Nats’ 40-man roster at the beginning of the offseason."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/Jose_Tena_Nationals-1024x683.jpg",
    "players": [
@@ -104,6 +105,10 @@
     [
      "Foster Griffin",
      656492
+    ],
+    [
+     "Lane Thomas",
+     657041
     ]
    ]
   },
