@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-29T15:10:29.883Z",
+ "updated": "2026-11-29T15:20:36.509Z",
  "articles": [
+  {
+   "title": "Rangers To Sign Luke Raley",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
+   "date": "2026-11-29T15:12:00.000Z",
+   "teams": [
+    "TEX"
+   ],
+   "body": [
+    "The Rangers are adding outfielder/first baseman Luke Raley on a one-year deal, according to Jon Heyman of The New York Post. The financial terms are not yet known. Robert Murray of FanSided first reported that the Rangers and Raley were making progress on a deal. Raley was non-tendered by the Mariners a little over a week ago."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/08/luke-raley-seattle-mariners-1024x683.jpg",
+   "players": [
+    [
+     "Luke Raley",
+     670042
+    ]
+   ]
+  },
   {
    "title": "Rangers To Sign Shota Imanaga",
    "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-shota-imanaga.html",
@@ -7958,40 +7976,6 @@
     [
      "Jeferson Quero",
      691620
-    ]
-   ]
-  },
-  {
-   "title": "Yankees Notes: Infield, Catcher, Bullpen",
-   "link": "https://www.mlbtraderumors.com/2026/11/yankees-notes-infield-catcher-bullpen.html",
-   "date": "2026-11-12T21:35:23.000Z",
-   "teams": [
-    "TEX",
-    "NYY"
-   ],
-   "body": [
-    "The Yankees have been busy checking in on various offseason pursuits, reports Jon Heyman of The New York Post, but might also slow-play the market. Heyman says the Yankees have talked to the Rangers about Corey Seager and checked in with free agents Luis Arraez, Brandon Lowe and Carson Kelly. But broadly, Heyman frames it as possible that the Yankees play things cool in the pre-lockout period.",
-    "Heyman points out that owner Hal Steinbrenner is a big proponent of a salary cap, which isn’t surprising. Unlike his father, who was always happy to use financial might to push the Yankees ahead, the younger Steinbrenner has often expressed unease with that approach. A couple of years ago, he described the Yankees’ spending as “unsustainable.”",
-    "Per the MLBTR Payroll Tracker, the Yankees had a competitive balance tax number of $342MM in 2026. They are projected for $282MM next year, before even making any significant moves. In the ongoing collective bargaining talks, MLB has proposed a cap of $258.2MM. That would start in 2028, though it’s a loose figure, as 2027 league revenues could move the line.",
-    "It’s unlikely that a cap will actually be in place, at 2028 or any other time. The MLB Players Association is opposed to a cap and has no intention of agreeing to one. Even if they are eventually persuaded, the actual number would surely change in future proposals."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/07/corey-seager-texas-rangers-1024x683.jpg",
-   "players": [
-    [
-     "Corey Seager",
-     608369
-    ],
-    [
-     "Luis Arraez",
-     650333
-    ],
-    [
-     "Brandon Lowe",
-     664040
-    ],
-    [
-     "Carson Kelly",
-     608348
     ]
    ]
   },
