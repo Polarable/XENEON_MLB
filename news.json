@@ -1,21 +1,29 @@
 {
- "updated": "2026-11-29T22:44:09.850Z",
+ "updated": "2026-11-29T22:50:32.906Z",
  "articles": [
   {
    "title": "Yankees To Sign Luis Arraez",
    "link": "https://www.mlbtraderumors.com/2026/11/yankees-to-sign-luis-arraez.html",
    "date": "2026-11-29T21:53:11.000Z",
    "teams": [
-    "NYY"
+    "NYY",
+    "PHI",
+    "TEX"
    ],
    "body": [
-    "The Yankees have signed second baseman Luis Arraez to a three-year, $45MM deal, MLB.com’s Mark Feinsand reports. No corresponding move will be required, as the Yankees have an open spot on their 40-man roster. Arraez is represented by EVOLV Sports Management."
+    "The Yankees have made their first major lineup addition of the winter, as second baseman Luis Arraez has agreed to a three-year, $45MM deal. Arraez will earn an even $15MM in each season, and the contract doesn’t include any opt-out provisions or options years. No corresponding move will be required, as the Yankees have an open spot on their 40-man roster. Arraez is represented by EVOLV Sports Management.",
+    "New York was the only team publicly linked to Arraez (who is entering his age-30 season) until earlier today, when Feinsand wrote that the Rangers, Padres, and Phillies were all “in the mix” for the three-time batting champion’s services. Nightengale reports that the Blue Jays, Phillies, and Rangers were the finalists on Arraez, though Toronto’s interest might have waned after Jazz Chisholm Jr. was signed.",
+    "Both the Padres and Phillies have employed Arraez before, with the Phils just acquiring Arraez from the Giants at last summer’s trade deadline. Arraez didn’t hit particularly well in Philadelphia, but his strong work prior to the trade left him with a overall slash line of.310/.345/.419 over 655 plate appearances, with six home runs and a 10-for-11 record in stealing bases."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/luis-arraez-phillies-2026-1024x683.jpg",
    "players": [
     [
      "Luis Arraez",
      650333
+    ],
+    [
+     "Jazz Chisholm Jr.",
+     665862
     ]
    ]
   },
@@ -8182,27 +8190,6 @@
     [
      "Tanner Bibee",
      676440
-    ]
-   ]
-  },
-  {
-   "title": "Latest On Randy Arozarena’s Market",
-   "link": "https://www.mlbtraderumors.com/2026/11/latest-on-randy-arozarenas-market.html",
-   "date": "2026-11-12T03:59:39.000Z",
-   "teams": [
-    "PHI",
-    "BOS",
-    "SEA"
-   ],
-   "body": [
-    "Randy Arozarena is one of the top bats available in a weak free agent hitting market. The incumbent Mariners issued a qualifying offer but are expected to move on, content to receive the compensatory pick after the first round when he inevitably signs for at least $50MM with another club. The Seattle Times has reported that the Cuban-born Arozarena may prefer to move back to the East Coast, where he spent four and a half seasons in Tampa Bay before the 2024 deadline trade to Seattle.",
-    "The Phillies have reportedly shown some interest as they scour the top of the outfield market. At the same time, Philadelphia president of baseball operations Dave Dombrowski expressed some trepidation about adding another big contract to one of the older rosters in the league. Arozarena is entering his age-32 season and will cost a signing club draft compensation once he officially declines the QO. Philadelphia, as luxury tax payors, would be subject to the highest penalties: their second- and fifth-highest picks in 2027, plus $1MM from their international amateur bonus pool."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/10/randy-arozarena-pose-1024x683.jpg",
-   "players": [
-    [
-     "Randy Arozarena",
-     668227
     ]
    ]
   },
