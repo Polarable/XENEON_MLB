@@ -1,37 +1,87 @@
 {
- "updated": "2026-11-30T20:20:41.070Z",
+ "updated": "2026-11-30T20:30:36.360Z",
  "articles": [
   {
-   "title": "Rangers Sign Luke Raley",
-   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
-   "date": "2026-11-30T20:16:00.000Z",
+   "title": "White Sox Designate Rikuu Nishida For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-designate-rikuu-nishida-for-assignment.html",
+   "date": "2026-11-30T20:25:59.000Z",
    "teams": [
-    "TEX"
+    "CWS"
    ],
    "body": [
-    "November 30: The Rangers have officially announced the Raley signing.",
-    "November 29: The Rangers are adding outfielder/first baseman Luke Raley on a one-year deal. Raley, who was recently non-tendered by the Mariners, will be guaranteed around $2MM. The deal is pending a physical.",
-    "The 32-year-old Raley is a power hitter who strikes out often and plays passable defense at a few different spots. He debuted with the Dodgers in 2021 and has since spent time with the Rays (2022-23) and Mariners (2024-26). In 1,511 career plate appearances, Raley has a line of.230/.313/.428 with 63 home runs and a 113 wRC+, indicating he’s been 13% better than the average hitter.",
-    "The downsides to that profile are what you might expect. Raley has struck out 31% of the time in his career while only walking at a 6.5% clip. He does plenty of damage on contact, as evidenced by his.197 isolated power and 43.7% hard-hit rate, both of which are above average. However, he does not make enough contact to fully capitalize on those tools.",
-    "Raley’s offensive peak came in the 2023-24 seasons. Across those two years, he batted.246/.326/.476 with a 129 wRC+ and 41 home runs. Raley had an ISO of.230 in that time span, which ranked 26th out of 230 hitters with at least 700 plate appearances. He split time between the outfield and first base, earning passable grades all around, and combined for 4.7 fWAR in those two seasons."
+    "The White Sox announced that they have designated outfielder Rikuu Nishida for assignment. With their signings of right-hander Nick Martinez and outfielder Tyrone Taylor becoming official today, they need to open one spot on the 40-man roster."
    ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/08/luke-raley-seattle-mariners-1024x683.jpg",
+   "image": "https://cdn.mlbtraderumors.com/files/2026/05/RikuuNishida-spring-1024x751.jpg",
    "players": [
     [
-     "Luke Raley",
-     670042
+     "Rikuu Nishida",
+     807747
+    ],
+    [
+     "Nick Martinez",
+     607259
+    ],
+    [
+     "Tyrone Taylor",
+     621438
     ]
    ]
   },
   {
-   "title": "Twins, Steven Okert Nearing Deal",
+   "title": "White Sox To Sign Tyrone Taylor",
+   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html",
+   "date": "2026-11-30T20:24:44.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "November 30: The Taylor signing has now been officially announced by the White Sox.",
+    "November 24: The White Sox and free agent outfielder Tyrone Taylor have reportedly agreed to a contract worth $17MM over two years. Taylor is represented by THE·TEAM. The Sox have an open 40-man spot at the moment and therefore won’t need a corresponding move to make this deal official.",
+    "Taylor, 33 in January, has a long track record as a strong defender. In over 4,000 innings on the grass, including time in all three slots, he has been credited with 42 Defensive Runs Saved, 22 Outs Above Average and a mark of 24 from Fielding Run Value. Isolating his work up the middle, it’s over 2,000 innings in center with 17 DRS, 10 OAA and 15 FRV.",
+    "Offensively, his résumé is more mixed. He had some good years with the Brewers early on. Through the end of the 2022 season, he had stepped to the plate 729 times and produced a.241/.303/.453 line. That led to a 106 wRC+, indicating he was 6% above league average at the plate overall. His performance dipped in 2023 and he got flipped to the Mets, which didn’t help. From 2023 to 2025, he hit a combined.235/.284/.384 for an 84 wRC+."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Tyrone_Taylor_Cubs-copy-1024x668.jpg",
+   "players": [
+    [
+     "Tyrone Taylor",
+     621438
+    ]
+   ]
+  },
+  {
+   "title": "Mets To Sign Joel Payamps",
+   "link": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-joel-payamps.html",
+   "date": "2026-11-30T20:22:39.000Z",
+   "teams": [
+    "NYM"
+   ],
+   "body": [
+    "The Mets have signed Joel Payamps, according to Jon Heyman of the New York Post. It appears to be a minor league deal. The veteran right-hander will earn $2.5MM if he makes New York’s roster, plus additional incentive bonus money is available.",
+    "Payamps tossed only 7 2/3 big league innings in 2026, his lowest total since he threw only seven innings total over his first two MLB seasons with the Diamondbacks in 2019-20. The Braves signed Payamps to a one-year, $2.25MM deal last November, but he struggled to an 8.22 ERA in his 7 2/3 frames and was designated for assignment and outrighted in May. His performance stabilized to the tune of a 3.89 ERA, 28.3% strikeout rate, and 10.2% walk rate over 39 1/3 innings with Triple-A Gwinnett, but the Braves didn’t select his contract again, and the righty became a minor league free agent at season’s end.",
+    "There’s technically a bit of crossover between Payamps and Mets president of baseball operations David Stearns, as Stearns was still working in an advisory role with the Brewers when Milwaukee acquired Payamps from the A’s as part of the three-team trade between the Brewers, Athletics, and Braves in December 2022. That deal has gained legendary status in Milwaukee since William Contreras was acquired, but Payamps himself became a valuable member of the Crew’s roster in his first two years with the club."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/JoelPayamps-2026Braves-1024x683.jpg",
+   "players": [
+    [
+     "Joel Payamps",
+     606303
+    ],
+    [
+     "William Contreras",
+     661388
+    ]
+   ]
+  },
+  {
+   "title": "Twins, Steven Okert Agree To Deal",
    "link": "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
-   "date": "2026-11-30T20:12:23.000Z",
+   "date": "2026-11-30T20:19:23.000Z",
    "teams": [
     "MIN"
    ],
    "body": [
-    "The Twins are closing in on an agreement with free agent left-hander Steven Okert, reports Will Sammon of The Athletic.",
+    "2:19 pm: The deal is in place, reports Jon Heyman of the New York Post. It’s a one-year pact with a club option for 2028, per Jeff Passan of ESPN. Heyman adds that it’s a $7MM guarantee.",
+    "2:12 pm: The Twins are closing in on an agreement with free agent left-hander Steven Okert, reports Will Sammon of The Athletic.",
     "Okert is one of the top remaining southpaw relievers available with Adrian Morejon (Blue Jays) and Alex Vesia (Mets) coming off the board over the weekend. If the sides can iron out a deal, the lefty will be the latest addition for the Twins as part of a remarkably active offseason.",
     "Minnesota bolstered its rotation with Sonny Gray and rounded out its bench with Edmundo Sosa. The club also brought in Kevin Ginkel to strengthen the bullpen. Just today, the Twins inked Taj Bradley to a five-year extension. The former top prospect swap of Royce Lewis and Bobby Miller with the Dodgers barely cracks the top five as far as interesting offseason moves."
    ],
@@ -72,6 +122,28 @@
     [
      "Bobby Miller",
      676272
+    ]
+   ]
+  },
+  {
+   "title": "Rangers Sign Luke Raley",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
+   "date": "2026-11-30T20:16:00.000Z",
+   "teams": [
+    "TEX"
+   ],
+   "body": [
+    "November 30: The Rangers have officially announced the Raley signing.",
+    "November 29: The Rangers are adding outfielder/first baseman Luke Raley on a one-year deal. Raley, who was recently non-tendered by the Mariners, will be guaranteed around $2MM. The deal is pending a physical.",
+    "The 32-year-old Raley is a power hitter who strikes out often and plays passable defense at a few different spots. He debuted with the Dodgers in 2021 and has since spent time with the Rays (2022-23) and Mariners (2024-26). In 1,511 career plate appearances, Raley has a line of.230/.313/.428 with 63 home runs and a 113 wRC+, indicating he’s been 13% better than the average hitter.",
+    "The downsides to that profile are what you might expect. Raley has struck out 31% of the time in his career while only walking at a 6.5% clip. He does plenty of damage on contact, as evidenced by his.197 isolated power and 43.7% hard-hit rate, both of which are above average. However, he does not make enough contact to fully capitalize on those tools.",
+    "Raley’s offensive peak came in the 2023-24 seasons. Across those two years, he batted.246/.326/.476 with a 129 wRC+ and 41 home runs. Raley had an ISO of.230 in that time span, which ranked 26th out of 230 hitters with at least 700 plate appearances. He split time between the outfield and first base, earning passable grades all around, and combined for 4.7 fWAR in those two seasons."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/08/luke-raley-seattle-mariners-1024x683.jpg",
+   "players": [
+    [
+     "Luke Raley",
+     670042
     ]
    ]
   },
@@ -3967,35 +4039,6 @@
    ]
   },
   {
-   "title": "White Sox To Sign Tyrone Taylor",
-   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html",
-   "date": "2026-11-24T23:25:44.000Z",
-   "teams": [
-    "CWS"
-   ],
-   "body": [
-    "The White Sox and free agent outfielder Tyrone Taylor have reportedly agreed to a contract worth $17MM over two years. Taylor is represented by THE·TEAM. The Sox have an open 40-man spot at the moment and therefore won’t need a corresponding move to make this deal official.",
-    "Taylor, 33 in January, has a long track record as a strong defender. In over 4,000 innings on the grass, including time in all three slots, he has been credited with 42 Defensive Runs Saved, 22 Outs Above Average and a mark of 24 from Fielding Run Value. Isolating his work up the middle, it’s over 2,000 innings in center with 17 DRS, 10 OAA and 15 FRV.",
-    "Offensively, his résumé is more mixed. He had some good years with the Brewers early on. Through the end of the 2022 season, he had stepped to the plate 729 times and produced a.241/.303/.453 line. That led to a 106 wRC+, indicating he was 6% above league average at the plate overall. His performance dipped in 2023 and he got flipped to the Mets, which didn’t help. From 2023 to 2025, he hit a combined.235/.284/.384 for an 84 wRC+.",
-    "His stock was down going into 2026 but the Mets tendered him an arbitration contract, agreeing to a $3.8MM salary for this year. That turned out to be a good decision as Taylor had a strong bounceback campaign. The Mets as a whole were not performing well and went into seller mode at the deadline. They flipped Taylor and Clay Holmes to the Cubs for prospect Jefferson Rojas. The Mets and Cubs mostly used Taylor in a part-time role, as he only got 241 plate appearances on the year, but he hit.279/.325/.502 in those for a 127 wRC+."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Tyrone_Taylor_Cubs-copy-1024x668.jpg",
-   "players": [
-    [
-     "Tyrone Taylor",
-     621438
-    ],
-    [
-     "Clay Holmes",
-     605280
-    ],
-    [
-     "Jefferson Rojas",
-     800473
-    ]
-   ]
-  },
-  {
    "title": "Multiple Teams Showing Interest In Tyler Austin",
    "link": "https://www.mlbtraderumors.com/2026/11/multiple-teams-showing-interest-in-tyler-austin.html",
    "date": "2026-11-24T22:38:10.000Z",
@@ -4038,26 +4081,6 @@
     [
      "Bryan Abreu",
      650556
-    ]
-   ]
-  },
-  {
-   "title": "Mets, Eddys Leonard Agree To Minor League Deal",
-   "link": "https://www.mlbtraderumors.com/2026/11/mets-sign-infielder-eddys-leonard.html",
-   "date": "2026-11-24T21:21:08.000Z",
-   "teams": [
-    "NYM"
-   ],
-   "body": [
-    "The Mets and infielder Eddys Leonard are in agreement on a minor league deal with an invitation to major league spring training, reports Will Sammon of The Athletic.",
-    "Leonard, 26, made his big league debut with the Giants this past season. He only tallied eight plate appearances, but that was enough time for him to get on the board with the first two knocks of his major league career: a single and a double. Leonard spent the remainder of the season in Triple-A between the Giants and Brewers organizations, where he combined to bat.261/.342/.469 while playing six different positions (all four infield spots and both outfield corners). While Leonard has primarily been a shortstop in the minors, he has 800 innings of experience at the hot corner and more than 1300 at second base.",
-    "This past season’s Triple-A numbers from Leonard are pretty closely aligned with his career marks. The righty-swinging utilityman has played in parts of four Triple-A seasons and logged a.259/.329/.461 batting line. He’s fanned at just over a 19% clip over the past two seasons (904 plate appearances) and walked at an 8.3% rate."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/eddys-leonard-1024x683.jpg",
-   "players": [
-    [
-     "Eddys Leonard",
-     678760
     ]
    ]
   },
@@ -6455,31 +6478,6 @@
     [
      "Tyler O’Neill",
      641933
-    ]
-   ]
-  },
-  {
-   "title": "White Sox Designate Jordan Leasure For Assignment",
-   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-designate-jordan-leasure-for-assignment.html",
-   "date": "2026-11-18T23:00:02.000Z",
-   "teams": [
-    "CWS"
-   ],
-   "body": [
-    "The White Sox officially announced their signing of right-hander Dustin May. Fellow righty Jordan Leasure has been designated for assignment as the corresponding 40-man roster move. Leasure is expected to miss 2027 while recovering from surgery.",
-    "Leasure, now 28, seemed to have a breakout year in 2025. He gave the Sox 64 1/3 innings, allowing 3.92 earned runs per nine. His 11.2% walk rate was to the high side but he offset that by punching out 30.1% of batters faced. He was able to push into a leverage role with the rebuilding club, earning 14 holds and seven saves.",
-    "2026 was much more of a challenge for him. He got out to a rough start, getting optioned to the minors in May. He was recalled a couple of weeks later but then landed on the injured list with a flexor strain. He underwent surgery in August to repair a tear in his ulnar collateral ligament. The Sox announced that he was expected to be ready by spring training 2028, suggesting he would miss the entire 2027 campaign. He finished 2026 with a 6.27 ERA in 18 2/3 innings.",
-    "Leasure’s service time count is just under three years. He was going to qualify for arbitration as a Super Two player. MLBTR contributor Matt Swartz projected him for a $1MM salary next year. Friday is the non-tender deadline and it’s possible the Sox weren’t planning to tender him a contract."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/08/2026-05-06T050258Z_1218210356_MT1USATODAY28888809_RTRMADP_3_MLB-LOS-ANGELES-ANGELS-AT-CHICAGO-WHITE-SOX-1024x683.jpg",
-   "players": [
-    [
-     "Jordan Leasure",
-     673929
-    ],
-    [
-     "Dustin May",
-     669160
     ]
    ]
   },
