@@ -1,6 +1,61 @@
 {
- "updated": "2026-11-30T18:50:39.005Z",
+ "updated": "2026-11-30T19:00:42.762Z",
  "articles": [
+  {
+   "title": "Rays, Drew Rasmussen Agree To Three-Year Extension",
+   "link": "https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html",
+   "date": "2026-11-30T18:56:54.000Z",
+   "teams": [
+    "TB"
+   ],
+   "body": [
+    "The Rays and right-hander Drew Rasmussen have agreed to a three-year, $60MM extension, reports Jeff Passan of ESPN."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-10-24T235704Z_659493659_MT1USATODAY30178141_RTRMADP_3_MLB-WORLD-SERIES-TAMPA-BAY-RAYS-AT-MILWAUKEE-BREWERS-1024x682.jpg",
+   "players": [
+    [
+     "Drew Rasmussen",
+     656876
+    ]
+   ]
+  },
+  {
+   "title": "Angels Outright Brett Kerry",
+   "link": "https://www.mlbtraderumors.com/2026/11/angels-outright-brett-kerry.html",
+   "date": "2026-11-30T18:54:22.000Z",
+   "teams": [
+    "LAA"
+   ],
+   "body": [
+    "The Angels announced that right-hander Brett Kerry has been outrighted to Triple-A Salt Lake. There wasn’t any previous reporting about Kerry being designated for assignment. It seems the Halos quietly put him on waivers and he cleared. Their 40-man roster count drops to 39."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Brett_Kerry_Angels-1024x683.jpg",
+   "players": [
+    [
+     "Brett Kerry",
+     695049
+    ]
+   ]
+  },
+  {
+   "title": "Rangers Claim Hayden Harris",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-claim-hayden-harris-waivers-rockies.html",
+   "date": "2026-11-30T18:53:54.000Z",
+   "teams": [
+    "COL",
+    "TEX"
+   ],
+   "body": [
+    "The Rangers claimed left-handed reliever Hayden Harris off waivers from the Rockies today, per announcements from both clubs. Colorado had claimed Harris off waivers from Atlanta back in September but needed to open a 40-man spot after bringing in nearly an entire rotation’s worth of new arms over the past week-plus."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/09/hayden-harris-braves-1024x683.jpg",
+   "players": [
+    [
+     "Hayden Harris",
+     802686
+    ]
+   ]
+  },
   {
    "title": "Athletics Claim Robert Stock",
    "link": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html",
@@ -10,7 +65,7 @@
     "NYM"
    ],
    "body": [
-    "The Athletics announced that they have claimed right-hander Robert Stock off waivers from the Mets. Left-hander Joe Rock has been designated for assignment as the corresponding move. It hadn’t been reported that the Mets had cut Stock from their roster but they evidently tried to quietly pass him through waivers."
+    "The Athletics announced that they have claimed right-hander Robert Stock off waivers from the Mets. Left-hander Joe Rock has been designated for assignment as the corresponding move. It hadn’t been reported that the Mets had cut Stock from their roster but they evidently tried to quietly pass him through waivers. This opens up a 40-man spot for the Mets, though that should be filled back up again once their agreement with left-hander Alex Vesia becomes official."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/RobertStock-Mets2026-1024x683.jpg",
    "players": [
@@ -21,6 +76,10 @@
     [
      "Joe Rock",
      697812
+    ],
+    [
+     "Alex Vesia",
+     681911
     ]
    ]
   },
@@ -7498,25 +7557,6 @@
    ]
   },
   {
-   "title": "Rangers Receiving Trade Interest In MacKenzie Gore",
-   "link": "https://www.mlbtraderumors.com/2026/11/rangers-receiving-trade-interest-in-mackenzie-gore.html",
-   "date": "2026-11-17T19:10:18.000Z",
-   "teams": [
-    "TEX"
-   ],
-   "body": [
-    "According to The Athletic’s Ken Rosenthal and Will Sammon, multiple teams have expressed interest in trading for Rangers starting pitcher MacKenzie Gore. That’s not particularly surprising. MLBTR ranked him at No. 17 on our list of the Top 40 Trade Candidates of the offseason. The left-hander has been a durable mid-rotation starter for the last four years, pitching to a 4.26 ERA and 4.04 SIERA in 123 starts. He is entering his final year of arbitration eligibility, and MLBTR contributor Matt Swartz projects him to earn $8.7MM, significantly less than a similar pitcher would command in free agency.",
-    "Gore also drew trade interest ahead of this year’s deadline. Although the Rangers ultimately chose to keep him in August, they might be more motivated to sell over the winter. President of baseball operations Chris Young has already said he needs to “reshuffle” his cards and that he will be “open-minded to any way” he can improve his team’s roster. He probably also needs to shed some salary if he wants to make any meaningful additions. He recently said his club’s payroll next year will be “very similar” to what it was in 2026. Per the MLBTR Payroll Tracker, the Rangers ran an LRD payroll just under $193MM this past season, and currently, they’re projected for a $175MM tab in 2027. That’s not a lot of room to work with."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-23T005807Z_1556631197_MT1USATODAY29889393_RTRMADP_3_MLB-NEW-YORK-METS-AT-TEXAS-RANGERS-1024x683.jpg",
-   "players": [
-    [
-     "MacKenzie Gore",
-     669022
-    ]
-   ]
-  },
-  {
    "title": "Astros Place Joey Loperfido On Outright Waivers",
    "link": "https://www.mlbtraderumors.com/2026/11/astros-outright-joey-loperfido.html",
    "date": "2026-11-17T18:27:08.000Z",
@@ -9285,63 +9325,6 @@
    "players": []
   },
   {
-   "title": "MLBTR Podcast: Offseason Preview",
-   "link": "https://www.mlbtraderumors.com/2026/11/mlbtr-podcast-offseason-preview.html",
-   "date": "2026-11-05T05:59:41.000Z",
-   "teams": [
-    "TB",
-    "BAL",
-    "MIL",
-    "SF",
-    "TEX"
-   ],
-   "body": [
-    "The latest episode of the MLB Trade Rumors Podcast is now live on Spotify, Apple Podcasts, and wherever you get your podcasts! Make sure you subscribe as well! You can also use the player at this link to listen, if you don’t use Spotify or Apple for podcasts.",
-    "This week, host Darragh McDonald is joined by Steve Adams and Anthony Franco of MLB Trade Rumors to discuss…",
-    "The Brewers winning the World Series (2:35) The Rays going into the offseason after winning the American League pennant (recorded prior to Erik Neader’s comments on Drew Rasmussen) (14:40) MLBTR’s list of the Top 50 Free Agents for the offseason (25:25) Jazz Chisholm Jr. (30:35) MLBTR’s list of the Top 40 Trade Candidates for the offseason (37:45) The Rangers potentially being active on the trade market (39:30) The Orioles potentially being active on the trade market (45:25) Rafael Devers of the Giants being a trade candidate (51:45) Tarik Skubal (57:40) Jake Bauers (1:16:00) Ryan Jeffers (1:28:25) Alex Vesia and Evan Phillips (1:41:30) Tyler Mahle (1:49:05) Check out our past episodes!",
-    "Angels’ Leadership In Flux, The Yankees Keep Boone And Cashman, And The Giants And Cardinals Offseasons – listen here Brewers vs. Rays, Dodgers and Guardians Post-Mortem, And The A’s New Front Office Boss – listen here Playoff Storylines And The State Of The White Sox, Yankees, Padres, And Braves – listen here The podcast intro and outro song “So Long” is provided courtesy of the band Showoff. Check out their Facebook page here!"
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/08/TarikSkubal-2-1024x683.jpg",
-   "players": [
-    [
-     "Drew Rasmussen",
-     656876
-    ],
-    [
-     "Jazz Chisholm Jr.",
-     665862
-    ],
-    [
-     "Rafael Devers",
-     646240
-    ],
-    [
-     "Tarik Skubal",
-     669373
-    ],
-    [
-     "Jake Bauers",
-     641343
-    ],
-    [
-     "Ryan Jeffers",
-     680777
-    ],
-    [
-     "Alex Vesia",
-     681911
-    ],
-    [
-     "Evan Phillips",
-     623465
-    ],
-    [
-     "Tyler Mahle",
-     641816
-    ]
-   ]
-  },
-  {
    "title": "Marlins Open To Corner Infield/Outfield Addition",
    "link": "https://www.mlbtraderumors.com/2026/11/marlins-open-to-corner-infield-outfield-addition.html",
    "date": "2026-11-05T05:48:03.000Z",
@@ -9582,90 +9565,6 @@
     [
      "Sammy Peralta",
      671111
-    ]
-   ]
-  },
-  {
-   "title": "Offseason Outlook: Los Angeles Angels",
-   "link": "https://www.mlbtraderumors.com/2026/10/offseason-outlook-los-angeles-angels-12.html",
-   "date": "2026-10-31T14:27:22.000Z",
-   "teams": [
-    "LAA"
-   ],
-   "body": [
-    "The Angels, amazingly, just had their first 100-loss season. That’s a low point for the franchise but there is optimism about the future because the 2027 club will have a new owner, a new front office leader and a new manager.",
-    "Mike Trout, OF: $141.8MM through 2030 Yusei Kikuchi, LHP: $21MM through 2027 Option Decisions",
-    "Robert Stephenson, RHP: $2.5MM club option was declined Additional Commitments",
-    "Anthony Rendon still owed $30.4MM in deferred salary 2027 financial commitments: $64.05MM Total future commitments: $193.2MM",
-    "Arbitration-Eligible Players (service time in parentheses; projected salaries courtesy of MLBTR contributor Matt Swartz)",
-    "Reid Detmers (4.159): $7.5MM Jose Siri (4.150): $2.3MM Josh Lowe (4.075): $3.6MM Tyler Heineman (4.066): $1.5MM Tayler Saucedo (4.043): $1.5MM Zach Neto (3.170): $9.8MM Grayson Rodriguez (3.129): $2.1MM Ben Joyce (3.075): $1.1MM Nolan Schanuel (3.045): $3MM Oswald Peraza (3.014): $1.4MM Sam Bachman (2.149): $1.1MM Non-tender candidates: Siri, Lowe, Heineman, Rodriguez, Peraza, Bachman",
-    "Anthony Rendon, Travis d’Arnaud, Yoán Moncada, Adam Frazier, Robert Stephenson It’s no secret that things haven’t been going well for the Angels lately. They haven’t made the postseason since 2014. They haven’t had a winning record since 2015. Despite that long run of poor results, they have resisted rebuilding and prioritized short-term contention."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/09/2026-09-06T170044Z_1263323004_MT1USATODAY29756691_RTRMADP_3_MLB-LOS-ANGELES-ANGELS-AT-PITTSBURGH-PIRATES-1024x702.jpg",
-   "players": [
-    [
-     "Mike Trout",
-     545361
-    ],
-    [
-     "Yusei Kikuchi",
-     579328
-    ],
-    [
-     "Robert Stephenson",
-     596112
-    ],
-    [
-     "Reid Detmers",
-     672282
-    ],
-    [
-     "Jose Siri",
-     642350
-    ],
-    [
-     "Josh Lowe",
-     666139
-    ],
-    [
-     "Tyler Heineman",
-     623168
-    ],
-    [
-     "Tayler Saucedo",
-     642048
-    ],
-    [
-     "Zach Neto",
-     687263
-    ],
-    [
-     "Grayson Rodriguez",
-     680570
-    ],
-    [
-     "Ben Joyce",
-     690829
-    ],
-    [
-     "Nolan Schanuel",
-     694384
-    ],
-    [
-     "Oswald Peraza",
-     672724
-    ],
-    [
-     "Sam Bachman",
-     696147
-    ],
-    [
-     "Yoán Moncada",
-     660162
-    ],
-    [
-     "Adam Frazier",
-     624428
     ]
    ]
   }
