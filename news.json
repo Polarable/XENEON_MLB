@@ -1,29 +1,82 @@
 {
- "updated": "2026-11-30T18:40:31.564Z",
+ "updated": "2026-11-30T18:50:39.005Z",
  "articles": [
   {
-   "title": "Braves To Claim José Tena",
-   "link": "https://www.mlbtraderumors.com/2026/11/braves-to-claim-jose-tena.html",
-   "date": "2026-11-30T18:34:03.000Z",
+   "title": "Athletics Claim Robert Stock",
+   "link": "https://www.mlbtraderumors.com/2026/11/athletics-claim-robert-stock.html",
+   "date": "2026-11-30T18:48:21.000Z",
    "teams": [
-    "ATL",
-    "CLE"
+    "ATH",
+    "NYM"
    ],
    "body": [
-    "The Braves have claimed infielder José Tena off waivers from the Guardians, reports Francys Romero of BeisbolFR. Cleveland designated him for assignment two days ago. Atlanta hasn’t yet officially announced the claim. They have a full 40-man roster and will need to make a corresponding move."
+    "The Athletics announced that they have claimed right-hander Robert Stock off waivers from the Mets. Left-hander Joe Rock has been designated for assignment as the corresponding move. It hadn’t been reported that the Mets had cut Stock from their roster but they evidently tried to quietly pass him through waivers."
    ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Jose_Tena_Nationals-1024x683.jpg",
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/RobertStock-Mets2026-1024x683.jpg",
    "players": [
     [
-     "José Tena",
-     677588
+     "Robert Stock",
+     476594
+    ],
+    [
+     "Joe Rock",
+     697812
+    ]
+   ]
+  },
+  {
+   "title": "Pirates To Sign Connor Wong",
+   "link": "https://www.mlbtraderumors.com/2026/11/pirates-to-sign-connor-wong.html",
+   "date": "2026-11-30T18:45:28.000Z",
+   "teams": [
+    "PIT"
+   ],
+   "body": [
+    "The Pirates are signing catcher Connor Wong to a major league deal, per Colin Beazley of the Pittsburgh Post-Gazette. Wong was recently non-tendered by the Red Sox."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/11/connor-wong-red-sox-1024x717.jpg",
+   "players": [
+    [
+     "Connor Wong",
+     657136
+    ]
+   ]
+  },
+  {
+   "title": "Pirates To Sign JP Sears",
+   "link": "https://www.mlbtraderumors.com/2026/11/pirates-sign-jp-sears.html",
+   "date": "2026-11-30T18:40:21.000Z",
+   "teams": [
+    "PIT"
+   ],
+   "body": [
+    "The Pirates and left-hander JP Sears are in agreement on a contract, reports Ken Rosenthal of The Athletic. It’s a big league deal and is still pending a physical, Alex Stumpf further reports. Sears, a client of Pro Edge Sports Management, was non-tendered by San Diego earlier this month.",
+    "Sears has pitched in five big league seasons, most recently with the Padres. The 30-year-old southpaw was originally drafted by the Yankees and made his big league debut with them, but he went to the A’s in 2022’s Frankie Montas / Lou Trivino swap and, after two-plus seasons in the Athletics’ rotation, was traded to the Padres as part of 2025’s Mason Miller blockbuster."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/jp-sears-pitcher-1024x703.jpg",
+   "players": [
+    [
+     "JP Sears",
+     676664
+    ],
+    [
+     "Frankie Montas",
+     593423
+    ],
+    [
+     "Lou Trivino",
+     642152
+    ],
+    [
+     "Mason Miller",
+     695243
     ]
    ]
   },
   {
    "title": "Reds To Sign Cole Sulser To Major League Contract",
    "link": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-cole-sulser-to-major-league-contract.html",
-   "date": "2026-11-30T18:25:17.000Z",
+   "date": "2026-11-30T18:40:17.000Z",
    "teams": [
     "CIN"
    ],
@@ -49,6 +102,25 @@
     [
      "Frankie Montas",
      593423
+    ]
+   ]
+  },
+  {
+   "title": "Braves To Claim José Tena",
+   "link": "https://www.mlbtraderumors.com/2026/11/braves-to-claim-jose-tena.html",
+   "date": "2026-11-30T18:34:03.000Z",
+   "teams": [
+    "ATL",
+    "CLE"
+   ],
+   "body": [
+    "The Braves have claimed infielder José Tena off waivers from the Guardians, reports Francys Romero of BeisbolFR. Cleveland designated him for assignment two days ago. Atlanta hasn’t yet officially announced the claim. They have a full 40-man roster and will need to make a corresponding move."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Jose_Tena_Nationals-1024x683.jpg",
+   "players": [
+    [
+     "José Tena",
+     677588
     ]
    ]
   },
@@ -398,48 +470,6 @@
     [
      "Blake Walston",
      686796
-    ]
-   ]
-  },
-  {
-   "title": "The Opener: Padres, Arraez, Jansen",
-   "link": "https://www.mlbtraderumors.com/2026/11/the-opener-padres-arraez-jansen.html",
-   "date": "2026-11-30T14:48:56.000Z",
-   "teams": [],
-   "body": [
-    "That was a busy weekend. The avalanche of transactions could continue through Tuesday evening ahead of the potential lockout. It’s been mostly free agent signings so far, but Ken Rosenthal of The Athletic reports that team execs expect the trade market to heat up today.",
-    "It had been a largely quiet offseason for San Diego heading into the weekend. That changed on Sunday. President of baseball operations A.J. Preller engineered a flurry of free agent signings last night, headlined by Seiya Suzuki. The club also added Bryan Abreu and Shane Bieber. Michael King and Ty France re-signed with the team. The laundry list of moves brings reinforcements to a roster that has won 90+ games in three straight seasons, but hasn’t made it past the NLDS.",
-    "The Yankees got in on the action yesterday, signing second baseman Luis Arraez to a three-year deal. It was the club’s first move on the offensive side after multiple bullpen acquisitions. New York has been in the market for an upgrade at third base and a right-handed hitter behind the plate. Arraez doesn’t directly help with either of those pursuits, though he could make Anthony Volpe an option at the hot corner. Arraez’s contact approach should be a nice counterbalance in the Yankees’ power-driven lineup."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/AJPreller-1024x683.jpg",
-   "players": [
-    [
-     "Seiya Suzuki",
-     673548
-    ],
-    [
-     "Bryan Abreu",
-     650556
-    ],
-    [
-     "Shane Bieber",
-     669456
-    ],
-    [
-     "Michael King",
-     650633
-    ],
-    [
-     "Ty France",
-     664034
-    ],
-    [
-     "Luis Arraez",
-     650333
-    ],
-    [
-     "Anthony Volpe",
-     683011
     ]
    ]
   },
@@ -9373,48 +9403,6 @@
    ]
   },
   {
-   "title": "Athletics Hire Brewers’ Cam Castro As General Manager",
-   "link": "https://www.mlbtraderumors.com/2026/11/athletics-hire-brewers-cam-castro-general-managers.html",
-   "date": "2026-11-04T18:03:45.000Z",
-   "teams": [
-    "ATH",
-    "MIL"
-   ],
-   "body": [
-    "12:03 pm CT: The A’s have officially announced the hiring of Castro.",
-    "10:31 am CT: The Athletics are hiring Brewers senior vice president of player development and performance Cam Castro as their new general manager, reports Ken Rosenthal of The Athletic. He’ll serve as the No. 2 executive under newly hired president of baseball operations Taylor Smith.",
-    "Castro, who’d been with the Brewers organization since 2019, has an extensive background in pitching development. He worked at Driveline more than a decade ago and was the head baseball coach for Division-II Lake Erie College before being hired by Milwaukee as a minor league pitching coach. He quickly climbed the ladder in the Brewers organization, ascending to minor league pitching coordinator, then director of pitching development and eventually vice president of player development, before being promoted to his most recent title following the 2024 season.",
-    "Pitching development has been an Achilles heel for the A’s for more than a decade. They’ve cultivated an impressive core of largely homegrown bats; Nick Kurtz, Tyler Soderstrom, Jacob Wilson, Henry Bolte and Zack Gelof were all Athletics draftees. Catcher Shea Langeliers was a Braves pick but was traded to the A’s before ever making his big league debut. It’s a strong group of bats that give the soon-to-be Las Vegas A’s a nice foundation."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/athletics-logo-sutter-health-park-1024x683.jpg",
-   "players": [
-    [
-     "Nick Kurtz",
-     701762
-    ],
-    [
-     "Tyler Soderstrom",
-     691016
-    ],
-    [
-     "Jacob Wilson",
-     805779
-    ],
-    [
-     "Henry Bolte",
-     703607
-    ],
-    [
-     "Zack Gelof",
-     680869
-    ],
-    [
-     "Shea Langeliers",
-     669127
-    ]
-   ]
-  },
-  {
    "title": "Cardinals To Hire Joel McKeithan As Hitting Coach",
    "link": "https://www.mlbtraderumors.com/2026/11/cardinals-hire-joel-mckeithan-hitting-coach-white-sox.html",
    "date": "2026-11-04T16:25:42.000Z",
@@ -9678,46 +9666,6 @@
     [
      "Adam Frazier",
      624428
-    ]
-   ]
-  },
-  {
-   "title": "Pirates Notes: Keller, Valdez, Buchanan",
-   "link": "https://www.mlbtraderumors.com/2026/10/pirates-notes-keller-valdez-buchanan.html",
-   "date": "2026-10-28T20:23:36.000Z",
-   "teams": [
-    "PIT",
-    "HOU"
-   ],
-   "body": [
-    "Mitch Keller’s season ended the day before the trade deadline, when the Pirates placed him on the 60-day injured list due to a teres major strain in his right shoulder. The team didn’t provide major specifics at the time, but Aiden Stepansky of MLB.com writes that Keller is believed to have suffered a Grade 3 strain — a gruesome injury that saw his teres major muscle detach from the bone.",
-    "Keller somewhat remarkably didn’t require surgery. Doctors recommended a lengthy down period and rehab. The plan has been for him to resume throwing late this month, and he’s expected to have a normal offseason.",
-    "The injury didn’t occur on one specific pitch, it seems. Keller told Stepansky he couldn’t pinpoint the exact moment at which it occurred. That suggests he was pitching through discomfort for some time, and the results bear that out. The typically steady Keller was dinged for a 5.29 ERA in 22 starts. His 17.7% strikeout rate was a career-worst, and his 8.3% walk rate — while still solid — was his highest since 2022. He posted a sub-7% mark each year from 2023-25. Keller’s 93.3 mph average fastball was also a career-low mark. He sat at a season-low 91.9 mph in his final start before hitting the injured list."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2025/07/mitch-keller-pirates-1024x726.jpg",
-   "players": [
-    [
-     "Mitch Keller",
-     656605
-    ]
-   ]
-  },
-  {
-   "title": "Poll: Does Paul Skenes Just Need To Fix His Changeup?",
-   "link": "https://www.mlbtraderumors.com/2026/10/poll-does-paul-skenes-just-need-to-fix-his-changeup.html",
-   "date": "2026-10-18T04:22:17.000Z",
-   "teams": [
-    "PIT"
-   ],
-   "body": [
-    "It’s obvious that Paul Skenes did not have the follow-up campaign one would have expected of a Cy Young winner. After holding opponents to a 1.97 ERA last year, that figure nearly doubled to 3.82 in 2026. Skenes still came out above average by strikeout rate (28.1%) and walk rate (6.9%), and ERA estimators like xERA (3.28) and SIERA (3.34) were a bit kinder to him than the surface-level ERA. For what it’s worth, FanGraphs valued Skenes at 4.2 wins above replacement, ranking 12th-highest among qualified starters this year. Nonetheless, it was a clear drop-off for Skenes by his lofty standards.",
-    "As MLBTR’s Charlie Wright wrote in August, Skenes’ stuff looked mostly the same this year. Apart from ditching his cutter, the righty’s four-seam fastball, splitter, sinker, slider, and changeup usage were all within 3.5% of their 2025 levels. The four-seamer remained his most common offering and averaged 96.8 mph – a 1.4 mph decrease from last year, but still well above league average. Curiously, the most drastic change in Skenes’ pitch mix was a sharp decline in the effectiveness of his changeup."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/10/skenes-2026-1024x700.jpg",
-   "players": [
-    [
-     "Paul Skenes",
-     694973
     ]
    ]
   }
