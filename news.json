@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-30T19:00:42.762Z",
+ "updated": "2026-11-30T19:10:34.668Z",
  "articles": [
   {
-   "title": "Rays, Drew Rasmussen Agree To Three-Year Extension",
+   "title": "Rays, Drew Rasmussen Agree To Extension",
    "link": "https://www.mlbtraderumors.com/2026/11/rays-drew-rasmussen-agree-to-three-year-extension.html",
    "date": "2026-11-30T18:56:54.000Z",
    "teams": [
     "TB"
    ],
    "body": [
-    "The Rays and right-hander Drew Rasmussen have agreed to a three-year, $60MM extension, reports Jeff Passan of ESPN."
+    "The Rays announced that they have right-hander Drew Rasmussen to a three-year extension through 2029. It’s worth $60MM, per Jeff Passan of ESPN. Rasmussen was already signed for 2027 at $20MM, so this deal adds two years and $40MM in new money. The deal includes a full no-trade clause and escalators, per Joel Sherman of The New York Post."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-10-24T235704Z_659493659_MT1USATODAY30178141_RTRMADP_3_MLB-WORLD-SERIES-TAMPA-BAY-RAYS-AT-MILWAUKEE-BREWERS-1024x682.jpg",
    "players": [
@@ -91,13 +91,35 @@
     "PIT"
    ],
    "body": [
-    "The Pirates are signing catcher Connor Wong to a major league deal, per Colin Beazley of the Pittsburgh Post-Gazette. Wong was recently non-tendered by the Red Sox."
+    "The Pirates are signing catcher Connor Wong to a major league deal, per Colin Beazley of the Pittsburgh Post-Gazette. Wong was recently non-tendered by the Red Sox. It’s a $1.225MM agreement with another $150K available in incentives, reports Alex Stumpf.",
+    "Pittsburgh recently sent catcher Henry Davis to the Diamondbacks in the trade that netted Tim Tawa. The club will quickly fill the void behind Rafael Flores by bringing in Wong. The veteran split the catching duties with Carlos Narvaez in Boston last season until the Red Sox acquired Adley Rutschman.",
+    "Wong slashed.233/.308/.348 with four homers across 238 plate appearances in 2026. It was a decent bounce-back campaign after he was virtually unusable in 2025. Wong emerged as an everyday option for Boston in 2023. He had an excellent season the following year, hitting.280 with 13 homers in a career-high 487 plate appearances."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2025/11/connor-wong-red-sox-1024x717.jpg",
    "players": [
     [
      "Connor Wong",
      657136
+    ],
+    [
+     "Henry Davis",
+     680779
+    ],
+    [
+     "Tim Tawa",
+     694374
+    ],
+    [
+     "Rafael Flores",
+     804668
+    ],
+    [
+     "Carlos Narvaez",
+     665966
+    ],
+    [
+     "Adley Rutschman",
+     668939
     ]
    ]
   },
