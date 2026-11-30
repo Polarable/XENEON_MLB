@@ -1,6 +1,25 @@
 {
- "updated": "2026-11-30T18:30:43.557Z",
+ "updated": "2026-11-30T18:40:31.564Z",
  "articles": [
+  {
+   "title": "Braves To Claim José Tena",
+   "link": "https://www.mlbtraderumors.com/2026/11/braves-to-claim-jose-tena.html",
+   "date": "2026-11-30T18:34:03.000Z",
+   "teams": [
+    "ATL",
+    "CLE"
+   ],
+   "body": [
+    "The Braves have claimed infielder José Tena off waivers from the Guardians, reports Francys Romero of BeisbolFR. Cleveland designated him for assignment two days ago. Atlanta hasn’t yet officially announced the claim. They have a full 40-man roster and will need to make a corresponding move."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Jose_Tena_Nationals-1024x683.jpg",
+   "players": [
+    [
+     "José Tena",
+     677588
+    ]
+   ]
+  },
   {
    "title": "Reds To Sign Cole Sulser To Major League Contract",
    "link": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-cole-sulser-to-major-league-contract.html",
@@ -44,7 +63,8 @@
    "body": [
     "The Mariners have claimed righty Jack Anderson off waivers from the Mets, reports Anthony DiComo of MLB.com. New York designated him for assignment last week. Seattle has multiple vacancies on the 40-man roster, so a corresponding move won’t be necessary.",
     "Anderson made his big league debut at 26 with the Red Sox this past season. He totaled 12 1/3 big league innings between Boston and Minnesota — the Twins claimed him in July — and pitched quite well. Opponents totaled just three runs (2.19 ERA) on 10 hits and three walks while punching out 12 times.",
-    "Anderson spent the majority of his season in Triple-A, where he split time as both a starter and reliever. His results in the upper minors weren’t as encouraging as that tiny MLB sample. The lanky 6’3″, 197-pound righty was tagged for a 4.92 ERA with a below-average 19.3% strikeout rate, though his 7.3% walk rate was strong. Anderson doesn’t have the type of velocity clubs tend to covet in the modern game, sitting just 90.8 mph in the majors and 91.2 mph in Triple-A. He pairs that pitch with a splitter, slider and seldom-used curveball, rounding out a four-pitch repertoire."
+    "Anderson spent the majority of his season in Triple-A, where he split time as both a starter and reliever. His results in the upper minors weren’t as encouraging as that tiny MLB sample. The lanky 6’3″, 197-pound righty was tagged for a 4.92 ERA with a below-average 19.3% strikeout rate, though his 7.3% walk rate was strong. Anderson doesn’t have the type of velocity clubs tend to covet in the modern game, sitting just 90.8 mph in the majors and 91.2 mph in Triple-A. He pairs that pitch with a splitter, slider and seldom-used curveball, rounding out a four-pitch repertoire.",
+    "Originally a 16th-round pick by the Tigers in 2021, Anderson has pitched in parts of six minor league seasons and carries a career 4.40 ERA, though that mark jumps to 5.62 in his 121 2/3 innings at the Triple-A level. He regularly posted sub-4.00 ERA marks with good rate stats in the lower minors but hasn’t found as much success at the game’s top levels yet."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/jack-anderson-reliever-twins-1024x683.jpg",
    "players": [
@@ -9353,36 +9373,6 @@
    ]
   },
   {
-   "title": "Reds Announce Joe Torres As Pitching Coach",
-   "link": "https://www.mlbtraderumors.com/2026/11/reds-announce-joe-torres-as-pitching-coach.html",
-   "date": "2026-11-04T21:20:32.000Z",
-   "teams": [
-    "CLE",
-    "CIN"
-   ],
-   "body": [
-    "The Reds announced that Joe Torres has been hired as their new pitching coach. He has previously been serving as the assistant pitching coach with the Guardians. He will replace Derek Johnson, who was the previous pitching coach in Cincinnati.",
-    "Cincinnati hired Johnson in October of 2018 and he was still officially on the job in 2026. However, he took a personal leave of absence in June and was away from the club for the final months of the season. The Reds announced last month that Johnson would not be returning.",
-    "Reds manager Terry Francona was hired in October of 2024 and inherited Johnson. To fill the vacancy, Francona has turned to his old staff. Francona was the skipper in Cleveland from 2013 to 2023. Torres was in the organization for much of that span. He joined the big league staff as assistant pitching coach in January of 2022, replacing Ruben Niebla, who left to become pitching coach in San Diego. Torres was working in Cleveland’s minor league system for five years prior to that, so he and Francona surely crossed paths often.",
-    "It always tough to connect a club’s on-field results to one specific coach but the Guardians organization is one with a strong reputation for pitching development. In 2026, Gavin Williams seemingly emerged as a true ace. Parker Messick is a Rookie of the Year finalist after his breakout season. Cade Smith’s first year as a full-time closer resulted in 41 saves and a 1.95 earned run average."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Joe_Torres_Guardians-scaled-e1793826335184-1024x602.jpg",
-   "players": [
-    [
-     "Gavin Williams",
-     668909
-    ],
-    [
-     "Parker Messick",
-     800048
-    ],
-    [
-     "Cade Smith",
-     671922
-    ]
-   ]
-  },
-  {
    "title": "Athletics Hire Brewers’ Cam Castro As General Manager",
    "link": "https://www.mlbtraderumors.com/2026/11/athletics-hire-brewers-cam-castro-general-managers.html",
    "date": "2026-11-04T18:03:45.000Z",
@@ -9557,28 +9547,6 @@
     [
      "Jhostynxon García",
      691373
-    ]
-   ]
-  },
-  {
-   "title": "Braves Claim Mitchell Parker",
-   "link": "https://www.mlbtraderumors.com/2026/11/braves-claim-mitchell-parker.html",
-   "date": "2026-11-02T19:58:24.000Z",
-   "teams": [
-    "ATL",
-    "WSH"
-   ],
-   "body": [
-    "The Braves announced that they have claimed left-hander Mitchell Parker off waivers from the Nationals.",
-    "Parker, 27, was a fifth-round pick by the Nats in 2020. He had a solid big league debut in 2024, making 29 starts and pitching 151 innings with a 4.29 ERA, a 20.6% strikeout rate and a 6.7% walk rate. He sat 92-93 mph that season, didn’t miss many bats and gave up a fair bit of loud contact in the air, but it was a solid enough season that gave him the look of an optionable fourth or fifth starter for Washington for the next few years.",
-    "The 2025 follow-up to that rookie effort was a disaster, however. Parker set a new career-high with 164 2/3 innings pitched, but his ERA skyrocketed to 5.68 while his strikeout and walk rates swung wildly in the wrong direction (14.2 K%, 8.0 BB%). Parker’s glut of fly-balls came back to bite him, too, as he was rocked for 25 round-trippers.",
-    "In 2026, Parker worked out of the bullpen with even shakier results: 34 2/3 innings and a 6.58 ERA. His strikeout and walk rates inched back in the right direction but were still worse than average. The lefty’s velocity ticked up to an average of 93.6 mph while working in relief, but that was at best a nominal silver lining."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/06/Mitchell_Parker_Nationals-1024x683.jpg",
-   "players": [
-    [
-     "Mitchell Parker",
-     680730
     ]
    ]
   },
