@@ -1,6 +1,56 @@
 {
- "updated": "2026-11-30T20:30:36.360Z",
+ "updated": "2026-11-30T20:40:31.266Z",
  "articles": [
+  {
+   "title": "Cardinals Extend Alec Burleson",
+   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-extend-alec-burleson.html",
+   "date": "2026-11-30T20:37:49.000Z",
+   "teams": [
+    "STL"
+   ],
+   "body": [
+    "Nov. 30: Burleson’s contract includes a $2MM signing bonus and will pay him a $6MM salary in 2027, Robert Murray of FanSided reports. He’ll then earn $11MM in 2028, $17.5MM in 2029 and $18MM in 2030. The club option is valued at $22.5MM and comes with a $500K buyout.",
+    "Nov. 29: The Cardinals and Alec Burleson have agreed to a four-year extension with a club option for the 2031 season, ESPN’s Jeff Passan reports. The deal is worth $55MM over the four guaranteed years, and The New York Post’s Jon Heyman reports that the option is worth $22MM. Burleson is represented by the Ballengee Group.",
+    "The extension is no surprise, as both sides have expressed interest in a long-term deal over the last few weeks. The Cardinals were also reportedly shooting down any trade offers for Burleson and Masyn Winn, which both reinforced their interest in retaining Burleson and perhaps hints that Winn might be another extension candidate. St. Louis already locked up one building block by extending JJ Wetherholt back in July, and there’s plenty more room on the Cards’ largely open financial ledger — Wetherholt and Burleson are the only players under contract beyond 2027."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/09/alec-burleson-cardinals-first-baseman-1024x683.jpg",
+   "players": [
+    [
+     "Alec Burleson",
+     676475
+    ],
+    [
+     "Masyn Winn",
+     691026
+    ],
+    [
+     "JJ Wetherholt",
+     802139
+    ]
+   ]
+  },
+  {
+   "title": "Rangers Sign Luke Raley",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
+   "date": "2026-11-30T20:35:00.000Z",
+   "teams": [
+    "TEX"
+   ],
+   "body": [
+    "November 30: The Rangers have officially announced the Raley signing. Raley’s salary will be $3.25MM plus incentives worth $250K, per Robert Murray of FanSided.",
+    "November 29: The Rangers are adding outfielder/first baseman Luke Raley on a one-year deal. Raley, who was recently non-tendered by the Mariners, will be guaranteed around $2MM. The deal is pending a physical.",
+    "The 32-year-old Raley is a power hitter who strikes out often and plays passable defense at a few different spots. He debuted with the Dodgers in 2021 and has since spent time with the Rays (2022-23) and Mariners (2024-26). In 1,511 career plate appearances, Raley has a line of.230/.313/.428 with 63 home runs and a 113 wRC+, indicating he’s been 13% better than the average hitter.",
+    "The downsides to that profile are what you might expect. Raley has struck out 31% of the time in his career while only walking at a 6.5% clip. He does plenty of damage on contact, as evidenced by his.197 isolated power and 43.7% hard-hit rate, both of which are above average. However, he does not make enough contact to fully capitalize on those tools.",
+    "Raley’s offensive peak came in the 2023-24 seasons. Across those two years, he batted.246/.326/.476 with a 129 wRC+ and 41 home runs. Raley had an ISO of.230 in that time span, which ranked 26th out of 230 hitters with at least 700 plate appearances. He split time between the outfield and first base, earning passable grades all around, and combined for 4.7 fWAR in those two seasons."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/08/luke-raley-seattle-mariners-1024x683.jpg",
+   "players": [
+    [
+     "Luke Raley",
+     670042
+    ]
+   ]
+  },
   {
    "title": "White Sox Designate Rikuu Nishida For Assignment",
    "link": "https://www.mlbtraderumors.com/2026/11/white-sox-designate-rikuu-nishida-for-assignment.html",
@@ -9,7 +59,9 @@
     "CWS"
    ],
    "body": [
-    "The White Sox announced that they have designated outfielder Rikuu Nishida for assignment. With their signings of right-hander Nick Martinez and outfielder Tyrone Taylor becoming official today, they need to open one spot on the 40-man roster."
+    "The White Sox announced that they have designated outfielder Rikuu Nishida for assignment. With their signings of right-hander Nick Martinez and outfielder Tyrone Taylor becoming official today, they need to open one spot on the 40-man roster.",
+    "Nishida, 26 in May, is a speed-and-defense outfielder. He has a good approach at the plate but very minimal power. Over the past three years, he has stepped to the plate 1,628 times in the minors with just two home runs but his 15.7% walk rate and 13.9% strikeout rate are both much better than typical averages. That has led to an unusually hump-backed slash line of.288/.415/.333. That translates to a 123 wRC+, or 23% better than league average.",
+    "That performance was propped up by a.345 batting average on balls in play but it’s possible his speed helps him beat out more balls in play. A league average BABIP is usually in the.290 range. The speed also helps him swipe bags, naturally. He has 120 steals over that three-year span. The Sox added him to the big league roster in May but he was mostly kept on optional assignment. He got into 12 games and made 30 plate appearances with seven hits, all singles."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/05/RikuuNishida-spring-1024x751.jpg",
    "players": [
@@ -80,10 +132,11 @@
     "MIN"
    ],
    "body": [
-    "2:19 pm: The deal is in place, reports Jon Heyman of the New York Post. It’s a one-year pact with a club option for 2028, per Jeff Passan of ESPN. Heyman adds that it’s a $7MM guarantee.",
+    "2:19 pm: The deal is in place, reports Jon Heyman of the New York Post. It’s a one-year pact with a club option for 2028, per Jeff Passan of ESPN. Heyman adds that it’s a $7MM guarantee. The club option is for $7.5MM with a $1MM buyout, relays Sammon.",
     "2:12 pm: The Twins are closing in on an agreement with free agent left-hander Steven Okert, reports Will Sammon of The Athletic.",
     "Okert is one of the top remaining southpaw relievers available with Adrian Morejon (Blue Jays) and Alex Vesia (Mets) coming off the board over the weekend. If the sides can iron out a deal, the lefty will be the latest addition for the Twins as part of a remarkably active offseason.",
-    "Minnesota bolstered its rotation with Sonny Gray and rounded out its bench with Edmundo Sosa. The club also brought in Kevin Ginkel to strengthen the bullpen. Just today, the Twins inked Taj Bradley to a five-year extension. The former top prospect swap of Royce Lewis and Bobby Miller with the Dodgers barely cracks the top five as far as interesting offseason moves."
+    "Minnesota bolstered its rotation with Sonny Gray and rounded out its bench with Edmundo Sosa. The club also brought in Kevin Ginkel to strengthen the bullpen. Just today, the Twins inked Taj Bradley to a five-year extension. The former top prospect swap of Royce Lewis and Bobby Miller with the Dodgers barely cracks the top five as far as interesting offseason moves.",
+    "It’s a reunion for Okert and the Twins. He spent the 2024 campaign in Minnesota. Okert stumbled to a 5.09 ERA over 44 games and was designated for assignment in August of that season. The Astros took a flyer on him that winter. Okert tossed 11 scoreless frames in the spring and made the team out of camp. He’s since put together two tremendous seasons as a key piece in Houston’s bullpen."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/StevenOkert-1024x683.jpg",
    "players": [
@@ -122,28 +175,6 @@
     [
      "Bobby Miller",
      676272
-    ]
-   ]
-  },
-  {
-   "title": "Rangers Sign Luke Raley",
-   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
-   "date": "2026-11-30T20:16:00.000Z",
-   "teams": [
-    "TEX"
-   ],
-   "body": [
-    "November 30: The Rangers have officially announced the Raley signing.",
-    "November 29: The Rangers are adding outfielder/first baseman Luke Raley on a one-year deal. Raley, who was recently non-tendered by the Mariners, will be guaranteed around $2MM. The deal is pending a physical.",
-    "The 32-year-old Raley is a power hitter who strikes out often and plays passable defense at a few different spots. He debuted with the Dodgers in 2021 and has since spent time with the Rays (2022-23) and Mariners (2024-26). In 1,511 career plate appearances, Raley has a line of.230/.313/.428 with 63 home runs and a 113 wRC+, indicating he’s been 13% better than the average hitter.",
-    "The downsides to that profile are what you might expect. Raley has struck out 31% of the time in his career while only walking at a 6.5% clip. He does plenty of damage on contact, as evidenced by his.197 isolated power and 43.7% hard-hit rate, both of which are above average. However, he does not make enough contact to fully capitalize on those tools.",
-    "Raley’s offensive peak came in the 2023-24 seasons. Across those two years, he batted.246/.326/.476 with a 129 wRC+ and 41 home runs. Raley had an ISO of.230 in that time span, which ranked 26th out of 230 hitters with at least 700 plate appearances. He split time between the outfield and first base, earning passable grades all around, and combined for 4.7 fWAR in those two seasons."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/08/luke-raley-seattle-mariners-1024x683.jpg",
-   "players": [
-    [
-     "Luke Raley",
-     670042
     ]
    ]
   },
@@ -975,34 +1006,6 @@
     [
      "Shane Bieber",
      669456
-    ]
-   ]
-  },
-  {
-   "title": "Cardinals Extend Alec Burleson",
-   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-extend-alec-burleson.html",
-   "date": "2026-11-30T04:10:49.000Z",
-   "teams": [
-    "STL"
-   ],
-   "body": [
-    "The Cardinals and Alec Burleson have agreed to a four-year extension with a club option for the 2031 season, ESPN’s Jeff Passan reports. The deal is worth $55MM over the four guaranteed years, and The New York Post’s Jon Heyman reports that the option is worth $22MM. Burleson is represented by the Ballengee Group.",
-    "The extension is no surprise, as both sides have expressed interest in a long-term deal over the last few weeks. The Cardinals were also reportedly shooting down any trade offers for Burleson and Masyn Winn, which both reinforced their interest in retaining Burleson and perhaps hints that Winn might be another extension candidate. St. Louis already locked up one building block by extending JJ Wetherholt back in July, and there’s plenty more room on the Cards’ largely open financial ledger — Wetherholt and Burleson are the only players under contract beyond 2027.",
-    "There’s quite a bit of difference between the two extended players, as Wetherholt is a former seventh overall pick and top prospect who inked his deal just a few months into his first MLB season. Burleson turned 28 just earlier this week ($55MM is a very nice birthday present!) and is almost four years older than Wetherholt, plus he plays at the less-premium position of first base. That said, Burleson was a second-round pick in his own right in the 2020 draft, and he’d garnered some top-100 prospect attention prior to the 2023 season."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/09/alec-burleson-cardinals-first-baseman-1024x683.jpg",
-   "players": [
-    [
-     "Alec Burleson",
-     676475
-    ],
-    [
-     "Masyn Winn",
-     691026
-    ],
-    [
-     "JJ Wetherholt",
-     802139
     ]
    ]
   },
