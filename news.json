@@ -1,6 +1,80 @@
 {
- "updated": "2026-11-30T20:10:32.670Z",
+ "updated": "2026-11-30T20:20:41.070Z",
  "articles": [
+  {
+   "title": "Rangers Sign Luke Raley",
+   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
+   "date": "2026-11-30T20:16:00.000Z",
+   "teams": [
+    "TEX"
+   ],
+   "body": [
+    "November 30: The Rangers have officially announced the Raley signing.",
+    "November 29: The Rangers are adding outfielder/first baseman Luke Raley on a one-year deal. Raley, who was recently non-tendered by the Mariners, will be guaranteed around $2MM. The deal is pending a physical.",
+    "The 32-year-old Raley is a power hitter who strikes out often and plays passable defense at a few different spots. He debuted with the Dodgers in 2021 and has since spent time with the Rays (2022-23) and Mariners (2024-26). In 1,511 career plate appearances, Raley has a line of.230/.313/.428 with 63 home runs and a 113 wRC+, indicating he’s been 13% better than the average hitter.",
+    "The downsides to that profile are what you might expect. Raley has struck out 31% of the time in his career while only walking at a 6.5% clip. He does plenty of damage on contact, as evidenced by his.197 isolated power and 43.7% hard-hit rate, both of which are above average. However, he does not make enough contact to fully capitalize on those tools.",
+    "Raley’s offensive peak came in the 2023-24 seasons. Across those two years, he batted.246/.326/.476 with a 129 wRC+ and 41 home runs. Raley had an ISO of.230 in that time span, which ranked 26th out of 230 hitters with at least 700 plate appearances. He split time between the outfield and first base, earning passable grades all around, and combined for 4.7 fWAR in those two seasons."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/08/luke-raley-seattle-mariners-1024x683.jpg",
+   "players": [
+    [
+     "Luke Raley",
+     670042
+    ]
+   ]
+  },
+  {
+   "title": "Twins, Steven Okert Nearing Deal",
+   "link": "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
+   "date": "2026-11-30T20:12:23.000Z",
+   "teams": [
+    "MIN"
+   ],
+   "body": [
+    "The Twins are closing in on an agreement with free agent left-hander Steven Okert, reports Will Sammon of The Athletic.",
+    "Okert is one of the top remaining southpaw relievers available with Adrian Morejon (Blue Jays) and Alex Vesia (Mets) coming off the board over the weekend. If the sides can iron out a deal, the lefty will be the latest addition for the Twins as part of a remarkably active offseason.",
+    "Minnesota bolstered its rotation with Sonny Gray and rounded out its bench with Edmundo Sosa. The club also brought in Kevin Ginkel to strengthen the bullpen. Just today, the Twins inked Taj Bradley to a five-year extension. The former top prospect swap of Royce Lewis and Bobby Miller with the Dodgers barely cracks the top five as far as interesting offseason moves."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/StevenOkert-1024x683.jpg",
+   "players": [
+    [
+     "Steven Okert",
+     595345
+    ],
+    [
+     "Adrian Morejon",
+     670970
+    ],
+    [
+     "Alex Vesia",
+     681911
+    ],
+    [
+     "Sonny Gray",
+     543243
+    ],
+    [
+     "Edmundo Sosa",
+     624641
+    ],
+    [
+     "Kevin Ginkel",
+     656464
+    ],
+    [
+     "Taj Bradley",
+     671737
+    ],
+    [
+     "Royce Lewis",
+     668904
+    ],
+    [
+     "Bobby Miller",
+     676272
+    ]
+   ]
+  },
   {
    "title": "White Sox Sign Nick Martinez",
    "link": "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
@@ -54,13 +128,19 @@
     "MIN"
    ],
    "body": [
-    "The Twins and breakout righty Taj Bradley are in agreement on a contract extension of “at least” five years, reports Jon Heyman of the New York Post. It’s a straight five-year contract with no options, Dan Hayes and Will Sammon of The Athletic report. Bradley is represented by ACES."
+    "The Twins and breakout righty Taj Bradley are in agreement on a contract extension of “at least” five years, reports Jon Heyman of the New York Post. It’s a straight five-year contract with no options, Dan Hayes and Will Sammon of The Athletic report. Bradley is represented by ACES.",
+    "Bradley, 26 in March, came to the Twins as part of their deadline fire sale in 2025. Minnesota shipped setup man Griffin Jax to Tampa Bay to acquire Bradley in a straight one-for-one swap. While Jax has been effective with the Rays and moved into a rotation role himself midway through this past season, the Twins are surely pleased with the outcome of the deal. Bradley, the much younger and more controllable of the two, posted ugly results in six starts down the stretch in’25 but broke out as a foundational piece of the Twins’ rotation this past season.",
+    "A former fifth-round pick and top-50 prospect in the entire sport, Bradley flashed his upside repeatedly with the Rays but never seemed to piece everything together. That changed this past season. The 6’2″, 220-pound righty posted a career-high 178 1/3 innings in the majors and notched a 3.73 ERA with a 27.4% strikeout rate and 10.2% walk rate. His four-seamer jumped to a career-best 97.2 mph, and the right-hander leaned harder into a cutter and splitter pairing for his primary alternatives to that four-seamer, scaling back the use of his curveball along the way. He was one of just 13 pitchers in baseball this past season to reach 200 strikeouts on the year."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/taj-bradley-twins-1024x683.jpg",
    "players": [
     [
      "Taj Bradley",
      671737
+    ],
+    [
+     "Griffin Jax",
+     643377
     ]
    ]
   },
@@ -95,7 +175,7 @@
     "TB"
    ],
    "body": [
-    "The Rays announced that they have right-hander Drew Rasmussen to a three-year extension through 2029. It’s worth $60MM, per Jeff Passan of ESPN. Rasmussen was already signed for 2027 at $20MM, so this deal adds two years and $40MM in new money. The deal includes a full no-trade clause and escalators, per Joel Sherman of The New York Post. Rasmussen will get a $3MM signing bonus, $17MM salary in 2027, $16MM in 2028 and then $24MM in 2029, per Marc Topkin of the Tampa Bay Times.",
+    "The Rays announced that they have right-hander Drew Rasmussen to a three-year extension through 2029. It’s worth $60MM, per Jeff Passan of ESPN. Rasmussen was already signed for 2027 at $20MM, so this deal adds two years and $40MM in new money for the EVOLV Sports Management client. The deal includes a full no-trade clause and escalators, per Joel Sherman of The New York Post. Rasmussen will get a $3MM signing bonus, $17MM salary in 2027, $16MM in 2028 and then $24MM in 2029, per Marc Topkin of the Tampa Bay Times.",
     "Rasmussen, now 31, has been a popular name in trade speculation for quite some time. But the tremendous 2026 season for him personally and for the Rays as a team seems to have solidified the relationship. He will now get to stay with the club for several more years with a lot more money in the bank. The Rays are hoping to open a new stadium in Tampa in 2029, so Rasmussen could potentially be part of a bridge from one era of Rays baseball to another.",
     "The relationship between Rasmussen and the Rays goes way back. They drafted him in 2017 out of Oregon State University, though he didn’t sign. He would later be drafted by the Brewers and begin his career with that club, though the Rays clearly kept their eye on him. A four-player swap in 2021 saw the Rays send Willy Adames and Trevor Richards to Milwaukee for Rasmussen and J.P. Feyereisen."
    ],
@@ -720,6 +800,27 @@
     [
      "Kenley Jansen",
      445276
+    ]
+   ]
+  },
+  {
+   "title": "Astros Sign Nolan Jones To Minor League Contract",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-sign-nolan-jones-to-minor-league-contract.html",
+   "date": "2026-11-30T06:12:43.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "The Astros signed outfielder Nolan Jones to a minors contract, Jon Heyman of the New York Post reports. Jones will earn $2MM if he makes Houston’s active roster.",
+    "The former top prospect has a.247/.336/.396 slash line and 30 home runs over 1218 plate appearances with the Guardians and Rockies over the 2022-25 season, with almost all of the productivity coming during what looked like a breakout 2023 campaign. Jones hit.297/.389/.542 with 20 homers over 424 PA for Colorado and finished fourth in NL Rookie of the Year voting, and posted strong numbers both at home and on the road.",
+    "While Jones wasn’t exactly a Coors Field creation, he benefited enormously from a.401 BABIP that season. Between some back problems and just some natural course-correction in terms of luck, Jones slumped badly in 2024, and the Rockies dealt him back to the Guards prior to the 2025 campaign. Jones struggled again with his former club, and though Cleveland surprisingly tendered Jones a contract at a $2MM salary for 2026, it seemed like the Guardians immediately regretted their decision. Jones outrighted off the 40-man roster before Opening Day, and then traded first to the White Sox and then from Chicago to Seattle before season’s end.",
+    "The result was a season spent entirely in the minors, and Jones hit.253/.356/.443 with 19 homers over 521 combined PA with three Triple-A affiliates. Jones is now entering his age-29 season, and the clock is ticking as to whether he’ll be able to become at least a player capable of sticking around on a Major League roster."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/09/NolanJones-2025Guardians-1024x683.jpg",
+   "players": [
+    [
+     "Nolan Jones",
+     666134
     ]
    ]
   },
@@ -1385,27 +1486,6 @@
     [
      "Frankie Montas",
      593423
-    ]
-   ]
-  },
-  {
-   "title": "Rangers To Sign Luke Raley",
-   "link": "https://www.mlbtraderumors.com/2026/11/rangers-to-sign-luke-raley.html",
-   "date": "2026-11-29T17:28:00.000Z",
-   "teams": [
-    "TEX"
-   ],
-   "body": [
-    "The Rangers are adding outfielder/first baseman Luke Raley on a one-year deal. Raley, who was recently non-tendered by the Mariners, will be guaranteed around $2MM. The deal is pending a physical.",
-    "The 32-year-old Raley is a power hitter who strikes out often and plays passable defense at a few different spots. He debuted with the Dodgers in 2021 and has since spent time with the Rays (2022-23) and Mariners (2024-26). In 1,511 career plate appearances, Raley has a line of.230/.313/.428 with 63 home runs and a 113 wRC+, indicating he’s been 13% better than the average hitter.",
-    "The downsides to that profile are what you might expect. Raley has struck out 31% of the time in his career while only walking at a 6.5% clip. He does plenty of damage on contact, as evidenced by his.197 isolated power and 43.7% hard-hit rate, both of which are above average. However, he does not make enough contact to fully capitalize on those tools.",
-    "Raley’s offensive peak came in the 2023-24 seasons. Across those two years, he batted.246/.326/.476 with a 129 wRC+ and 41 home runs. Raley had an ISO of.230 in that time span, which ranked 26th out of 230 hitters with at least 700 plate appearances. He split time between the outfield and first base, earning passable grades all around, and combined for 4.7 fWAR in those two seasons."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/08/luke-raley-seattle-mariners-1024x683.jpg",
-   "players": [
-    [
-     "Luke Raley",
-     670042
     ]
    ]
   },
@@ -2970,6 +3050,30 @@
    ]
   },
   {
+   "title": "Astros Agree To Minor League Deals With Jonah Bride, Matt Sauer",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-agree-to-minor-league-deals-with-jonah-bride-matt-sauer.html",
+   "date": "2026-11-26T17:07:19.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "The Astros have agreed to a minor league deal with infielder Jonah Bride, reports Jon Heyman of The New York Post. Bride also receives an invite to big league camp in spring training. Houston has also agreed to a minor league deal with right-hander Matt Sauer, according to his transactions tracker at MLB.com. Both players are represented by Paragon Sports International.",
+    "Bride, 31 in December, showed some signs of a breakout in 2024. He got into 71 games for the Marlins that year, hitting 11 home runs. His 11% walk rate and 20.2% strikeout rate were both better than league average. He slashed.276/.357/.461 for a wRC+ of 125, indicating he was 25% better than the league average hitter.",
+    "He hasn’t been able to carry that forward. He has hit.171/.252/.188 over the past two seasons and has gone down on strikes in 31.3% of his 131 plate appearances. He has bounced to the Twins and Rangers in that time. Though he has struggled in the majors, he has continued hitting in the minors with a 17.6% walk rate, 16% strikeout rate,.280/.410/.420 line and 122 wRC+ over the past two years."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/08/jonah-bride-rangers-1024x683.jpg",
+   "players": [
+    [
+     "Jonah Bride",
+     681146
+    ],
+    [
+     "Matt Sauer",
+     669422
+    ]
+   ]
+  },
+  {
    "title": "Marlins Receiving Trade Interest In Kyle Stowers",
    "link": "https://www.mlbtraderumors.com/2026/11/marlins-receiving-trade-interest-in-kyle-stowers.html",
    "date": "2026-11-26T17:02:04.000Z",
@@ -3981,6 +4085,22 @@
    ]
   },
   {
+   "title": "Astros To Hire Nate Irving As Assistant Hitting Coach",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-to-hire-nate-irving-as-assistant-hitting-coach.html",
+   "date": "2026-11-24T20:01:59.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "New Astros manager Brad Ausmus’ staff continues to come together. Houston is expected to hire Nate Irving as an assistant hitting coach, reports Joel Sherman of the New York Post. Irving was most recently a hitting coach in the Mets’ minor league system.",
+    "Irving is the latest addition in what has become an offseason of turnover for the Astros. They added J.P. Martinez as pitching coach and Aaron Bates as hitting coach yesterday. The club also hired Bobby Wilson as bench coach last week. Ausmus is taking over for Joe Espada, who was let go at the end of the year. Randy Flores was hired as the new general manager, replacing Dana Brown. He brought former Cardinals colleague Matt Bayer with him as AGM.",
+    "After a brief college coaching career, Irving was hired as the Reds bullpen catcher in 2019. Cincinnati moved him to a minor league bench coach position in 2022. Irving got his first gig as a hitting coach in 2023 at the Rookie ball level. He moved up to Single-A the following year.",
+    "The Mets hired Irving as their Double-A hitting coach in 2025. He was bumped up to Triple-A this past season. Irving will work with fellow new addition Bates in Houston. The Astros haven’t officially announced they’re moving on from hitting coach Victor Rodriguez, so he could also be in the mix. Assistant hitting coach Anthony Iapoce took a job with the Reds."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/NateIrving-1024x683.jpg",
+   "players": []
+  },
+  {
    "title": "Pirates To Re-Sign Noah Murdock",
    "link": "https://www.mlbtraderumors.com/2026/11/pirates-to-re-sign-noah-murdock.html",
    "date": "2026-11-24T18:59:34.000Z",
@@ -4156,6 +4276,27 @@
    ]
   },
   {
+   "title": "Astros To Add Aaron Bates, J.P. Martinez To Coaching Staff",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-to-add-aaron-bates-j-p-martinez-to-coaching-staff.html",
+   "date": "2026-11-24T00:46:49.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "The Astros are hiring J.P. Martinez as their pitching coach and Aaron Bates as hitting coach, as first reported by Chandler Rome and Ken Rosenthal of The Athletic. Brian McTaggart of MLB.com reports that Triple-A manager Mickey Storey is also being promoted to the big league staff in an undetermined role.",
+    "Houston parted ways with pitching coach Josh Miller this afternoon, a few weeks after announcing that he’d return to the staff. There hasn’t been any official word on 2026 hitting coach Victor Rodríguez, who was also expected back at the beginning of the offseason. Bates’ hiring might suggest they’re going in a different direction, though they could theoretically use a co-hitting coach setup if they want to keep Rodríguez on staff.",
+    "Bates departed the Dodgers’ organization a couple weeks ago after failing to come to terms on a new contract. He reportedly interviewed for the Yankees’ hitting coach vacancy. He’ll instead end up in Houston, where he’ll join Brad Ausmus’ staff. The 42-year-old Bates had spent the previous 12 seasons in Los Angeles.",
+    "The Dodgers have had one of the best offenses in the league over the last few years. Their entire coaching staff has had plenty of impact talent with which to work, of course. Bates will now get to coach unanimous AL MVP Yordan Alvarez, who carried an otherwise inconsistent lineup. Houston led the majors with 226 home runs but ranked 13th in scoring. They were 18th in batting average and 19th in on-base percentage, ranking middle of the pack in both strikeouts and walks."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/aaron-bates-dodgers-hitting-coach-scaled-e1793982447768-1024x631.jpg",
+   "players": [
+    [
+     "Yordan Alvarez",
+     670541
+    ]
+   ]
+  },
+  {
    "title": "Royals Sign Caleb Thielbar",
    "link": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-caleb-thielbar.html",
    "date": "2026-11-24T00:10:24.000Z",
@@ -4272,6 +4413,21 @@
    ]
   },
   {
+   "title": "Pitching Coach Josh Miller Will Not Return To Astros In 2027",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-pitching-coach-josh-miller-wont-return-2027.html",
+   "date": "2026-11-23T18:50:37.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "The Astros previously announced that pitching coach Josh Miller would be back for the 2027 season, but it seems there’s been a change of plans. Brian McTaggart of MLB.com reports that Miller will not be back next year, ostensibly ending a 16-year run with the organization.",
+    "Notably, the announcement regarding Miller’s return was made prior to the hiring of Brad Ausmus as Houston’s new skipper. Whether that played into things or whether Miller had a change of heart for other reasons remains unclear. Either way, the ‘Stros find themselves in the market for a new pitching coach. The Astros also have a few prominent vacancies on the staff, including a third base coach, bullpen coach and assistant hitting and pitching coaches.",
+    "Miller, 48 in February, was a minor league pitcher and spent time pitching professionally in Taiwan as well. He’s been Houston’s major league pitching coach for the past six seasons and spent the two prior years as their bullpen coach. Before that, he worked as a scout and minor league coach/coordinator within the system. Miller was Houston’s bullpen coach under former pitching coach Brent Strom, who returned to the organization as a “pitching consultant” a few months back, but it seems that relationship won’t keep him around on Ausmus’ big league staff."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/josh-miller-pitching-coach-astros-1024x683.jpg",
+   "players": []
+  },
+  {
    "title": "Nationals Sign Jared Simpson, Marc Church To Minor League Deals",
    "link": "https://www.mlbtraderumors.com/2026/11/nationals-sign-jared-simpson-marc-church-to-minor-league-deals.html",
    "date": "2026-11-23T17:20:39.000Z",
@@ -4330,8 +4486,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/astros-blue-jays-padres-interested-in-randy-arozarena.html",
    "date": "2026-11-23T05:02:32.000Z",
    "teams": [
-    "SD",
     "HOU",
+    "SD",
     "TOR"
    ],
    "body": [
@@ -5765,8 +5921,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/astros-to-hire-bobby-wilson-as-bench-coach.html",
    "date": "2026-11-19T19:29:02.000Z",
    "teams": [
-    "WSH",
-    "HOU"
+    "HOU",
+    "WSH"
    ],
    "body": [
     "The Astros are going to hire Bobby Wilson as their bench coach, per a report from Chandler Rome and Ken Rosenthal of The Athletic. Wilson will work under new manager Brad Ausmus. He was previously working with the Nationals as catching coordinator.",
@@ -6014,6 +6170,22 @@
      678537
     ]
    ]
+  },
+  {
+   "title": "Astros To Hire Matt Bayer As Assistant GM",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-to-hire-matt-bayer-as-assistant-gm.html",
+   "date": "2026-11-19T15:45:21.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "The Astros are making another addition in the front office. Matt Bayer is expected to join general manager Randy Flores’ staff, reports Brian McTaggart of MLB.com. Bayer will serve as an assistant general manager, replacing Connor Huff.",
+    "Bayer has worked in baseball for nearly 15 years. His entire career has been spent in the Cardinals organization. Bayer first came aboard as a quantitative analyst heading into the 2012 season. He steadily worked his way up the ladder in the scouting and baseball development departments. Bayer earned the title of senior director of baseball development at the end of the 2024 season.",
+    "Huff resigned last week to take a job outside of baseball. He’d been with the organization for the past five seasons. Flores had the green light to hire a replacement, and he found a fit in his former organization. The newly installed GM had been in the Cardinals front office for more than a decade before getting the top gig in Houston. He overlapped for many years with Bayer.",
+    "The Astros are back up to three AGMs, with Bayer joining Gavin Dickey and Charles Cook. Dickey and Cook are holdovers from former general manager Dana Brown’s staff. It’s been an offseason of change in the organization, with Flores replacing Brown and Brad Ausmus taking over for former manager Joe Espada."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/AstrosLogo-1-1024x683.jpg",
+   "players": []
   },
   {
    "title": "MLBTR Podcast: Jake Bauers, Ryan Jeffers, Dustin May, Reliever Deals, And More",
@@ -7110,6 +7282,31 @@
    ]
   },
   {
+   "title": "Astros Select Jackson Nezuh",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-select-jackson-nezuh.html",
+   "date": "2026-11-17T22:26:37.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "The Astros announced that they have selected right-hander Jackson Nezuh to the 40-man roster. That protects him from being selected in the Rule 5 draft, if it takes place this offseason. The club also announced that outfielder Joey Loperfido has been outrighted to Triple-A Sugar Land. It was reported earlier today that Loperfido was on outright waivers. Houston’s 40-man roster count is now at 39.",
+    "Nezuh, 25 in February, was a 14th-round pick in the 2023 draft. He has been working his way up the ladder since then as a multi-inning guy, sometimes as the official starter and sometimes entering games a bit later.",
+    "He tossed 103 1/3 innings this year split between Double-A and Triple-A, allowing 3.83 earned runs per nine. His 28.1% strikeout rate was quite strong but he also gave out free passes at a high rate of 11.3%. Baseball America lists Nezuh as Houston’s #18 prospect, noting that he has a five-pitch arsenal that includes a four-seamer, slider, sweeper, curveball and changeup.",
+    "It’s unclear whether the Rule 5 draft will take place this offseason. During the 2021-22 lockout, the draft was held in a limbo state but was eventually scrapped once the lockout ended. This year’s draft is scheduled for December 9, a week after the league is expected to lock out the players again. Teams can’t know for sure whether this offseason will follow the same script, so they still have to select players they don’t want plucked away."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/09/USATSI_26047308-1024x651.jpg",
+   "players": [
+    [
+     "Jackson Nezuh",
+     694545
+    ],
+    [
+     "Joey Loperfido",
+     694388
+    ]
+   ]
+  },
+  {
    "title": "Brewers To Select Jett Williams",
    "link": "https://www.mlbtraderumors.com/2026/11/brewers-to-select-jett-williams.html",
    "date": "2026-11-17T22:20:51.000Z",
@@ -7474,6 +7671,26 @@
     [
      "Raudi Rodriguez",
      804558
+    ]
+   ]
+  },
+  {
+   "title": "Astros Place Joey Loperfido On Outright Waivers",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-outright-joey-loperfido.html",
+   "date": "2026-11-17T18:27:08.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "The Astros have placed outfielder Joey Loperfido on outright waivers, according to The Athletic’s Chandler Rome. Loperfido underwent hip surgery last month and is not expected to be ready for Spring Training. This move will take him off the Astros’ 40-man roster, which now stands at 38 players. Loperfido has never been outrighted before, so if he goes unclaimed, he’d need to accept an outright assignment to Triple-A Sugar Land.",
+    "Loperfido has taken 487 trips to the plate from 2024-26. In that sample, he’s batted.240/.300/.378 with a 92 wRC+ and an alarming 31.6% strikeout rate. He’s fared well in left field, earning +8 Defensive Runs Saved and +2 Outs Above Average in over 700 innings there, but his grades in the other two outfield spots are middling.",
+    "This year was more of the same for Loperfido at the plate. While he walked at an 11.6% clip in 121 plate appearances, his 26.4% strikeout rate was still high, and his 82 wRC+ cast him as 18% worse than the league average hitter. That stands in contrast to last year’s 148 wRC+, though that similarly came in a small sample and was inflated by a monster.431 average on balls in play. Loperfido batted.289/.381/.392 with a 112 wRC+ for Sugar Land this year, showing decent on-base ability but nothing in the way of power."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/04/JoeyLoperfido-1024x683.jpg",
+   "players": [
+    [
+     "Joey Loperfido",
+     694388
     ]
    ]
   },
@@ -7945,6 +8162,22 @@
    ]
   },
   {
+   "title": "Astros AGM Connor Huff Resigns",
+   "link": "https://www.mlbtraderumors.com/2026/11/astros-agm-connor-huff-resigns.html",
+   "date": "2026-11-15T01:17:12.000Z",
+   "teams": [
+    "HOU"
+   ],
+   "body": [
+    "The Astros have made a pair of major staffing additions this offseason, hiring Randy Flores as general manager and Brad Ausmus as skipper. The club also had a subtraction this week, with Flores announcing that assistant general manager Connor Huff has left the organization.",
+    "Flores told reporters, including Chandler Rome of The Athletic, that Huff resigned to take a “new, exciting opportunity outside of baseball.” Huff had been with the team since 2022. He was promoted from vice president of business and baseball operations to AGM at the end of the 2025 season. Huff replaced former assistant GM Andrew Ball.",
+    "Houston still has two AGMs on staff, Gavin Dickey and Charles Cook. Both interviewed for the role that ultimately went to Flores. Houston had a vacancy in its top front office position after moving on from Dana Brown in August. Flores mentioned that he’d been given the go-ahead to hire a replacement for Huff, though he didn’t specify whether it would be for an AGM role or a different position.",
+    "The Astros are looking to rebound after an uneven year. Brown was fired with a month left in the regular season. Manager Joe Espada was retained at the time, but it was pretty clear he wouldn’t be with the club beyond 2026. Houston backed into a division title despite a.500 record and was quickly booted from the playoffs in a sweep by the White Sox."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/AstrosLogo-1024x683.jpg",
+   "players": []
+  },
+  {
    "title": "Pirates Want To Limit Ryan O’Hearn’s Outfield Reps",
    "link": "https://www.mlbtraderumors.com/2026/11/pirates-want-to-limit-ryan-ohearns-outfield-reps.html",
    "date": "2026-11-14T23:58:13.000Z",
@@ -8397,10 +8630,10 @@
    "link": "https://www.mlbtraderumors.com/2026/11/multiple-teams-interested-in-dustin-may.html",
    "date": "2026-11-13T01:35:27.000Z",
    "teams": [
-    "MIA",
+    "HOU",
     "CHC",
     "CWS",
-    "HOU",
+    "MIA",
     "SD"
    ],
    "body": [
