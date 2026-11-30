@@ -1,6 +1,36 @@
 {
- "updated": "2026-11-30T15:50:35.065Z",
+ "updated": "2026-11-30T16:00:42.486Z",
  "articles": [
+  {
+   "title": "Blue Jays Reportedly Listening To Offers On Mason Fluharty, Brendon Little",
+   "link": "https://www.mlbtraderumors.com/2026/11/blue-jays-reportedly-listening-to-offers-on-mason-fluharty-brendon-little.html",
+   "date": "2026-11-30T15:54:44.000Z",
+   "teams": [
+    "KC",
+    "TEX",
+    "TOR"
+   ],
+   "body": [
+    "The Blue Jays recently added one of the best lefty relievers in the game when they signed Adrián Morejón. Perhaps that could set them up to trade a different southpaw. Per reporting from Ken Rosenthal, Mitch Bannon and Matt Gelb of The Athletic, the Jays are listening on southpaws Mason Fluharty and Brendon Little. The report also says that the Royals and Rangers are teams that could move a lefty reliever.",
+    "In the pre-lockout frenzy of activity, most of the action has been on the free agent market. In a column this morning, Rosenthal writes that the focus could now shift to the trade market. That’s because of the logistics of finalizing a free agent contract. Once a team and a free agent agree to terms, it usually takes a few days to draw up the paperwork and have the player take his physical. There is sometimes travel involved, as the player might be at his home, which may not be near the medical facilities of the signing team. This is why an agreement will be reported but won’t become official for another few days.",
+    "The owners and players are still negotiating a collective bargaining agreement but it is widely expected that they won’t reach an agreement by the time the current CBA expires at end of day Eastern time Tuesday. As of this writing, that leaves barely 36 hours to go. It is believed that the league will lock out the players at that time, implementing a transaction freeze as well."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Mason_Fluharty_Blue_Jays-1024x682.jpg",
+   "players": [
+    [
+     "Mason Fluharty",
+     689254
+    ],
+    [
+     "Brendon Little",
+     663893
+    ],
+    [
+     "Adrián Morejón",
+     670970
+    ]
+   ]
+  },
   {
    "title": "Blue Jays Sign Adrian Morejon",
    "link": "https://www.mlbtraderumors.com/2026/11/blue-jays-to-sign-adrian-morejon.html",
@@ -7485,24 +7515,6 @@
    ]
   },
   {
-   "title": "Mets Acquire International Bonus Money From Rangers",
-   "link": "https://www.mlbtraderumors.com/2026/11/mets-acquire-international-bonus-money-from-rangers.html",
-   "date": "2026-11-16T16:58:32.000Z",
-   "teams": [
-    "TEX",
-    "NYM"
-   ],
-   "body": [
-    "10:58 am: Francys Romero of BeisbolFR.com reports that the Mets received $250K in bonus pool money.",
-    "10:48 am: The Mets are sending right-hander Juan Arnaud to the Rangers for international bonus pool space, per multiple reports, including from Shawn McFarland of the Dallas Morning News. Arnaud was assigned to High-A Hub City.",
-    "There’s about a month remaining in the period to sign international prospects. The window closes on December 15. The Mets had $5.44MM to spend this period, tied for the lowest figure in the league, per AP News. Bonus pool money can be traded in increments of $250K.",
-    "Arnaud was signed as an international free agent out of the Dominican Republic in 2021. He’s pitched in five seasons at the lower levels of the minor leagues. Arnaud reached High-A at the end of the 2025 campaign. He repeated the level this season. The 23-year-old compiled a 2.79 ERA over 51 2/3 innings with Brooklyn. He had a strong 30.6% strikeout rate but an unsightly 16.1% walk rate.",
-    "Since he’s spent five seasons in the minors, Arnaud is eligible for the Rule 5 draft. Teams have until 5 pm CT on Tuesday to protect players by adding them to the 40-man roster. The Rule 5 draft is scheduled for December 9."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/MetsLogo-1024x683.jpg",
-   "players": []
-  },
-  {
    "title": "Phillies To Sign Geoff Hartlieb To Minors Deal",
    "link": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-geoff-hartlieb-to-minors-deal.html",
    "date": "2026-11-16T15:58:20.000Z",
@@ -7567,8 +7579,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/five-teams-interested-in-a-j-minter.html",
    "date": "2026-11-16T03:44:40.000Z",
    "teams": [
-    "KC",
     "PHI",
+    "KC",
     "TEX",
     "TOR",
     "WSH"
