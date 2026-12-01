@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-01T18:50:32.955Z",
+ "updated": "2026-12-01T19:00:40.196Z",
  "articles": [
+  {
+   "title": "Cubs To Sign Hiromi Itoh",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
+   "date": "2026-12-01T18:57:40.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "DEC. 1: Itoh inked a one-year, $7MM pact that includes an $11MM club option or a $1MM buyout for 2028, according to Meghan Montemmuro of the Chicago Tribune. Depending on whether the option is exercised, the Cubs will owe a posting fee ranging from $1.6MM to $3.36MM.",
+    "NOV. 27: The Cubs and right-hander Hiromi Itoh have agreed to a deal, reports Robert Murray of FanSided. The specifics of the agreement have not yet been publicly reported. Itoh was posted by the Hokkaido Nippon-Ham Fighters of Japan’s Nippon Professional Baseball. The Cubs will also owe the Fighters a posting fee, the size of which will depend upon the size of Itoh’s guarantee. Chicago has an open 40-man roster spot but also has agreed to a deal with Ryan Yarbrough.",
+    "Itoh, 29, has an excellent track record in Japan but he comes to MLB with questions about how well he lines up against MLB hitters. The NPB numbers are unquestionably impressive. He has thrown just over 1,000 innings with a 2.92 earned run average. He won the Sawamura Award, Japan’s equivalent of the Cy Young, in 2025. That year, he had a 2.52 ERA over 27 starts. His 24.5% strikeout rate was strong and his 3.6% walk rate outstanding.",
+    "His 2026 numbers weren’t quite as gaudy but he still performed well. He took the ball 26 times for the Fighters and finished the season with a 3.23 ERA. His strikeout rate dipped a few ticks to 21.8%. His 4.7% walk rate trended in the wrong direction but was still a great figure."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/hiromi-itoh-npb-2026-1024x683.jpg",
+   "players": [
+    [
+     "Ryan Yarbrough",
+     642232
+    ]
+   ]
+  },
   {
    "title": "Mets, Carson Benge Agree To Extension",
    "link": "https://www.mlbtraderumors.com/2026/12/mets-carson-benge-agree-to-extension.html",
@@ -2922,35 +2943,6 @@
    ]
   },
   {
-   "title": "Mets, Carson Benge Agree To Extension",
-   "link": "https://www.mlbtraderumors.com/2026/11/mets-carson-benge-agree-to-extension.html",
-   "date": "2026-11-28T22:56:38.000Z",
-   "teams": [
-    "NYM"
-   ],
-   "body": [
-    "The Mets have reportedly agreed to an eight-year, $130MM extension with outfielder Carson Benge. There are $10MM in deferrals. There’s a $26MM club option for a ninth year. There are no opt-outs. Benge is represented by PSI Sports Management. Benge was under club control for five more years, so this locks him up for three years beyond that. With the club option, the Mets’ window of control with Benge has been extended by four years.",
-    "It’s possible that the regular outfield in Queens is set for a very long time. Left fielder Juan Soto’s 15-year deal runs through 2039, if he doesn’t opt out after 2029. Just yesterday, the Mets announced an eight-year, $95MM extension with center fielder A.J. Ewing, meaning he is now signed through 2034. This agreement locks up Benge for the same timeframe as Ewing, with an option for one extra year.",
-    "Benge, 24 in January, was the club’s first-round pick a couple of years ago. The Mets grabbed him 19th overall and then gave him a $3.9975MM signing bonus. He got a brief professional debut that year, hitting.273/.420/.436 in 15 Single-A games.",
-    "He started the 2025 season in High-A but crushed that level and was in Double-A by June. He continued raking and was promoted to Triple-A in August. At that point, he had made 416 plate appearances on the year. He drew a walk in 14.2% of those and only struck out 17.5% of the time, both great rates. He hit 12 home runs and stole 19 bases in that span. He had a.308/.413/.513 batting line and 174 wRC+."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/CarsonBenge-1024x683.jpg",
-   "players": [
-    [
-     "Carson Benge",
-     701807
-    ],
-    [
-     "Juan Soto",
-     665742
-    ],
-    [
-     "A.J. Ewing",
-     805999
-    ]
-   ]
-  },
-  {
    "title": "Brandon Woodruff Talking To Brewers, Other Teams About Pitching In 2027",
    "link": "https://www.mlbtraderumors.com/2026/11/brandon-woodruff-talking-to-brewers-other-teams-about-pitching-in-2027.html",
    "date": "2026-11-28T22:13:48.000Z",
@@ -3255,26 +3247,6 @@
     "The Yanks brought him back for 2026, giving him a slight bump to $2.5MM. He avoided the injured list this year and got into 38 games but pitched fewer innings per game. Despite twice as many appearances, his 63 1/3 innings were almost the same as the year prior. The result in 2026 was a 3.69 ERA. His four-seamer and sinker only averaged about 87 miles per hour but he also mixed in a cutter, slider and changeup."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/Ryan_Yarbrough_Yankees-1024x682.jpg",
-   "players": [
-    [
-     "Ryan Yarbrough",
-     642232
-    ]
-   ]
-  },
-  {
-   "title": "Cubs To Sign Hiromi Itoh",
-   "link": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-hiromi-itoh.html",
-   "date": "2026-11-28T04:55:40.000Z",
-   "teams": [
-    "CHC"
-   ],
-   "body": [
-    "The Cubs and right-hander Hiromi Itoh have agreed to a deal, reports Robert Murray of FanSided. The specifics of the agreement have not yet been publicly reported. Itoh was posted by the Hokkaido Nippon-Ham Fighters of Japan’s Nippon Professional Baseball. The Cubs will also owe the Fighters a posting fee, the size of which will depend upon the size of Itoh’s guarantee. Chicago has an open 40-man roster spot but also has agreed to a deal with Ryan Yarbrough.",
-    "Itoh, 29, has an excellent track record in Japan but he comes to MLB with questions about how well he lines up against MLB hitters. The NPB numbers are unquestionably impressive. He has thrown just over 1,000 innings with a 2.92 earned run average. He won the Sawamura Award, Japan’s equivalent of the Cy Young, in 2025. That year, he had a 2.52 ERA over 27 starts. His 24.5% strikeout rate was strong and his 3.6% walk rate outstanding.",
-    "His 2026 numbers weren’t quite as gaudy but he still performed well. He took the ball 26 times for the Fighters and finished the season with a 3.23 ERA. His strikeout rate dipped a few ticks to 21.8%. His 4.7% walk rate trended in the wrong direction but was still a great figure."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/hiromi-itoh-npb-2026-1024x683.jpg",
    "players": [
     [
      "Ryan Yarbrough",
