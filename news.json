@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-01T21:30:37.286Z",
+ "updated": "2026-12-01T21:40:40.627Z",
  "articles": [
+  {
+   "title": "Padres Planning To Sign At Least Two More Starting Pitchers",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-planning-to-sign-at-least-two-more-starting-pitchers.html",
+   "date": "2026-12-01T21:38:39.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "The Padres have been extraordinarily active since last Sunday night, and we may not have heard the last of them in the run-up to the lockout. President of baseball operations A.J. Preller is still planning to sign a minimum of two more starting pitchers this winter, Kevin Acee of the San Diego Union-Tribune reports. If the Padres don’t accomplish that before the lockout begins at 11:59 p.m. ET on Tuesday, it will remain on their to-do list whenever the work stoppage ends.",
+    "San Diego came into the offseason with a nearly empty rotation, as Michael King, Nick Pivetta, Walker Buehler, Robbie Ray and Casey Mize were among their free agents. The Padres have since re-signed King to a four-year, $108MM contract and added former AL Cy Young winner Shane Bieber on a one-year, $6MM deal. King and Bieber are locks for next year’s rotation, while holdover Randy Vásquez is likely to join them. Otherwise, questions abound."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/AJPreller-1024x683.jpg",
+   "players": [
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Nick Pivetta",
+     601713
+    ],
+    [
+     "Walker Buehler",
+     621111
+    ],
+    [
+     "Robbie Ray",
+     592662
+    ],
+    [
+     "Casey Mize",
+     663554
+    ],
+    [
+     "Shane Bieber",
+     669456
+    ],
+    [
+     "Randy Vásquez",
+     681190
+    ]
+   ]
+  },
+  {
+   "title": "Cubs To Sign Yoan Moncada On Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+   "date": "2026-12-01T21:32:57.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "The Cubs and third baseman Yoan Moncada have agreed to a minor league contract, reports Francys Romero of BeisbolFR.com. The Movement Baseball client’s deal can max out at $3.2MM if he makes the club and hits all of the baked-in incentives, Romero adds."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/yoan-moncada-third-baseman-1024x683.jpg",
+   "players": [
+    [
+     "Yoan Moncada",
+     660162
+    ]
+   ]
+  },
+  {
+   "title": "Rockies To Acquire Rikuu Nishida",
+   "link": "https://www.mlbtraderumors.com/2026/12/rockies-to-acquire-rikuu-nishida.html",
+   "date": "2026-12-01T21:32:42.000Z",
+   "teams": [
+    "CWS",
+    "COL"
+   ],
+   "body": [
+    "The Rockies are acquiring utility player Rikuu Nishida from the White Sox, reports Mark Feinsand of MLB.com. Nishida was designated for assignment on Monday."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/2026-06-17T051756Z_1115440440_MT1USATODAY29213822_RTRMADP_3_MLB-CHICAGO-WHITE-SOX-AT-MINNESOTA-TWINS-1024x683.jpg",
+   "players": [
+    [
+     "Rikuu Nishida",
+     807747
+    ]
+   ]
+  },
   {
    "title": "Royals Designate Spencer Bivens, Steven Zobac For Assignment",
    "link": "https://www.mlbtraderumors.com/2026/12/royals-dfa-spencer-bivens-steven-zobac.html",
@@ -213,7 +293,7 @@
     "KC"
    ],
    "body": [
-    "After finishing 2026 with the Royals, reliever Craig Kimbrel is re-signing with the club, Jon Heyman of the New York Post reports. Kimbrel, a SportsMeter client, has agreed to a major league contract. The deal is worth $1.5MM, according to Mark Feinsand of MLB.com.",
+    "After finishing 2026 with the Royals, reliever Craig Kimbrel is re-signing with the club, Jon Heyman of the New York Post reports. Kimbrel, a SportsMeter client, has agreed to a major league contract. The deal is worth $1.5MM, according to Mark Feinsand of MLB.com. He could earn up to $1.5MM more in performance bonuses, per Fabian Ardaya of The Athletic.",
     "Kimbrel, who will turn 39 next May, is now on track to return for his 18th major league season. Although Kimbrel ranks fifth on the all-time saves list (441), the nine-time All-Star hasn’t gotten work as a closer since he struggled with the Orioles in 2024.",
     "Kimbrel only totaled 12 innings in the majors between the Braves and Astros in 2025, but he took on a bigger workload last season. Over a combined 46 innings with the Royals, Mets and Rays, Kimbrel logged a 4.50 ERA with similar peripherals. Along the way, the former strikeout machine posted a career-low 20.4% K rate and a below-average 11.2% walk rate. His average fastball, which topped out at 98.3 mph earlier in his career, checked in below 94 mph for the third straight year.",
     "After fleeting stints with the Mets and Rays, Kimbrel made the Royals the 12th team of his career when he signed with them in early August. Kimbrel had a lackluster 4.81 ERA in 33 2/3 frames at that point, but he put up a much better 3.65 mark in 13 appearances and 12 1/3 innings with the Royals. However, Kimbrel issued nearly as many walks (six) as strikeouts (eight) during that span. He nonetheless impressed the Royals enough to land a guaranteed contract."
@@ -466,7 +546,7 @@
    "body": [
     "The Reds are bringing utilityman Gavin Lux back on a minor league contract, reports Charlie Goldsmith of FOX 19. Lux, a client of THE TEAM, spent the 2025 season in Cincinnati but was traded to the Rays last winter in a three-team swap that brought Brock Burke to the the Reds. He suffered a spring shoulder injury and didn’t end up playing a single game in Tampa Bay. The Reds also added reliever Zach Brzykcy on a minor league pact, Spencer Nusbaum of The Athletic reports.",
     "Lux was a first-round pick by the Dodgers back in 2016 and for years ranked among the very best prospects in the sport. He never found his footing in L.A., in part due to injuries, before being traded to the Reds in the 2024-25 offseason in a swap that sent current top prospect Mike Sirota and a competitive balance draft pick back to Los Angeles. (The Dodgers selected another current top-100 prospect, Charles Davalan, with that pick.)",
-    "Lux’s lone year in Cincinnati was a decent one. He appeared set career-highs in games played (140) and plate appearances (507) while batting.269/.350/.374. By measure of wRC+, which weights for his hitter-friendly home park, he was 5% better than average. Lux hit just five homers but collected 28 doubles and two triples, walking at a career-high 11.1% clip along the way. He was a pure platoon player, posting a bleak.179/.270/.196 in 65 plate appearances against fellow lefties but.282/.361/.400 against right-handed pitching."
+    "Lux’s lone year in Cincinnati was a decent one. He set career-highs in games played (140) and plate appearances (507) while batting.269/.350/.374. By measure of wRC+, which weights for his hitter-friendly home park, he was 5% better than average. Lux hit just five homers but collected 28 doubles and two triples, walking at a career-high 11.1% clip along the way. He was a pure platoon player, posting a bleak.179/.270/.196 in 65 plate appearances against fellow lefties but.282/.361/.400 against right-handed pitching."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/gavin-lux-reds-1024x708.jpg",
    "players": [
@@ -7077,72 +7157,6 @@
    "players": []
   },
   {
-   "title": "Cubs Interested In Teruaki Sato, Jarren Duran",
-   "link": "https://www.mlbtraderumors.com/2026/11/cubs-interested-in-teruaki-sato-jarren-duran.html",
-   "date": "2026-11-19T17:28:21.000Z",
-   "teams": [
-    "CHC"
-   ],
-   "body": [
-    "The league’s top offense is in the market for more bats this winter. Patrick Mooney of The Athletic reports that the Cubs have extensively scouted NPB import Teruaki Sato. The club has also evaluated Red Sox outfielder Jarren Duran, a popular trade candidate.",
-    "While the Cubs have clearer needs on the pitching side, there are holes to fill in the lineup. Longtime outfielders Ian Happ and Seiya Suzuki are both free agents. Reserve outfielders Michael Conforto and Tyrone Taylor are also on the open market, along with catcher Carson Kelly.",
-    "Sato is one of the most sought-after hitters available this offseason. He ranked behind only Suzuki and Randy Arozarena among bats in our Top 50 Free Agents list. Sato has racked up 79 home runs and 208 RBI with the Hanshin Tigers over the past two seasons. He won the NPB’s Triple Crown in 2026.",
-    "The defensive fit for Sato in Chicago isn’t ideal. He’s been almost exclusively a third baseman for the past four seasons. The Cubs obviously have Alex Bregman locked in at the hot corner for the foreseeable future. It’s a rock-solid group around the infield with Dansby Swanson, Nico Hoerner, and Michael Busch joining Bregman.",
-    "Sato does have experience in the outfield. He played mostly right field in 2021 and 2022 before moving to the infield on a near full-time basis. He’s mixed in on the grass in recent seasons, making 44 appearances in right field and one in left field over the past two years."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/JarrenDuran-1024x683.jpg",
-   "players": [
-    [
-     "Teruaki Sato",
-     831664
-    ],
-    [
-     "Jarren Duran",
-     680776
-    ],
-    [
-     "Ian Happ",
-     664023
-    ],
-    [
-     "Seiya Suzuki",
-     673548
-    ],
-    [
-     "Michael Conforto",
-     624424
-    ],
-    [
-     "Tyrone Taylor",
-     621438
-    ],
-    [
-     "Carson Kelly",
-     608348
-    ],
-    [
-     "Randy Arozarena",
-     668227
-    ],
-    [
-     "Alex Bregman",
-     608324
-    ],
-    [
-     "Dansby Swanson",
-     621020
-    ],
-    [
-     "Nico Hoerner",
-     663538
-    ],
-    [
-     "Michael Busch",
-     683737
-    ]
-   ]
-  },
-  {
    "title": "Nationals Prefer Short-Term Deals In Search For Rotation Help",
    "link": "https://www.mlbtraderumors.com/2026/11/nationals-rumors-kris-bubic-brady-singer-kona-takahashi.html",
    "date": "2026-11-19T17:25:16.000Z",
@@ -7338,83 +7352,6 @@
     [
      "Colt Emerson",
      806068
-    ]
-   ]
-  },
-  {
-   "title": "White Sox Seeking Another Notable Starter After May Signing",
-   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-seeking-another-notable-starter-after-may-signing.html",
-   "date": "2026-11-19T03:08:23.000Z",
-   "teams": [
-    "CWS"
-   ],
-   "body": [
-    "The White Sox made one of the biggest strikes in free agency thus far, finalizing their three-year deal with Dustin May this afternoon. That $52.5MM guarantee was already the organization’s biggest signing since Andrew Benintendi four years ago, but it may not be their most notable move of this offseason.",
-    "ESPN’s Jeff Passan wrote this morning that the White Sox remained in the market for starting pitching. James Fegan of The Chicago Sun-Times suggests they’re aiming for someone who’d at least slot into the middle of the staff, reporting that they’re pursuing a starter “of similar magnitude” to May.",
-    "There are plenty of mid-rotation starters on the open market. Chicago has shown interest in NPB starter Kaima Taira, for one. Foster Griffin, Michael Soroka, Clay Holmes, Tyler Mahle, Casey Mize, Shota Imanaga, and Nick Pivetta are all candidates for a contract similar to or slightly below the May guarantee. That’s also true of Kevin Gausman or Nick Martinez if they command two-year deals, though they might pull $20MM+ annually on shorter terms.",
-    "Trevor Rogers, Freddy Peralta and Michael King should all beat the May deal and would probably require the White Sox to go north of $75MM — which they’ve incredibly still never done for any player. Rogers would also come attached to draft compensation after rejecting a qualifying offer from the Orioles."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/07/USATSI_29261078-1024x683.jpg",
-   "players": [
-    [
-     "Dustin May",
-     669160
-    ],
-    [
-     "Andrew Benintendi",
-     643217
-    ],
-    [
-     "Kaima Taira",
-     838343
-    ],
-    [
-     "Foster Griffin",
-     656492
-    ],
-    [
-     "Michael Soroka",
-     647336
-    ],
-    [
-     "Clay Holmes",
-     605280
-    ],
-    [
-     "Tyler Mahle",
-     641816
-    ],
-    [
-     "Casey Mize",
-     663554
-    ],
-    [
-     "Shota Imanaga",
-     684007
-    ],
-    [
-     "Nick Pivetta",
-     601713
-    ],
-    [
-     "Kevin Gausman",
-     592332
-    ],
-    [
-     "Nick Martinez",
-     607259
-    ],
-    [
-     "Trevor Rogers",
-     669432
-    ],
-    [
-     "Freddy Peralta",
-     642547
-    ],
-    [
-     "Michael King",
-     650633
     ]
    ]
   },
@@ -8500,27 +8437,6 @@
     [
      "Ben Bowden",
      641386
-    ]
-   ]
-  },
-  {
-   "title": "Rockies Notes: Goodman, Pitching Needs",
-   "link": "https://www.mlbtraderumors.com/2026/11/rockies-notes-goodman-pitching-needs.html",
-   "date": "2026-11-16T19:01:51.000Z",
-   "teams": [
-    "COL"
-   ],
-   "body": [
-    "Rockies catcher Hunter Goodman would be among the top hitters available this winter if the club were interested in fielding offers. There was buzz around Goodman at this year’s trade deadline, but Colorado didn’t seem overly inclined to move him. Jon Morosi of MLB Network noted that other teams expect the Rockies to be more willing to entertain a trade this winter.",
-    "The 27-year-old Goodman is under team control through 2029. We project him to make $6.2MM in his first trip through arbitration. The reasonable cost and years of control would likely make the asking price for Goodman quite high. He’s the centerpiece of the offense and president of baseball operations Paul DePodesta didn’t sound eager to part with him or any other member of the lineup at the GM Meetings last week.",
-    "“Some of the position players we have, I think it will be much harder for us to trade because we feel like that’s a strength,” DePodesta told reporters, including Kevin Henry of the Denver Gazette. “So we want to be careful about not taking too much away from that. But I think we have to be open-minded.”",
-    "Goodman followed up a breakout 2025 with another strong season this past year. He launched 41 home runs and slugged.529, both top-four marks in the National League. Goodman didn’t just feast at hitter-friendly Coors Field, either. He actually had a.882 OPS on the road and a sub-.800 OPS at home. He hit 25 of his home runs away from Coors."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/HunterGoodman-1024x683.jpg",
-   "players": [
-    [
-     "Hunter Goodman",
-     696100
     ]
    ]
   },
