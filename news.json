@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-01T22:20:32.228Z",
+ "updated": "2026-12-01T22:30:37.578Z",
  "articles": [
+  {
+   "title": "Rockies Designate Blas Castano For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/12/rockies-designate-blas-castano-for-assignment.html",
+   "date": "2026-12-01T22:26:39.000Z",
+   "teams": [
+    "COL"
+   ],
+   "body": [
+    "The Rockies officially announced their trade with the White Sox, with Rikuu Nishida coming to Colorado for minor league southpaw Garrett Brewer. To create a 40-man roster spot for Nishida, the Rox have designated right-hander Blas Castano for assignment."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/BlasCastano-Rockies-1024x683.jpg",
+   "players": [
+    [
+     "Blas Castano",
+     680604
+    ],
+    [
+     "Rikuu Nishida",
+     807747
+    ]
+   ]
+  },
   {
    "title": "Padres Sign Seiya Suzuki",
    "link": "https://www.mlbtraderumors.com/2026/12/padres-to-sign-seiya-suzuki.html",
@@ -506,7 +528,7 @@
     "CHC"
    ],
    "body": [
-    "DEC. 1: Itoh inked a one-year, $8MM guarantee that includes an $11MM club option or a $1MM buyout for 2028, according to Meghan Montemmuro of the Chicago Tribune. Depending on whether the option is exercised, the Cubs will owe a posting fee ranging from $1.6MM to $3.36MM.",
+    "DEC. 1: Itoh inked a one-year, $8MM guarantee that includes an $11MM club option or a $1MM buyout for 2028, according to Meghan Montemmuro of the Chicago Tribune. The Cubs are on the hook for a $1.6MM posting fee.",
     "NOV. 27: The Cubs and right-hander Hiromi Itoh have agreed to a deal, reports Robert Murray of FanSided. The specifics of the agreement have not yet been publicly reported. Itoh was posted by the Hokkaido Nippon-Ham Fighters of Japan’s Nippon Professional Baseball. The Cubs will also owe the Fighters a posting fee, the size of which will depend upon the size of Itoh’s guarantee. Chicago has an open 40-man roster spot but also has agreed to a deal with Ryan Yarbrough.",
     "Itoh, 29, has an excellent track record in Japan but he comes to MLB with questions about how well he lines up against MLB hitters. The NPB numbers are unquestionably impressive. He has thrown just over 1,000 innings with a 2.92 earned run average. He won the Sawamura Award, Japan’s equivalent of the Cy Young, in 2025. That year, he had a 2.52 ERA over 27 starts. His 24.5% strikeout rate was strong and his 3.6% walk rate outstanding.",
     "His 2026 numbers weren’t quite as gaudy but he still performed well. He took the ball 26 times for the Fighters and finished the season with a 3.23 ERA. His strikeout rate dipped a few ticks to 21.8%. His 4.7% walk rate trended in the wrong direction but was still a great figure."
@@ -7790,36 +7812,6 @@
     [
      "Ryan Helsley",
      664854
-    ]
-   ]
-  },
-  {
-   "title": "Rockies Select Three Players",
-   "link": "https://www.mlbtraderumors.com/2026/11/rockies-select-three-players.html",
-   "date": "2026-11-17T23:27:28.000Z",
-   "teams": [
-    "COL"
-   ],
-   "body": [
-    "The Rockies selected the contracts of catcher Bryant Betancourt and right-handers Jackson Cox and Jack Mahoney, per a team announcement. Colorado’s 40-man roster is now at 39 players.",
-    "Cox was a second-round pick in 2022. Injuries have slowed his rise through the system. His first pro season was cut short by an elbow issue that required Tommy John surgery. After missing the entire 2024 campaign, Cox made 23 starts at Single-A in 2025.",
-    "The 23-year-old Cox made the jump to Double-A this past season. He recorded a 4.25 ERA across a career-best 97 1/3 innings. Cox had a strong 30.9% strikeout rate and kept his walk rate under 10%. MLB Pipeline ranks him eighth among the Rockies’ prospects. Brendan Gawlowski of FanGraphs was a bit lower on Cox, ranking him 20th heading into the season.",
-    "Betancourt hit.271 with a career-high 17 home runs between Double-A and Triple-A in 2026. He makes plenty of contact, but hadn’t shown much power until this year. The 23-year-old struggled when he reached the highest minor-league level. Betancourt posted a 79 wRC+ in 38 games with Albuquerque.",
-    "Mahoney hit a similar road bump when he made it to Triple-A. After 13 starts with a sub-2.00 ERA at Double-A, he moved on to Albuquerque. The 25-year-old was knocked around for 23 earned runs in 33 1/3 innings with the Isotopes. Mahoney throws strikes, but he’s had a tough time missing bats as he’s moved through the minor league ranks. Colorado tends to churn through arms, so Mahoney could get a look with the big-league club sometime in 2027."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/BryantBetancourt-1024x683.jpg",
-   "players": [
-    [
-     "Bryant Betancourt",
-     700164
-    ],
-    [
-     "Jackson Cox",
-     702484
-    ],
-    [
-     "Jack Mahoney",
-     694968
     ]
    ]
   },
