@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-01T14:30:39.848Z",
+ "updated": "2026-12-01T14:40:36.024Z",
  "articles": [
+  {
+   "title": "Marlins To Sign Randal Grichuk",
+   "link": "https://www.mlbtraderumors.com/2026/12/marlins-sign-randal-grichuk.html",
+   "date": "2026-12-01T14:34:59.000Z",
+   "teams": [
+    "MIA"
+   ],
+   "body": [
+    "The Marlins and veteran outfielder Randal Grichuk are in agreement on a one-year, $5MM contract for the 2027 season, reports Jeff Passan of ESPN. The contract will pay him a $1MM signing bonus and a $4MM salary. He can add additional earnings via incentives, Jon Heyman of the New York Post adds."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/randal-grichuk-white-sox-1024x719.jpg",
+   "players": [
+    [
+     "Randal Grichuk",
+     545341
+    ]
+   ]
+  },
   {
    "title": "Red Sox To Sign Aaron Civale",
    "link": "https://www.mlbtraderumors.com/2026/12/red-sox-to-sign-aaron-civale.html",
@@ -11,13 +29,42 @@
    "body": [
     "The Red Sox are signing veteran right-hander Aaron Civale, reports Jon Heyman of the New York Post. It’s a one-year, $4MM deal with a club option for 2028, per Chris Cotillo of MassLive.com. Civale split last season between the Athletics and the Cubs. He’s a client of Jack Toffey Sports Management.",
     "Civale opened the year in the A’s rotation. He struggled through 16 appearances, posting a 5.42 ERA and a career-low 17.0% strikeout rate. Chicago picked him up through a minor trade in mid-July. The Cubs installed Civale in the bullpen and he pitched well to close the year. Civale notched a 1.72 ERA and even picked up a couple of saves.",
-    "It’s now two years in a row that Civale has been an underwhelming starter and a solid reliever. He scuffled through 18 starts with the Brewers and White Sox in 2025. Once again, the Cubs snagged him to close the season. He permitted three earned runs over 13 innings of relief in September of that year."
+    "It’s now two years in a row that Civale has been an underwhelming starter and a solid reliever. He scuffled through 18 starts with the Brewers and White Sox in 2025. Once again, the Cubs snagged him to close the season. He permitted three earned runs over 13 innings of relief in September of that year.",
+    "Civale is the type of flexible arm that should be useful on a Boston roster largely set in the rotation. The Red Sox have a sturdy top four of Garrett Crochet, Payton Tolle, Ranger Suarez, and Jake Bennett. Brayan Bello has the inside track on the No. 5 spot, with Tanner Houck in long relief. Boston felt comfortable enough with that setup that it dealt depth starter Johan Oviedo to the Diamondbacks."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/AaronCivale-1024x683.jpg",
    "players": [
     [
      "Aaron Civale",
      650644
+    ],
+    [
+     "Garrett Crochet",
+     676979
+    ],
+    [
+     "Payton Tolle",
+     801139
+    ],
+    [
+     "Ranger Suarez",
+     624133
+    ],
+    [
+     "Jake Bennett",
+     687562
+    ],
+    [
+     "Brayan Bello",
+     678394
+    ],
+    [
+     "Tanner Houck",
+     656557
+    ],
+    [
+     "Johan Oviedo",
+     670912
     ]
    ]
   },
@@ -9756,26 +9803,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/joel-mckeithan-coach-1024x683.jpg",
    "players": []
-  },
-  {
-   "title": "Marlins Release Bradley Blalock",
-   "link": "https://www.mlbtraderumors.com/2026/11/marlins-release-bradley-blalock.html",
-   "date": "2026-11-04T00:36:19.000Z",
-   "teams": [
-    "MIA"
-   ],
-   "body": [
-    "The Marlins released right-hander Bradley Blalock, according to the MLB.com transaction tracker. Kevin Barral of Fish On First suggests that the 25-year-old is likely to pursue an overseas opportunity. Miami’s 40-man roster tally drops to 35.",
-    "Blalock spent one season in South Florida. The Marlins acquired him from the Rockies in January. Blalock made four MLB appearances in a mop-up role, allowing seven runs in 11 1/3 innings. He spent the rest of the season working as a starting pitcher with Triple-A Jacksonville. Blalock pitched 110 frames with a 5.56 ERA in the minors. He recorded roughly average strikeout (21.2%), walk (9.5%), and ground-ball (46.5%) marks.",
-    "A former 32nd round draft pick, Blalock has pitched parts of three seasons in MLB. He has allowed nearly eight earned runs per nine innings across 100 2/3 career frames. The 6’2″ righty also has an unimpressive 6.53 ERA at the Triple-A level, but some of that is driven by a nightmare season in the extremely hitter-friendly setting with the Rox’s affiliate in Albuquerque. Blalock throws seven pitches and averaged 96 mph with his fastball during his MLB work this year."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/01/bradley-blalock-rockies-1024x683.jpg",
-   "players": [
-    [
-     "Bradley Blalock",
-     687134
-    ]
-   ]
   },
   {
    "title": "Eight Players Receive Qualifying Offers",
