@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-01T17:20:42.994Z",
+ "updated": "2026-12-01T17:30:35.600Z",
  "articles": [
+  {
+   "title": "Pirates Sign Connor Wong",
+   "link": "https://www.mlbtraderumors.com/2026/12/pirates-to-sign-connor-wong.html",
+   "date": "2026-12-01T17:23:28.000Z",
+   "teams": [
+    "PIT"
+   ],
+   "body": [
+    "Dec. 1: Pittsburgh has officially announced the Wong signing. The contract incentives are tied to games played, per MLBTR contributor Ethan Hullihen. Wong will receive an extra $35K for 50 and 60 games started at catcher. He’ll get another $40K for reaching 70 and 80 starts.",
+    "Nov. 30: The Pirates are signing catcher Connor Wong to a major league deal, per Colin Beazley of the Pittsburgh Post-Gazette. Wong was recently non-tendered by the Red Sox. It’s a $1.225MM agreement with another $150K available in incentives, reports Alex Stumpf.",
+    "Pittsburgh recently sent catcher Henry Davis to the Diamondbacks in the trade that netted Tim Tawa. The club will quickly fill the void behind Rafael Flores by bringing in Wong. Wong split the catching duties with Carlos Narvaez in Boston to begin last season, then with Adley Rutschman after he joined the club. Wong was bumped off the roster after another catcher trade, with Nick Fortes heading to Boston. Wong is under team control through 2028.",
+    "Wong slashed.233/.308/.348 with four homers across 238 plate appearances in 2026. It was a decent bounce-back campaign after he was virtually unusable in 2025. Wong emerged as an everyday option for Boston in 2023. He had an excellent season the following year, hitting.280 with 13 homers in a career-high 487 plate appearances."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/11/connor-wong-red-sox-1024x717.jpg",
+   "players": [
+    [
+     "Connor Wong",
+     657136
+    ],
+    [
+     "Henry Davis",
+     680779
+    ],
+    [
+     "Tim Tawa",
+     694374
+    ],
+    [
+     "Rafael Flores",
+     804668
+    ],
+    [
+     "Carlos Narvaez",
+     665966
+    ],
+    [
+     "Adley Rutschman",
+     668939
+    ],
+    [
+     "Nick Fortes",
+     663743
+    ]
+   ]
+  },
   {
    "title": "Tigers Designate Brenan Hanifee For Assignment",
    "link": "https://www.mlbtraderumors.com/2026/12/tigers-designate-brenan-hanifee-for-assignment.html",
@@ -1498,51 +1543,6 @@
     [
      "Alex Vesia",
      681911
-    ]
-   ]
-  },
-  {
-   "title": "Pirates To Sign Connor Wong",
-   "link": "https://www.mlbtraderumors.com/2026/11/pirates-to-sign-connor-wong.html",
-   "date": "2026-11-30T18:45:28.000Z",
-   "teams": [
-    "PIT"
-   ],
-   "body": [
-    "The Pirates are signing catcher Connor Wong to a major league deal, per Colin Beazley of the Pittsburgh Post-Gazette. Wong was recently non-tendered by the Red Sox. It’s a $1.225MM agreement with another $150K available in incentives, reports Alex Stumpf.",
-    "Pittsburgh recently sent catcher Henry Davis to the Diamondbacks in the trade that netted Tim Tawa. The club will quickly fill the void behind Rafael Flores by bringing in Wong. Wong split the catching duties with Carlos Narvaez in Boston to begin last season, then with Adley Rutschman after he joined the club. Wong was bumped off the roster after another catcher trade, with Nick Fortes heading to Boston. Wong is under team control through 2028.",
-    "Wong slashed.233/.308/.348 with four homers across 238 plate appearances in 2026. It was a decent bounce-back campaign after he was virtually unusable in 2025. Wong emerged as an everyday option for Boston in 2023. He had an excellent season the following year, hitting.280 with 13 homers in a career-high 487 plate appearances.",
-    "The 30-year-old Wong is an offensive upgrade over Davis, but a clear step back with the glove. He’s recorded -19 Defensive Runs Saved over the past three seasons. Statcast’s Fielding Run Value had Wong at -9 in 2026. The majority of that grade comes from a -8 Framing value. Wong ranked in the fourth percentile as a framer this past season."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2025/11/connor-wong-red-sox-1024x717.jpg",
-   "players": [
-    [
-     "Connor Wong",
-     657136
-    ],
-    [
-     "Henry Davis",
-     680779
-    ],
-    [
-     "Tim Tawa",
-     694374
-    ],
-    [
-     "Rafael Flores",
-     804668
-    ],
-    [
-     "Carlos Narvaez",
-     665966
-    ],
-    [
-     "Adley Rutschman",
-     668939
-    ],
-    [
-     "Nick Fortes",
-     663743
     ]
    ]
   },
