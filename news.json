@@ -1,6 +1,61 @@
 {
- "updated": "2026-11-30T23:50:31.846Z",
+ "updated": "2026-12-01T00:00:41.112Z",
  "articles": [
+  {
+   "title": "Phillies In Talks With Ramon Laureano",
+   "link": "https://www.mlbtraderumors.com/2026/11/phillies-talks-sign-ramon-laureano.html",
+   "date": "2026-11-30T23:55:24.000Z",
+   "teams": [
+    "PHI"
+   ],
+   "body": [
+    "The Phillies added one outfielder earlier today when they agreed to a one-year, $12MM contract with former Jays and D-backs center fielder Daulton Varsho. They’re not done adding to the outfield, it seems. Jon Heyman of the New York Post reports that the Phils are in “serious” talks with veteran Ramon Laureano."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/ramon-laureano-outfielder-1024x683.jpg",
+   "players": [
+    [
+     "Ramon Laureano",
+     657656
+    ],
+    [
+     "Daulton Varsho",
+     662139
+    ]
+   ]
+  },
+  {
+   "title": "Phillies To Sign Gleyber Torres",
+   "link": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
+   "date": "2026-11-30T23:50:26.000Z",
+   "teams": [
+    "PHI"
+   ],
+   "body": [
+    "The Phillies are reportedly in agreement with Gleyber Torres on a one-year, $12MM contract. Philadelphia has multiple vacancies on the 40-man roster to finalize the signings of both Torres and center fielder Daulton Varsho. Torres is represented by Octagon.",
+    "This is a cheaper alternative to bringing Luis Arraez back to play second base. (It also very likely ends their reported interest in Brandon Lowe.) Torres is limited to a one-year term on the heels of a decent but injury-shortened season with Detroit. The three-time All-Star twice landed on the injured list for oblique strains and only appeared in 96 games, his lowest in any 162-game schedule.",
+    "The righty-swinging infielder batted.260/.364/.363 across 420 plate appearances. Torres continued to show the plate discipline and contact skills that have been a hallmark throughout his career. His power production was way down, however, as he only managed eight homers with a career-low.103 ISO (slugging minus batting average).",
+    "Torres averaged a paltry 86.2 mph on his batted balls, down four ticks from the previous season. His average bat speed fell by two miles per hour. It’s possible that’s due to the injury, as it certainly wouldn’t be a surprise if the side pain prevented him from swinging at full strength. Torres indeed seemed to be hampered physically down the stretch. He was hitting.280/.395/.395 when he landed on the IL for the second time on June 16. After returning from a month-long absence, he batted.244/.339/.338 in the second half."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-08T232931Z_1521666035_MT1USATODAY29767944_RTRMADP_3_MLB-MINNESOTA-TWINS-AT-DETROIT-TIGERS-1024x683.jpg",
+   "players": [
+    [
+     "Gleyber Torres",
+     650402
+    ],
+    [
+     "Daulton Varsho",
+     662139
+    ],
+    [
+     "Luis Arraez",
+     650333
+    ],
+    [
+     "Brandon Lowe",
+     664040
+    ]
+   ]
+  },
   {
    "title": "Cubs Sign Teruaki Sato",
    "link": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html",
@@ -154,31 +209,6 @@
     [
      "JoJo Romero",
      668941
-    ]
-   ]
-  },
-  {
-   "title": "Phillies To Sign Gleyber Torres",
-   "link": "https://www.mlbtraderumors.com/2026/11/phillies-to-sign-gleyber-torres.html",
-   "date": "2026-11-30T22:38:26.000Z",
-   "teams": [
-    "PHI"
-   ],
-   "body": [
-    "The Phillies are reportedly in agreement with Gleyber Torres on a one-year, $12MM contract. Jon Heyman of The New York Post first reported the agreement, while Robert Murray of FanSided was on the contract terms.",
-    "Torres is a cheaper alternative to bringing Luis Arraez back to play second base. The three-time All-Star is limited to a one-year term on the heels of a decent but injury-shortened season with Detroit. Torres twice landed on the injured list for oblique strains and only appeared in 96 games, his lowest in any 162-game schedule.",
-    "The righty-swinging infielder batted.260/.364/.363 across 420 plate appearances. Torres continued to show the plate discipline and contact skills that have been a hallmark throughout his career. His power production was way down, however, as he only managed eight homers with a career-low.103 ISO (slugging minus batting average).",
-    "Torres averaged a paltry 86.2 mph on his batted balls this year, down four ticks from the previous season. His average bat speed fell by two miles per hour. It’s possible that’s due to the injury, as it certainly wouldn’t be a huge surprise if the side pain prevented him from swinging at full strength. Torres indeed seemed to be hampered physically down the stretch. He was hitting.280/.395/.395 when he landed on the IL for the second time on June 16. After returning from a month-long absence, he batted.244/.339/.338 in the second half."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-08T232931Z_1521666035_MT1USATODAY29767944_RTRMADP_3_MLB-MINNESOTA-TWINS-AT-DETROIT-TIGERS-1024x683.jpg",
-   "players": [
-    [
-     "Gleyber Torres",
-     650402
-    ],
-    [
-     "Luis Arraez",
-     650333
     ]
    ]
   },
@@ -8112,30 +8142,6 @@
     [
      "Ryan Walker",
      676254
-    ]
-   ]
-  },
-  {
-   "title": "Five Teams Interested In A.J. Minter",
-   "link": "https://www.mlbtraderumors.com/2026/11/five-teams-interested-in-a-j-minter.html",
-   "date": "2026-11-16T03:44:40.000Z",
-   "teams": [
-    "PHI",
-    "KC",
-    "TEX",
-    "TOR",
-    "WSH"
-   ],
-   "body": [
-    "The Royals, Rangers, Phillies, Nationals, and Blue Jays are some of the teams involved in A.J. Minter’s market, MLB Network’s Jon Morosi reports. The veteran left-hander is a free agent for the second time in his career, following the expiration of the two-year, $22MM deal he signed with the Mets during the 2024-25 offseason.",
-    "Minter ended up appearing in only 36 games for New York, as a lat surgery in early May 2025 kept him off the mound for a little over a year. Finally returning this past May 26, Minter posted a 2.56 ERA, 4.3% walk rate, and 22% strikeout rate over 45 2/3 combined innings with the Mets and Twins, as Minnesota acquired the left-hander at the trade deadline.",
-    "Given that a hip surgery also cut short Minter’s 2024 season with the Braves, simply getting back to action was a nice outcome for Minter, on top of his solid bottom-line numbers. The advanced metrics were a little more unusual, as Minter’s walk rate was a career best over a full season (and way below his previous 8.6% career average) while his strikeout rate was a career worst, and significant below the 29.4K% he posted from 2017-25."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/AJMinter-Twins-1024x683.jpg",
-   "players": [
-    [
-     "A.J. Minter",
-     621345
     ]
    ]
   },
