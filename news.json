@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-01T01:50:33.817Z",
+ "updated": "2026-12-01T02:00:38.754Z",
  "articles": [
+  {
+   "title": "Padres Among Teams Showing Interest In Rafael Devers",
+   "link": "https://www.mlbtraderumors.com/2026/11/padres-among-teams-showing-interest-in-rafael-devers.html",
+   "date": "2026-12-01T01:51:23.000Z",
+   "teams": [
+    "SD",
+    "SF"
+   ],
+   "body": [
+    "The Giants at least considered the idea of moving Rafael Devers at the trade deadline, and the Padres were known to have some level of interest. This interest has continued into the offseason, as The Athletic’s Ken Rosenthal, Dennis Lin, and Will Sammon report that the Padres are one of “multiple teams” who have discussed Devers in fresh negotiations.",
+    "An unnamed “high-ranking Padres official” downplayed the speculation, saying no “meaningful discussions had recently taken place” between San Diego and San Francisco. Another source said the Giants are “not very far along” in talks with any suitor, so it remains unclear if there’s any real chance Devers could be moved before the lockout on Tuesday evening, or even at all during the offseason.",
+    "Ty France was re-signed by the Padres during their wild blitz of moves on Sunday evening, seemingly locking up the first base spot. If Devers was therefore acquired in a blockbuster trade, San Diego would have to basically use him only as a DH, unless Devers occasionally spelled Manny Machado at Devers’ old position of third base. It could also be that the Padres explored a Devers deal before San Diego opted for the relatively less-complicated option of just re-signing France, and spending much of its available payroll capacity on France, Seiya Suzuki, Michael King, Bryan Abreu, and Shane Bieber all within an hour’s time on Sunday."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/2026-09-12T040830Z_1784945770_MT1USATODAY29796301_RTRMADP_3_MLB-SAN-DIEGO-PADRES-AT-SAN-FRANCISCO-GIANTS-1024x682.jpg",
+   "players": [
+    [
+     "Rafael Devers",
+     646240
+    ],
+    [
+     "Ty France",
+     664034
+    ],
+    [
+     "Manny Machado",
+     592518
+    ],
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Bryan Abreu",
+     650556
+    ],
+    [
+     "Shane Bieber",
+     669456
+    ]
+   ]
+  },
   {
    "title": "Jays Notes: Arozarena, Lowe, Chisholm",
    "link": "https://www.mlbtraderumors.com/2026/11/jays-notes-arozarena-lowe-chisholm.html",
@@ -8512,46 +8557,6 @@
     [
      "Munetaka Murakami",
      808959
-    ]
-   ]
-  },
-  {
-   "title": "Giants Notes: Rotation, Bullpen, Catcher",
-   "link": "https://www.mlbtraderumors.com/2026/11/giants-notes-rotation-bullpen-catcher.html",
-   "date": "2026-11-14T05:41:25.000Z",
-   "teams": [
-    "SF"
-   ],
-   "body": [
-    "The Giants have made no secret of their desire to add at least one starter. They’re not planning to make a run at Tarik Skubal and seem to be out on Trevor Rogers, who’s attached to draft compensation via the qualifying offer. San Francisco has been loosely linked to Freddy Peralta and to NPB righty Kaima Taira, though there’s a decent chance they look more to the middle tiers of the market.",
-    "Logan Webb and Landen Roupp are the only two starters locked into the season-opening rotation. President of baseball operations Buster Posey has implicitly suggested that next season might be something of a bridge year with most of their top prospect talent in the lower minors. However, USA Today’s Bob Nightengale writes that they’re continuing to rebuff teams who call about Webb.",
-    "That’s not surprising, as the Giants publicly shot down speculation about trading their ace early in deadline season. Webb is signed for two more seasons. There’s a reasonable argument for listening on him if the Giants aren’t going to make an all-in push next year, but the organization clearly doesn’t want to embark on a full rebuild either. If they were going to listen on Webb, it’d have made more sense to do it over the summer when they were en route to a 97-loss season."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-08-19T234250Z_313218880_MT1USATODAY29621371_RTRMADP_3_MLB-SAN-FRANCISCO-GIANTS-AT-CLEVELAND-GUARDIANS-1024x683.jpg",
-   "players": [
-    [
-     "Tarik Skubal",
-     669373
-    ],
-    [
-     "Trevor Rogers",
-     669432
-    ],
-    [
-     "Freddy Peralta",
-     642547
-    ],
-    [
-     "Kaima Taira",
-     838343
-    ],
-    [
-     "Logan Webb",
-     657277
-    ],
-    [
-     "Landen Roupp",
-     694738
     ]
    ]
   },
