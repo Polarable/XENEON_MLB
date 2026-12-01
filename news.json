@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-01T15:10:33.020Z",
+ "updated": "2026-12-01T15:20:34.576Z",
  "articles": [
+  {
+   "title": "Padres, Mason Miller Agree To Extension",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
+   "date": "2026-12-01T15:13:16.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "The Padres have agreed to a contract extension with closer Mason Miller, reports Jeff Passan of ESPN. It’s a six-year, $83MM agreement, per Jon Heyman of the New York Post. Miller is represented by Covenant Sports Group."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/2026-09-20T035544Z_1201708110_MT1USATODAY29869128_RTRMADP_3_MLB-MIAMI-MARLINS-AT-SAN-DIEGO-PADRES-1024x683.jpg",
+   "players": [
+    [
+     "Mason Miller",
+     695243
+    ]
+   ]
+  },
   {
    "title": "Phillies To Sign Ramón Laureano",
    "link": "https://www.mlbtraderumors.com/2026/12/phillies-talks-sign-ramon-laureano.html",
@@ -34,9 +52,10 @@
     "MIA"
    ],
    "body": [
-    "The Marlins and veteran outfielder Randal Grichuk are in agreement on a one-year, $5MM contract for the 2027 season, reports Jeff Passan of ESPN. The contract will pay him a $1MM signing bonus and a $4MM salary. He can add additional earnings via incentives, Jon Heyman of the New York Post adds. Grichuk is represented by Paragon Sports International.",
+    "The Marlins and veteran outfielder Randal Grichuk are in agreement on a one-year, $5MM contract for the 2027 season, reports Jeff Passan of ESPN. The Paragon Sports International client will receive a $1MM signing bonus and a $4MM salary. MLBTR’s Tim Dierkes reports that Grichuk can earn an extra $500K via incentives: $250K for reaching 200 plate appearances and another $250K at 275 plate appearances.",
     "Grichuk heads to Miami after splitting the 2026 season between the Yankees and White Sox. He struggled badly in 33 plate appearances with the Yanks and was cut loose, but the veteran lefty masher caught fire when the South Siders picked him up. In 247 plate appearances for Chicago, Grichuk posted a monstrous.299/.328/.598 batting line (152 wRC+) with 15 home runs, 21 doubles and a pair of triples.",
-    "As is typical for Grichuk, a disproportionate amount of his production came versus lefties. His right-handed bat thrived in platoon situations, with an even more eye-popping.327/.371/.655 showing in 178 trips to the plate against lefties."
+    "As is typical for Grichuk, a disproportionate amount of his production came versus lefties. His right-handed bat thrived in platoon situations, with an even more eye-popping.327/.371/.655 showing in 178 trips to the plate against lefties. He took 100 plate appearances against right-handers and didn’t draw a walk in that time, batting.220/.216/.420.",
+    "Earlier in his career, Grichuk was a viable option in center field. That’s no longer the case. He has just two innings in center over the past three seasons and has otherwise worked in the corners and at designated hitter."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/randal-grichuk-white-sox-1024x719.jpg",
    "players": [
