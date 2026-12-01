@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-01T05:00:36.971Z",
+ "updated": "2026-12-01T05:10:35.359Z",
  "articles": [
+  {
+   "title": "Pirates Sign Nick Robertson To Minors Contract",
+   "link": "https://www.mlbtraderumors.com/2026/11/pirates-sign-nick-robertson-to-minors-contract.html",
+   "date": "2026-12-01T05:07:43.000Z",
+   "teams": [
+    "PIT"
+   ],
+   "body": [
+    "The Pirates have signed right-hander Nick Robertson to a minor league deal, according to 7 News’ Ari Alexander. The contract includes an invitation to Pittsburgh’s big league spring camp.",
+    "All of Robertson’s MLB experience came during the 2023-24 seasons, when he posted a 5.30 ERA, 24.8% strikeout rate, and 6.8% walk rate over 35 2/3 innings with the Dodgers, Red Sox, Cardinals, and Blue Jays. Robertson has been involved in a couple of memorable trades — the 2023 deadline deal that sent Enrique Hernandez from Boston back to Los Angeles, and the December 2023 trade that saw the Sox flip Robertson and fellow righty Victor Santos to St. Louis for Tyler O’Neill.",
+    "After a lone appearance with the Jays at the end of the 2024 season, Robertson spent 2025 with the Royals and Astros’ Triple-A clubs, and he returned back to the Dodgers on another minors contract for the 2026 campaign. He didn’t get a call up to the L.A. roster despite some eye-popping numbers, such as a 1.13 ERA, 31.8% strikeout rate, and 8.4% walk rate over 55 2/3 combined innings at the Double-A and Triple-A levels."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2024/08/USATSI_23208199-1024x683.jpg",
+   "players": [
+    [
+     "Enrique Hernandez",
+     571771
+    ],
+    [
+     "Tyler O’Neill",
+     641933
+    ]
+   ]
+  },
   {
    "title": "Tigers Sign Dylan Ross To Minor League Deal",
    "link": "https://www.mlbtraderumors.com/2026/11/tigers-sign-dylan-ross-to-minor-league-deal.html",
@@ -9845,28 +9869,6 @@
     [
      "Jhostynxon García",
      691373
-    ]
-   ]
-  },
-  {
-   "title": "Mariners To Claim Isaac Mattson",
-   "link": "https://www.mlbtraderumors.com/2026/11/mariners-claim-isaac-mattson-waivers-pirates.html",
-   "date": "2026-11-02T19:34:59.000Z",
-   "teams": [
-    "PIT",
-    "SEA"
-   ],
-   "body": [
-    "The Mariners have claimed right-hander Isaac Mattson off waivers from the Pirates, MLBTR has learned. Pittsburgh hadn’t designated him for assignment, so it seems they instead quietly placed him on outright waivers at some point in the past couple days. Seattle’s 40-man roster is now four players over capacity, so they’ll need to subtract four players at some point prior to today’s deadline to get back down to 40.",
-    "Mattson, 31, has pitched in each of the past three seasons with the Pirates. He was a particularly solid arm for them in 2025, when he tallied a dozen holds and notched a spectacular 2.45 ERA with a 22.7% strikeout rate and 9.6% walk rate.",
-    "Mattson’s results went the wrong direction in 2026. Mattson was roughed up for a 5.35 ERA, although a weighty.347 average on balls in play and 68% strand rate were both well out of line with his career norms. Mattson did give up far too much hard contact (92.1 mph average exit velocity, 52.1% hard-hit rate), so the bloated ERA can’t be attributed solely to poor fortune on balls in play, but there’s still reason to forecast some positive/favorable regression for the righty.",
-    "In three seasons with the Bucs, Mattson logged a 3.83 ERA and 20 holds in 91 2/3 innings. He sits 94.2 mph on a four-seamer he uses at a nearly 75% clip, mixing in a relatively rare slider and changeup in a three-pitch repertoire. He also had a curveball early in his career, when he debuted with the 2021 Orioles, but he shelved that pitch back in 2024."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/isaac-mattson-pirates-1024x683.jpg",
-   "players": [
-    [
-     "Isaac Mattson",
-     676755
     ]
    ]
   }
