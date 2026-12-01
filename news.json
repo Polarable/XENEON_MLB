@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-01T04:10:31.139Z",
+ "updated": "2026-12-01T04:20:33.394Z",
  "articles": [
+  {
+   "title": "Rays To Sign Jeffrey Springs",
+   "link": "https://www.mlbtraderumors.com/2026/11/rays-to-sign-jeffrey-springs.html",
+   "date": "2026-12-01T04:13:23.000Z",
+   "teams": [
+    "TB"
+   ],
+   "body": [
+    "The Rays are bringing back free agent left-hander Jeffrey Springs on a one-year, $4MM deal, report Will Sammon and Ken Rosenthal of The Athletic. There are an additional $4MM in performance bonuses for the Alliance Sports Management client. The Rays have two openings on their 40-man roster and can finalize their agreements with Springs and Matthew Boyd without any additional moves."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2023/04/jeffrey-springs-rays-1024x675.jpg",
+   "players": [
+    [
+     "Jeffrey Springs",
+     605488
+    ],
+    [
+     "Matthew Boyd",
+     571510
+    ]
+   ]
+  },
+  {
+   "title": "Red Sox Looking To Supplement Pitching Depth",
+   "link": "https://www.mlbtraderumors.com/2026/11/red-sox-looking-to-supplement-pitching-depth.html",
+   "date": "2026-12-01T04:10:09.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox made an early strike in free agency with the Jake Bauers signing. They’ve gone very quiet since then, sitting out the hectic past couple weeks on the free agent front. They haven’t added anyone since acquiring backup catcher Nick Fortes from Tampa Bay around the tender deadline.",
+    "While it doesn’t appear Boston is hunting any massive moves in the next 25 hours, they’re evidently poking around the pitching market. Jen McCaffrey of The Athletic and Chris Cotillo of MassLive each write that the Sox are looking for a rotation depth acquisition, preferably before the lockout. That’d help backfill after they traded Johan Oviedo to Arizona a couple weeks ago.",
+    "Cotillo writes that Northeastern product Aaron Civale is among the players on the Sox’ radar. The veteran righty opened this past season in the A’s rotation. He was knocked around for a 5.42 ERA over 16 appearances and released in June. Civale signed with the Cubs and pitched much better in a multi-inning relief capacity. He fired 36 2/3 frames of 1.73 ERA ball with a roughly average 22% strikeout rate and 8% walk percentage.",
+    "The 31-year-old Civale surely netted himself another major league deal with that finish. It’s likely to be a modest one-year guarantee, probably similar to the $6MM he commanded from the A’s last winter. Civale has spent the majority of his career as a starter but has been bounced to the bullpen midseason in each of the last two years. That versatility would be welcome for a Boston team that probably doesn’t want to invest too heavily in a pitcher who might be in a swing role."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-08-23T220932Z_469848147_MT1USATODAY29649152_RTRMADP_3_MLB-CHICAGO-CUBS-AT-SEATTLE-MARINERS-1024x683.jpg",
+   "players": [
+    [
+     "Jake Bauers",
+     641343
+    ],
+    [
+     "Nick Fortes",
+     663743
+    ],
+    [
+     "Johan Oviedo",
+     670912
+    ],
+    [
+     "Aaron Civale",
+     650644
+    ]
+   ]
+  },
   {
    "title": "Royals To Sign Myles Straw",
    "link": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html",
@@ -9,13 +64,23 @@
     "KC"
    ],
    "body": [
-    "The Royals have agreed to a contract with outfielder Myles Straw, Sportsnet’s Ben Nicholson-Smith reports. Kansas City has a full 40-man roster, so a corresponding move will need to be made before Straw’s deal is finalized. Straw is represented by Frontline."
+    "The Royals have agreed to a contract with outfielder Myles Straw, Sportsnet’s Ben Nicholson-Smith reports. The Athletic’s Chandler Rome reports that Straw’s deal is a one-year pact worth $4.5MM, with up to $1.5MM more available in bonuses. Kansas City has a full 40-man roster, so a corresponding move will need to be made before Straw’s deal is finalized. Straw is represented by Frontline.",
+    "The Blue Jays bought out (for $1.75MM) their $8MM club option on Straw’s services following the season, sending the 32-year-old into free agency for the first time after nine Major League seasons. Straw signed a five-year, $25MM extension with the Guardians in April 2022 that contained two club options, and Cleveland actually covered that $1.75MM buyout as the final piece of the trade that sent Straw to Toronto prior to the 2025 season.",
+    "Toronto absorbed $11MM of the remaining salary on Straw’s contract in the deal, as the Blue Jays’ real goal was obtaining $2MM in international bonus pool money for what ended up being a failed attempt at signing Roki Sasaki. While Straw was overpaid in relation to his role as a backup outfielder, he did provide stellar defense, and was particularly useful in center field given how much time Daulton Varsho missed due to injuries. Straw was also a popular clubhouse presence, and was credited with helping create some of the chemistry the Jays rode to their AL pennant in 2025."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/04/USATSI_28775598-1024x683.jpg",
    "players": [
     [
      "Myles Straw",
      664702
+    ],
+    [
+     "Roki Sasaki",
+     808963
+    ],
+    [
+     "Daulton Varsho",
+     662139
     ]
    ]
   },
@@ -863,7 +928,7 @@
    ]
   },
   {
-   "title": "White Sox To Sign Tyrone Taylor",
+   "title": "White Sox Sign Tyrone Taylor",
    "link": "https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html",
    "date": "2026-11-30T20:24:44.000Z",
    "teams": [
@@ -8641,30 +8706,6 @@
     [
      "Munetaka Murakami",
      808959
-    ]
-   ]
-  },
-  {
-   "title": "Rays Rumors: DeLuca, McClanahan, Pepiot, Rasmussen",
-   "link": "https://www.mlbtraderumors.com/2026/11/rays-rumors-deluca-mcclanahan-pepiot-rasmussen.html",
-   "date": "2026-11-14T03:50:59.000Z",
-   "teams": [
-    "TB"
-   ],
-   "body": [
-    "The Rays could make center fielder Jonny DeLuca available in trade this offseason, write Ken Rosenthal and Will Sammon of The Athletic. The idea would be to open center field for Victor Mesa Jr., who played mostly right field this year.",
-    "DeLuca is coming off a career-best year in his third season as a Ray. He stole 17 bases and connected 11 home runs while batting.266/.300/.429 in a career-high 370 plate appearances. He divided his defensive workload between center and right field, playing strong defense at both spots. The 28-year-old missed a month with a right hamstring strain but was on the field much more often than he had been in 2025. The Oregon product was limited to 20 games that year by a right shoulder strain and a left hamstring injury.",
-    "The righty-hitting DeLuca provides most of his value in a speed and defense capacity. He’s a serviceable but unexceptional hitter, batting.250/.295/.389 in his career. DeLuca has had reverse platoon splits, posting a.709 OPS against righties compared to a.642 mark versus left-handed pitching. He has an aggressive approach and doesn’t make a ton of hard contact. He’s an elite runner who rates as one of the rangiest defensive outfielders in the game. DeLuca is under arbitration control for three seasons and projected by MLBTR contributor Matt Swartz for a $1.7MM salary."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-10-28T015912Z_705053529_MT1USATODAY30201901_RTRMADP_3_MLB-WORLD-SERIES-MILWAUKEE-BREWERS-AT-TAMPA-BAY-RAYS-1024x682.jpg",
-   "players": [
-    [
-     "Jonny DeLuca",
-     676356
-    ],
-    [
-     "Victor Mesa Jr.",
-     683748
     ]
    ]
   },
