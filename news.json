@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-01T02:20:32.302Z",
+ "updated": "2026-12-01T02:30:35.940Z",
  "articles": [
+  {
+   "title": "Mariners To Reacquire José Caballero From Yankees",
+   "link": "https://www.mlbtraderumors.com/2026/11/mariners-to-reacquire-jose-caballero-from-yankees.html",
+   "date": "2026-12-01T02:24:39.000Z",
+   "teams": [
+    "NYY",
+    "SEA"
+   ],
+   "body": [
+    "8:24pm: New York receives pitching prospect Nathan Taylor and middle reliever Michael Rucker in return, reports Ken Rosenthal of The Athletic.",
+    "8:06pm: The Yankees are trading infielder José Caballero to the Mariners for a reliever and a pitching prospect, reports ESPN’s Jeff Passan. Caballero returns to the team with which he made his MLB debut in 2023.",
+    "Seattle’s front office has clearly made a point of improving the infield defense. The M’s allowed the fourth-highest batting average on ground balls (.261). Statcast’s Outs Above Average had their infield at an MLB-worst 39 plays below average. Defensive Runs Saved had their left side infielders, specifically, as the worst in the majors.",
+    "The M’s acquired 2025 Gold Glove third baseman Maikel Garcia from the Royals a couple weeks ago. They follow up by reuniting with Caballero, whose value lies mostly in his athleticism. He’s an excellent baserunner and quality defender who was a Gold Glove finalist in a utility capacity this year. Caballero played a career-high 579 innings at shortstop, where he accrued an excellent 13 DRS. Statcast’s Outs Above Average had him at a more modest +1 but has graded him as a slightly above-average defender there throughout his career. Caballero rates similarly highly as a second and third baseman."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-10T014533Z_234963444_MT1USATODAY29776020_RTRMADP_3_MLB-COLORADO-ROCKIES-AT-NEW-YORK-YANKEES-1024x683.jpg",
+   "players": [
+    [
+     "José Caballero",
+     676609
+    ],
+    [
+     "Michael Rucker",
+     621074
+    ],
+    [
+     "Maikel Garcia",
+     672580
+    ]
+   ]
+  },
   {
    "title": "Twins Sign Taj Bradley To Five-Year Extension",
    "link": "https://www.mlbtraderumors.com/2026/11/twins-taj-bradley-extension.html",
@@ -23,25 +53,6 @@
     [
      "Griffin Jax",
      643377
-    ]
-   ]
-  },
-  {
-   "title": "Mariners To Reacquire José Caballero From Yankees",
-   "link": "https://www.mlbtraderumors.com/2026/11/mariners-to-reacquire-jose-caballero-from-yankees.html",
-   "date": "2026-12-01T02:06:39.000Z",
-   "teams": [
-    "NYY",
-    "SEA"
-   ],
-   "body": [
-    "The Yankees are trading infielder José Caballero to the Mariners for a reliever and a prospect, reports ESPN’s Jeff Passan. Caballero returns to the team with which he made his MLB debut in 2023."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-10T014533Z_234963444_MT1USATODAY29776020_RTRMADP_3_MLB-COLORADO-ROCKIES-AT-NEW-YORK-YANKEES-1024x683.jpg",
-   "players": [
-    [
-     "José Caballero",
-     676609
     ]
    ]
   },
