@@ -1,36 +1,16 @@
 {
- "updated": "2026-12-01T15:40:39.721Z",
+ "updated": "2026-12-01T15:50:37.795Z",
  "articles": [
-  {
-   "title": "Padres, Mason Miller Agree To Extension",
-   "link": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
-   "date": "2026-12-01T15:13:16.000Z",
-   "teams": [
-    "SD"
-   ],
-   "body": [
-    "The Padres have agreed to a contract extension with closer Mason Miller, reports Jeff Passan of ESPN. It’s a six-year, $83MM agreement, per Jon Heyman of the New York Post. Heyman adds that Miller will earn a $5MM signing bonus. Miller is represented by Covenant Sports Group.",
-    "Miller will have an opt-out after four years, per Kevin Acee of the San Diego Union-Tribune. He’ll make $45MM over the first four years of the deal, which covers one year of free agency. Miller has a pair of $19MM player options for the final two years of the agreement. If he declines the first option, the Padres can retain him on a two-year, $65MM team option.",
-    "The team option pushes the maximum potential value of the deal to $110MM. It appears the Padres would have to decide on the final two years of the contract at once, choosing to pick up the team option for the duration of the deal if Miller were to decline his player option for 2031. Miller seems to have the flexibility of deciding on the 2031 and 2032 options separately.",
-    "It’s another big swing for a Padres organization that has gone on an impressive spending spree over the past few days. The club locks down the best closer in the sport through at least 2030. The extension could take care of three years of free agency depending on how the options play out."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/10/2026-09-20T035544Z_1201708110_MT1USATODAY29869128_RTRMADP_3_MLB-MIAMI-MARLINS-AT-SAN-DIEGO-PADRES-1024x683.jpg",
-   "players": [
-    [
-     "Mason Miller",
-     695243
-    ]
-   ]
-  },
   {
    "title": "Phillies To Sign Ramón Laureano",
    "link": "https://www.mlbtraderumors.com/2026/12/phillies-talks-sign-ramon-laureano.html",
-   "date": "2026-12-01T14:57:24.000Z",
+   "date": "2026-12-01T15:40:24.000Z",
    "teams": [
     "PHI"
    ],
    "body": [
-    "Dec. 1: The Phillies and Laureano have now agreed to terms, Heyman reports. The deal is pending a physical.",
+    "Dec. 1, 9:40am: Laureano is guaranteed $10MM, reports Bob Nightengale of USA Today.",
+    "8:57am: The Phillies and Laureano have now agreed to terms, Heyman reports. The deal is pending a physical.",
     "Nov. 30: The Phillies added one outfielder earlier today when they agreed to a one-year, $12MM contract with former Jays and D-backs center fielder Daulton Varsho. They’re not done adding to the outfield, it seems. Jon Heyman of the New York Post reports that the Phils are in “serious” talks with veteran Ramón Laureano.",
     "Laureano, 32, saw his 2026 season end in early June when he required surgery to repair a torn labrum in his right hip. He’d started the season well, batting.264/.320/.484 before falling into a disastrous slump in late April. He went just 13-for-91 with a 35.8% strikeout rate while playing through what was presumably considerable hip discomfort over the next month before conceding and undergoing surgery. That awful stretch left Laureano with just a.203/.286/.374 in 206 plate appearances overall.",
     "The ensuing procedure came with a recovery window of four to five months. It should leave Laureano in position for a largely normal offseason but obviously was a substantial enough rehab window that he wasn’t able to get back onto the field. Though Laureano hasn’t played in a big league game since May 30, he’s gotten some reps under his belt in the Dominican Winter League. It hasn’t been a productive stint, with Laureano hitting.179/.358/.308 in a small sample of 53 plate appearances."
@@ -44,6 +24,27 @@
     [
      "Daulton Varsho",
      662139
+    ]
+   ]
+  },
+  {
+   "title": "Padres, Mason Miller Agree To Extension",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
+   "date": "2026-12-01T15:13:16.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "The Padres have agreed to a contract extension with closer Mason Miller, reports Jeff Passan of ESPN. It’s a six-year, $83MM agreement, per Jon Heyman of the New York Post. Heyman adds that Miller will earn a $5MM signing bonus. Miller is represented by Covenant Sports Group.",
+    "Miller will have an opt-out after four years, per Kevin Acee of the San Diego Union-Tribune. He’ll make $45MM over the first four years of the deal, which covers one year of free agency. Miller has a pair of $19MM player options for the final two years of the agreement. If he declines the first option, the Padres can retain him on a two-year, $65MM team option.",
+    "The team option pushes the maximum potential value of the deal to $110MM. It appears the Padres would have to decide on the final two years of the contract at once, choosing to pick up the team option for the duration of the deal if Miller were to decline his player option for 2031. Miller seems to have the flexibility of deciding on the 2031 and 2032 options separately.",
+    "There’s another interesting wrinkle in the contract. Katie Woo of The Athletic reports that there are salary escalators tied to games started (h/t Dennis Lin of The Athletic, who relayed Woo’s info). That could hint at Miller’s potential trajectory with the club. He came up as a starter, but has been strictly a reliever since 2024."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/2026-09-20T035544Z_1201708110_MT1USATODAY29869128_RTRMADP_3_MLB-MIAMI-MARLINS-AT-SAN-DIEGO-PADRES-1024x683.jpg",
+   "players": [
+    [
+     "Mason Miller",
+     695243
     ]
    ]
   },
