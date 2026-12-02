@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-02T01:40:34.103Z",
+ "updated": "2026-12-02T01:50:31.924Z",
  "articles": [
+  {
+   "title": "Brewers Designate Garrett Stallings For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/12/brewers-designate-garrett-stallings-for-assignment.html",
+   "date": "2026-12-02T01:49:02.000Z",
+   "teams": [
+    "MIL"
+   ],
+   "body": [
+    "The Brewers announced that right-hander Garrett Stallings has been designated for assignment. The move opens up a 40-man roster spot for Michael Soroka, whose one-year, $16.5MM deal with the World Series champs is now official."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/06/Garrett_Stallings_Brewers-1024x682.jpg",
+   "players": [
+    [
+     "Garrett Stallings",
+     668831
+    ],
+    [
+     "Michael Soroka",
+     647336
+    ]
+   ]
+  },
+  {
+   "title": "Blue Jays, Giants Swap Carson Seymour For Brendan Cellucci",
+   "link": "https://www.mlbtraderumors.com/2026/12/giants-trade-carson-seymour-blue-jays.html",
+   "date": "2026-12-02T01:41:21.000Z",
+   "teams": [
+    "SF",
+    "TOR"
+   ],
+   "body": [
+    "The Blue Jays and Giants announced a pitching swap. Right-hander Carson Seymour goes from San Francisco to Toronto for lefty reliever Brendan Cellucci. Both players occupy 40-man roster spots, so no additional moves were necessary.",
+    "Seymour, who turns 28 in a few weeks, is a multi-inning depth arm. He has pitched in a long relief role for San Francisco over the last couple seasons, combining for a 4.66 earned run average through 67 2/3 innings. The 6’5″ righty has an underwhelming 16.6% strikeout rate and has allowed 15 home runs at the major league level.",
+    "The Kansas State product has shown more promise in the upper minors. Seymour is coming off a reasonable 3.79 ERA season in Triple-A. He started nine of 23 appearances and worked 76 innings in the minor leagues, where he struck out 22% of opponents against a 10% walk rate. Seymour has averaged 96-97 mph on both his sinker and four-seam fastball. He also sports a mid-90s cutter and an upper-80s slider while sporadically throwing a splitter to left-handed opponents.",
+    "Seymour still has a minor league option remaining. He’d primarily been a starter in the minors before this year but probably fits better in relief unless he can find a more reliable weapon against lefty batters."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/carson-seymour-giants-1024x683.jpg",
+   "players": [
+    [
+     "Carson Seymour",
+     693313
+    ],
+    [
+     "Brendan Cellucci",
+     676454
+    ]
+   ]
+  },
   {
    "title": "Mets, Ethan Roberts Agree To Minor League Deal",
    "link": "https://www.mlbtraderumors.com/2026/12/mets-ethan-roberts-agree-to-minor-league-deal.html",
@@ -22,15 +70,15 @@
    ]
   },
   {
-   "title": "Padres To Acquire Jarren Duran",
+   "title": "Padres Acquire Jarren Duran",
    "link": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
-   "date": "2026-12-02T01:30:01.000Z",
+   "date": "2026-12-02T01:40:01.000Z",
    "teams": [
     "BOS",
     "SD"
    ],
    "body": [
-    "The Padres are acquiring outfielder Jarren Duran from the Red Sox, reports Jeff Passan of ESPN. The Red Sox will receive three players in return, per Chris Cotillo of MassLive. Those three players are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp, per Alex Speier of The Boston Globe.",
+    "The Padres are acquiring outfielder Jarren Duran from the Red Sox, reports Jeff Passan of ESPN. The Red Sox will receive three players in return, per Chris Cotillo of MassLive. Those three players are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp, per Alex Speier of The Boston Globe. The Padres have announced the trade, with infielder Gage Workman designated for assignment to open a 40-man spot for Duran.",
     "In a sense, it’s not a shocking trade. The Red Sox have had a cluttered outfield mix for a while now and Duran has been in plenty of trade rumors, with the Padres often connected to his market. But it’s a stunning topper on an incredibly busy week for the Padres. In the past few days, they have signed free agents Michael King, Shane Bieber, Seiya Suzuki, Ty France, Bryan Abreu and JoJo Romero. They also signed closer Mason Miller to an extension. Now, just hours before the lockout is set to begin, they’ve grabbed Duran as icing on the cake.",
     "Durran, 30, has shown tremendous ceiling as a big leaguer but his stock is down. His best season to date was 2024. That year, he gave the Red Sox 21 home runs and 34 stolen bases. He slashed.285/.342/.492 for a 132 wRC+, indicating he was 32% better than league average at the plate overall. On defense, he was credited with 23 Defensive Runs Saved, 10 Outs Above Average and a mark of 11 from Fielding Run Value. FanGraphs considered that whole package to be worth 6.9 wins above replacement, seventh-best among all position players that year. He finished eighth in American League MVP voting."
    ],
@@ -39,6 +87,10 @@
     [
      "Jarren Duran",
      680776
+    ],
+    [
+     "Gage Workman",
+     669398
     ],
     [
      "Michael King",
@@ -130,29 +182,6 @@
     [
      "Pete Alonso",
      624413
-    ]
-   ]
-  },
-  {
-   "title": "Blue Jays To Acquire Carson Seymour From Giants",
-   "link": "https://www.mlbtraderumors.com/2026/12/giants-trade-carson-seymour-blue-jays.html",
-   "date": "2026-12-02T00:47:21.000Z",
-   "teams": [
-    "SF",
-    "TOR"
-   ],
-   "body": [
-    "The Blue Jays and Giants are in agreement on a trade that’ll send right-hander Carson Seymour from San Francisco to Toronto, reports Jeff Passan of ESPN. The Giants are receiving a different pitcher in return, per Alex Pavlovic of NBC Sports Bay Area. It’ll be lefty Brendan Cellucci going back to the Giants, according to FanSided’s Robert Murray."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/carson-seymour-giants-1024x683.jpg",
-   "players": [
-    [
-     "Carson Seymour",
-     693313
-    ],
-    [
-     "Brendan Cellucci",
-     676454
     ]
    ]
   },
@@ -5160,46 +5189,6 @@
    ]
   },
   {
-   "title": "Mets Sign Tarik Skubal",
-   "link": "https://www.mlbtraderumors.com/2026/11/mets-to-sign-tarik-skubal.html",
-   "date": "2026-11-25T23:18:27.000Z",
-   "teams": [
-    "NYM"
-   ],
-   "body": [
-    "The Mets have made another blockbuster addition, as the club announced it has signed two-time AL Cy Young Award winner Tarik Skubal to a nine-year contract. The deal is reportedly a straight nine-year pact with a $450MM guarantee, no opt-outs and a full no-trade clause. Skubal will get the first $45MM of his deal as a signing bonus, and $30MM of the southpaw’s future salary will be deferred. Skubal is represented by the Boras Corporation.",
-    "As many expected heading into the offseason, Skubal has landed the largest contract ever given to a pitcher, with his $450MM payday far exceeding the $325MM Yoshinobu Yamamoto received from the Dodgers (over a 12-year term) in December 2023. Skubal’s contract is the fourth largest guaranteed salary given to any player, topped only by Juan Soto’s $765MM from the Mets two years ago, the $700MM Shohei Ohtani received from the Dodgers, and Vladimir Guerrero’s $500MM extension with the Blue Jays. Depending on how the deferrals are calculated, Skubal for now has the third-highest average annual value ever, behind Kyle Tucker and Soto.",
-    "MLB Trade Rumors naturally ranked Skubal in the top spot on our list of the offseason’s top 50 free agents, and his $450MM deal is even further north of our nine-year, $425MM projection. Steve Adams and Darragh McDonald each predicted Skubal would sign with the Mets, which was a logical choice given both New York’s severe need for starting pitching, and the fact that the Mets are one of the few teams willing and able to meet Skubal’s huge asking price."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/tarik-skubal-pitching-1024x683.jpg",
-   "players": [
-    [
-     "Tarik Skubal",
-     669373
-    ],
-    [
-     "Yoshinobu Yamamoto",
-     808967
-    ],
-    [
-     "Juan Soto",
-     665742
-    ],
-    [
-     "Shohei Ohtani",
-     660271
-    ],
-    [
-     "Vladimir Guerrero",
-     665489
-    ],
-    [
-     "Kyle Tucker",
-     663656
-    ]
-   ]
-  },
-  {
    "title": "Padres To Sign JoJo Romero",
    "link": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-jojo-romero.html",
    "date": "2026-11-25T21:50:15.000Z",
@@ -9299,27 +9288,6 @@
     [
      "JoJo Romero",
      668941
-    ]
-   ]
-  },
-  {
-   "title": "Brewers To Have Fourth Option On Jeferson Quero",
-   "link": "https://www.mlbtraderumors.com/2026/11/brewers-to-have-fourth-option-on-jeferson-quero.html",
-   "date": "2026-11-12T22:36:36.000Z",
-   "teams": [
-    "MIL"
-   ],
-   "body": [
-    "The Brewers will have a fourth option year for catcher Jeferson Quero in 2027, reports Matt Trueblood of Brewer Fanatic. That’s a notable development for the Brewers, as it will be easier to keep Quero on the roster next year.",
-    "Normally, a player has three option years. If a player on the 40-man roster is optionable, a team can send him to the minors without exposing him to waivers. If the player spends at least 20 days of a season on optional assignment, he uses up one of those options.",
-    "Quero was added to Milwaukee’s 40-man roster in November of 2023 to keep him out of the Rule 5 draft. He has mostly been in the minors since then. His major league track record consists of just one game in March of this year. He therefore burned his three option seasons in 2024, 2025 and 2026.",
-    "A team can be granted a fourth option on a player if he has exhausted the first three and hasn’t yet played five full seasons. A “full” season is one in which the player is active for at least 90 days, majors and minors combined, or one in which the player was active for 30 days and his active/injured list time added up to at least 90 days. Basically, these parameters are to exclude short-season rookie ball campaigns as “full” seasons, or situations where a player misses an entire year due to a significant injury."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/03/jeferson-quero-brewers-2026-1024x705.jpg",
-   "players": [
-    [
-     "Jeferson Quero",
-     691620
     ]
    ]
   },
