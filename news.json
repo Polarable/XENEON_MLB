@@ -1,10 +1,32 @@
 {
- "updated": "2026-12-02T02:10:32.993Z",
+ "updated": "2026-12-02T02:20:34.009Z",
  "articles": [
+  {
+   "title": "Cardinals Designate César Prieto For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/12/cardinals-designate-cesar-prieto-for-assignment.html",
+   "date": "2026-12-02T02:19:30.000Z",
+   "teams": [
+    "STL"
+   ],
+   "body": [
+    "The Cardinals designated infielder César Prieto for assignment, the club announced. That’s the corresponding 40-man roster move to finalize their one-year deal with reliever Pete Fairbanks."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/2026-05-23T214206Z_594075772_MT1USATODAY29041506_RTRMADP_3_MLB-GAME-TWO-ST-LOUIS-CARDINALS-AT-CINCINNATI-REDS-1024x683.jpg",
+   "players": [
+    [
+     "César Prieto",
+     693409
+    ],
+    [
+     "Pete Fairbanks",
+     664126
+    ]
+   ]
+  },
   {
    "title": "Padres Acquire Jarren Duran",
    "link": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
-   "date": "2026-12-02T02:05:01.000Z",
+   "date": "2026-12-02T02:15:01.000Z",
    "teams": [
     "BOS",
     "SD"
@@ -86,7 +108,9 @@
     "MIL"
    ],
    "body": [
-    "The Brewers announced that right-hander Garrett Stallings has been designated for assignment. The move opens up a 40-man roster spot for Michael Soroka, whose one-year, $16.5MM deal with the World Series champs is now official."
+    "The Brewers announced that right-hander Garrett Stallings has been designated for assignment. The move opens up a 40-man roster spot for Michael Soroka, whose one-year, $16.5MM deal with the World Series champs is now official.",
+    "A fifth-round pick for the Angels in the 2019 draft, Stallings was traded to the Orioles in December 2020 before even making his pro debut, due to the canceled 2020 minor league season. He was dealt again to the Brewers in May 2024 as part of a three-player swap, and after six seasons in the minors, Stallings made his MLB debut this past July, a little over a month before his 29th birthday.",
+    "Stallings got into six big league games over the course of a few call-ups to the Show, and he finished with just four hits and five walks allowed over 14 scoreless innings. Technically, this 0.00 ERA makes him the greatest pitcher in Brewers history, albeit with a pretty important “minimum 10 innings pitched” caveat. The righty’s minor league career doesn’t quite live up to that lofty billing, but he has nonetheless posted some decent numbers at the Triple-A level."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/06/Garrett_Stallings_Brewers-1024x682.jpg",
    "players": [
@@ -1387,25 +1411,20 @@
    ]
   },
   {
-   "title": "Cubs To Sign Hiromi Itoh",
+   "title": "Cubs Sign Hiromi Itoh",
    "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
    "date": "2026-12-01T18:57:40.000Z",
    "teams": [
     "CHC"
    ],
    "body": [
-    "DEC. 1: Itoh inked a one-year, $8MM guarantee that includes an $11MM club option or a $1MM buyout for 2028, according to Meghan Montemmuro of the Chicago Tribune. The Cubs are on the hook for a $1.6MM posting fee.",
-    "NOV. 27: The Cubs and right-hander Hiromi Itoh have agreed to a deal, reports Robert Murray of FanSided. The specifics of the agreement have not yet been publicly reported. Itoh was posted by the Hokkaido Nippon-Ham Fighters of Japan’s Nippon Professional Baseball. The Cubs will also owe the Fighters a posting fee, the size of which will depend upon the size of Itoh’s guarantee. Chicago has an open 40-man roster spot but also has agreed to a deal with Ryan Yarbrough.",
+    "The Cubs officially announced the signing of NPB right-hander Hiromi Itoh to a one-year deal with a 2028 club option. It’s reportedly an $8MM guarantee that includes an $11MM option price or a $1MM buyout. Chicago also owes the Nippon-Ham Fighters, who’d made Itoh available via the posting system, a $1.6MM posting fee.",
     "Itoh, 29, has an excellent track record in Japan but he comes to MLB with questions about how well he lines up against MLB hitters. The NPB numbers are unquestionably impressive. He has thrown just over 1,000 innings with a 2.92 earned run average. He won the Sawamura Award, Japan’s equivalent of the Cy Young, in 2025. That year, he had a 2.52 ERA over 27 starts. His 24.5% strikeout rate was strong and his 3.6% walk rate outstanding.",
-    "His 2026 numbers weren’t quite as gaudy but he still performed well. He took the ball 26 times for the Fighters and finished the season with a 3.23 ERA. His strikeout rate dipped a few ticks to 21.8%. His 4.7% walk rate trended in the wrong direction but was still a great figure."
+    "His 2026 numbers weren’t quite as gaudy but he still performed well. He took the ball 26 times for the Fighters and finished the season with a 3.23 ERA. His strikeout rate dipped a few ticks to 21.8%. His 4.7% walk rate trended in the wrong direction but was still a great figure.",
+    "Despite the nice stat sheet, his projection in North American ball is hard to gauge. He doesn’t have overpowering stuff but rather excels by throwing the kitchen sink at opponents. His fastball sat in the low-90s this year, fairly soft by today’s standards. Some reports have indicated he has as many as ten total pitches/grips but none of them are really considered to be plus. There’s also his size, as he’s listed at 5’9″ and 180 pounds."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/hiromi-itoh-npb-2026-1024x683.jpg",
-   "players": [
-    [
-     "Ryan Yarbrough",
-     642232
-    ]
-   ]
+   "players": []
   },
   {
    "title": "Mets, Carson Benge Agree To Extension",
@@ -9670,22 +9689,6 @@
      608070
     ]
    ]
-  },
-  {
-   "title": "Cardinals Promote Rob Cerfolio To General Manager",
-   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-promote-rob-cerfolio-general-manager.html",
-   "date": "2026-11-06T15:40:26.000Z",
-   "teams": [
-    "STL"
-   ],
-   "body": [
-    "9:40am: The Cardinals have formally announced Cerfolio’s promotion.",
-    "8:40am: The Cardinals are promoting assistant general manager Rob Cerfolio to the title of general manager, reports Derrick Goold of the St. Louis Post-Dispatch. He’ll serve as the No. 2 executive under president of baseball operations Chaim Bloom.",
-    "Cerfolio, 34, joined the Cardinals two offseasons ago. He’d previously been the Guardians’ director of player development and was given the title of AGM with a focus on player development and performance. He’s held that role for the past two seasons and now climbs another rung on the ladder.",
-    "It’s perhaps no coincidence that Cerfolio receives this title bump (and presumably pay increase) after his name emerged as a candidate in the Athletics’ GM search. He’s one of several known candidates that interviewed, joining Brewers assistant GM Matt Kleine and, of course, Red Sox assistant GM Taylor Smith, who ultimately landed the president of baseball operations title with the A’s. Cerfolio’s promotion to the GM post in St. Louis means that in order to be hired away by another organization in the future, he’d likely need to be offered a new team’s president of baseball ops title himself."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/st-louis-cardinals-logo-1024x683.jpg",
-   "players": []
   },
   {
    "title": "Angels Yet To Begin Interviewing GM Candidates While Awaiting Sale Approval",
