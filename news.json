@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-02T04:50:30.372Z",
+ "updated": "2026-12-02T05:00:37.759Z",
  "articles": [
+  {
+   "title": "Brewers Trade Garrett Stallings To Astros",
+   "link": "https://www.mlbtraderumors.com/2026/12/brewers-trade-garrett-stallings-to-astros.html",
+   "date": "2026-12-02T04:59:51.000Z",
+   "teams": [
+    "HOU",
+    "MIL"
+   ],
+   "body": [
+    "The Brewers are trading right-hander Garrett Stallings to the Astros for minor league catcher Luis De Leon, relays Curt Hogg of The Milwaukee Journal-Sentinel."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/06/Garrett_Stallings_Brewers-1024x682.jpg",
+   "players": [
+    [
+     "Garrett Stallings",
+     668831
+    ],
+    [
+     "Luis De Leon",
+     801725
+    ]
+   ]
+  },
+  {
+   "title": "Mets Sign Carson Benge To Eight-Year Contract Extension",
+   "link": "https://www.mlbtraderumors.com/2026/12/mets-carson-benge-agree-to-extension.html",
+   "date": "2026-12-02T04:55:38.000Z",
+   "teams": [
+    "NYM"
+   ],
+   "body": [
+    "TODAY: Jon Heyman of the New York Post has the extension’s financial breakdown, beginning with a $2.5MM signing bonus for Benge. The outfielder earns $2MM in 2027, $6MM in 2028, $12MM in 2029, $16MM in 2030, $20MM in 2031, $22MM in 2032, $24MM in 2034, and finally $24.5MM in 2035. The Mets’ $26MM club option for 2036 comes with a $1MM buyout.",
+    "The $10MM in deferrals is taken from the 2029-33 salaries, with $2MM deferred from each year’s total. Heyman notes that several escalator bonuses are attached to Benge’s base salaries for the 2032-35 seasons, which can be unlocked based on his 2027-31 results in regard to All-Star nods, Silver Slugger Awards, or his finishes in MVP voting.",
+    "TODAY, 12:48pm: The Mets have officially announced the Benge extension.",
+    "“From Opening Day through the final game of the season, Carson made an impact in every facet of the game,” president of baseball operations David Stearns said in a statement. “The work he put in led to a historic rookie season. We’re excited to make this commitment to Carson, and I look forward to seeing him continue to grow as a player.”",
+    "Nov. 28: The Mets have reportedly agreed to an eight-year, $130MM extension with outfielder Carson Benge. There are $10MM in deferrals. There’s a $26MM club option for a ninth year. There are no opt-outs. Benge is represented by PSI Sports Management. Benge was under club control for five more years, so this locks him up for three years beyond that. With the club option, the Mets’ window of control with Benge has been extended by four years."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/CarsonBenge-1024x683.jpg",
+   "players": [
+    [
+     "Carson Benge",
+     701807
+    ]
+   ]
+  },
   {
    "title": "Ketel Marte Trade Not Expected Before Lockout",
    "link": "https://www.mlbtraderumors.com/2026/12/latest-on-ketel-marte-2.html",
@@ -1734,36 +1779,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/hiromi-itoh-npb-2026-1024x683.jpg",
    "players": []
-  },
-  {
-   "title": "Mets, Carson Benge Agree To Extension",
-   "link": "https://www.mlbtraderumors.com/2026/12/mets-carson-benge-agree-to-extension.html",
-   "date": "2026-12-01T18:48:38.000Z",
-   "teams": [
-    "NYM"
-   ],
-   "body": [
-    "Dec. 1: The Mets have officially announced the Benge extension.",
-    "“From Opening Day through the final game of the season, Carson made an impact in every facet of the game,” president of baseball operations David Stearns said in a statement. “The work he put in led to a historic rookie season. We’re excited to make this commitment to Carson, and I look forward to seeing him continue to grow as a player.”",
-    "Nov. 28: The Mets have reportedly agreed to an eight-year, $130MM extension with outfielder Carson Benge. There are $10MM in deferrals. There’s a $26MM club option for a ninth year. There are no opt-outs. Benge is represented by PSI Sports Management. Benge was under club control for five more years, so this locks him up for three years beyond that. With the club option, the Mets’ window of control with Benge has been extended by four years.",
-    "It’s possible that the regular outfield in Queens is set for a very long time. Left fielder Juan Soto’s 15-year deal runs through 2039, if he doesn’t opt out after 2029. Just yesterday, the Mets announced an eight-year, $95MM extension with center fielder A.J. Ewing, meaning he is now signed through 2034. This agreement locks up Benge for the same timeframe as Ewing, with an option for one extra year.",
-    "Benge, 24 in January, was the club’s first-round pick a couple of years ago. The Mets grabbed him 19th overall and then gave him a $3.9975MM signing bonus. He got a brief professional debut that year, hitting.273/.420/.436 in 15 Single-A games."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/CarsonBenge-1024x683.jpg",
-   "players": [
-    [
-     "Carson Benge",
-     701807
-    ],
-    [
-     "Juan Soto",
-     665742
-    ],
-    [
-     "A.J. Ewing",
-     805999
-    ]
-   ]
   },
   {
    "title": "Reds Agree To Minor League Deals With Gavin Lux, Zach Brzykcy",
@@ -8980,38 +8995,6 @@
     [
      "Ketel Marte",
      606466
-    ]
-   ]
-  },
-  {
-   "title": "Latest On Brewers’ First Base Mix",
-   "link": "https://www.mlbtraderumors.com/2026/11/latest-on-brewers-first-base-mix.html",
-   "date": "2026-11-15T20:39:42.000Z",
-   "teams": [
-    "MIL"
-   ],
-   "body": [
-    "The Brewers just saw this year’s first baseman Jake Bauers depart for the Red Sox on a four-year, $58MM deal, contrary to MLBTR readers’ prediction that he would accept Milwaukee’s qualifying offer. With Bauers gone, the Brewers won’t necessarily add another first baseman for the 2027 season, according to The Athletic’s Will Sammon and Ken Rosenthal. Sammon and Rosenthal write that the team could retain Andrew Vaughn in arbitration or turn to one of their prospects, while throwing cold water on the team’s chances of pursuing Ty France.",
-    "Vaughn is projected for an $8.5MM salary, according to MLBTR contributor Matt Swartz. He appeared in 104 games for the Brewers this year and took 331 trips to the plate. In that sample, he batted.306/.390/.444 with a 134 wRC+. Vaughn was quite productive against southpaws, putting up a 161 wRC+ in 133 plate appearances, though he more than held his own with a 117 wRC+ against same-handed pitchers.",
-    "The overall production was more or less a continuation of Vaughn’s output last year with Milwaukee. He came over from the White Sox that June in a cash trade for Aaron Civale, and Vaughn proceeded to put up a.308/.375/.493 triple slash in 254 plate appearances for the Brewers, good for a 142 wRC+. The main differences this year were a decline in power and improved batted ball fortune. Vaughn saw his isolated power decline from.158 to.139, and he only hit six home runs all season. He also batted.355 on balls in play, which is sure to come down."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/andrew-vaughn-brewers-2026-1024x683.jpg",
-   "players": [
-    [
-     "Jake Bauers",
-     641343
-    ],
-    [
-     "Andrew Vaughn",
-     683734
-    ],
-    [
-     "Ty France",
-     664034
-    ],
-    [
-     "Aaron Civale",
-     650644
     ]
    ]
   },
