@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-02T02:50:33.495Z",
+ "updated": "2026-12-02T03:00:38.658Z",
  "articles": [
+  {
+   "title": "Yankees Designate Bradley Hanner For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/12/yankees-dfa-bradley-hanner.html",
+   "date": "2026-12-02T02:55:17.000Z",
+   "teams": [
+    "NYY"
+   ],
+   "body": [
+    "The Yankees will designate right-hander Bradley Hanner for assignment in order to clear a roster spot for newly re-signed righty Paul Blackburn, reports Joel Sherman of the New York Post. That’ll get New York’s 40-man roster down to 40 players ahead of the lockout.",
+    "Hanner signed a minor league deal with the Yankees in Dec. 2025. The now-27-year-old righty made his MLB debut this past season, tossing 7 1/3 innings but yielding seven runs in that tiny sample. He allowed 11 hits — four of them homers — and walked one batter while punching out seven of his 34 opponents. Hanner sat 92-93 mph with both his four-seamer and sinker, mixing in a slider in the upper 70s and a cutter in the upper 80s."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/bradley-hanner-yankees-1024x683.jpg",
+   "players": [
+    [
+     "Bradley Hanner",
+     690440
+    ],
+    [
+     "Paul Blackburn",
+     621112
+    ]
+   ]
+  },
   {
    "title": "Cubs Designate Justin Dean For Assignment",
    "link": "https://www.mlbtraderumors.com/2026/12/cubs-designate-justin-dean-for-assignment.html",
@@ -9,7 +32,10 @@
     "CHC"
    ],
    "body": [
-    "The Cubs announced they’ve designated outfielder Justin Dean for assignment. They needed to open a spot on the 40-man roster to finalize their free agent deals with Hiromi Itoh and Ryan Yarbrough before the lockout."
+    "The Cubs announced they’ve designated outfielder Justin Dean for assignment. They needed to open a spot on the 40-man roster to finalize their free agent deals with Hiromi Itoh and Ryan Yarbrough before the lockout.",
+    "Dean has spent nearly a full calendar year on Chicago’s 40-man roster. They claimed him off waivers from the Giants in January. The speedster had a couple stints on the MLB club in a depth role. He appeared in 17 games but always as a defensive replacement or pinch-runner. Dean went 3-8 in his handful of scattered at-bats and stole one base.",
+    "The 5’8″ outfielder can play all three outfield spots but doesn’t bring much to the table offensively. He hit.213/.326/.297 across 352 plate appearances with Triple-A Iowa. Dean went 25-27 in stolen base tries in the minors but had bottom of the scale exit velocities.",
+    "It’s unlikely that Dean will know the result of his DFA for months. There’ll be a transaction freeze in two hours that lasts until the lockout is lifted. Dean will probably land on waivers within the first few days after a new collective bargaining agreement is reached, whenever that may be."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/2026-06-27T222528Z_711864382_MT1USATODAY29285810_RTRMADP_3_MLB-CHICAGO-CUBS-AT-MILWAUKEE-BREWERS-1024x683.jpg",
    "players": [
@@ -5986,27 +6012,6 @@
     [
      "Nolan Arenado",
      571448
-    ]
-   ]
-  },
-  {
-   "title": "Yankees Sign Brent Suter",
-   "link": "https://www.mlbtraderumors.com/2026/11/yankees-to-sign-brent-suter.html",
-   "date": "2026-11-24T16:55:36.000Z",
-   "teams": [
-    "NYY"
-   ],
-   "body": [
-    "November 24: The Yankees announced the Suter deal. The 11-year vet is the latest addition to New York’s bullpen.",
-    "November 23: The Yankees and left-hander Brent Suter have reportedly agreed to a one-year deal with a club option for 2028. It’s a $4MM guarantee for the Diamond Sports Management client in the form of a $3.75MM salary next year then a $250K buyout on the option, which is valued at $3.5MM. The Yanks have a couple of 40-man vacancies and won’t need to make a corresponding move.",
-    "Suter, 37, is a soft-tossing veteran lefty who has carved out a lengthy career by minimizing damage. His four-seamer has sat in the 86-88 miles-per-hour range for most of his career, well south of average in this era. His sinker is usually a bit faster but still averages under 90 mph. He also threw a slider and changeup last year.",
-    "As you might expect for that velocity, he doesn’t miss a ton of bats. Suter has a 20% strikeout rate in his career and was at 20.7% in 2026. This year’s league average rate was 22.1%. But Suter’s 6.2% walk rate in his career and his 6.6% pace in 2026 are both a couple of ticks better than par. His 44.6% ground ball rate for his career is also a good figure and he was up to 49.8% this year."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/08/brent-suter-angels-1024x683.jpg",
-   "players": [
-    [
-     "Brent Suter",
-     608718
     ]
    ]
   },
