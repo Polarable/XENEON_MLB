@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:40:33.391Z",
+ "updated": "2026-12-02T02:50:33.495Z",
  "articles": [
   {
    "title": "Cubs Designate Justin Dean For Assignment",
@@ -90,14 +90,16 @@
    ]
   },
   {
-   "title": "Nationals To Sign Nick Pivetta",
+   "title": "Nationals Sign Nick Pivetta",
    "link": "https://www.mlbtraderumors.com/2026/12/nationals-to-sign-nick-pivetta.html",
    "date": "2026-12-02T02:21:11.000Z",
    "teams": [
     "WSH"
    ],
    "body": [
-    "The Nationals have signed right-hander Nick Pivetta, as per The Athletic’s Ken Rosenthal. The New York Post’s Jon Heyman reports that Pivetta’s deal is a one-year pact worth $10MM in guaranteed money, but another $8.25MM is available in incentive bonuses, plus a $1.75MM bonus if Pivetta wins the Cy Young Award. The Nats also have a conditional option on Pivetta for 2028, according to The Athletic’s Spencer Nusbaum. Pivetta is represented by CAA Sports."
+    "The Nationals have signed right-hander Nick Pivetta, as per The Athletic’s Ken Rosenthal. The New York Post’s Jon Heyman reports that Pivetta’s deal is a one-year pact worth $10MM in guaranteed money, but another $8.25MM is available in incentive bonuses, plus a $1.75MM bonus if Pivetta wins the Cy Young Award. The Nats also have a conditional option on Pivetta for 2028, according to The Athletic’s Spencer Nusbaum. Pivetta is represented by CAA Sports.",
+    "It’s a “prove it” type of deal for Pivetta as he enters his age-34 season, and in the wake of an injury-shortened 2026 campaign with the Padres. A flexor strain limited Pivetta to only 34 2/3 regular-season innings and then 7 2/3 more frames in the playoffs, and it also resulted in the end of his San Diego contract.",
+    "The four-year, $55MM deal signed in February 2025 initially gave Pivetta opt-out clauses after both the 2026 and 2027 season, unless he missed at least 130 days on the injured list due to a particular type of injury. Since the flexor strain fit the criteria, Pivetta’s $14MM player option for 2027 was turned into a $14MM club option for the Padres, and the team declined that option in order to get themselves off the hook for the total $32MM in remaining owed salary."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/10/NickPivetta-1024x683.jpg",
    "players": [
@@ -115,7 +117,10 @@
     "STL"
    ],
    "body": [
-    "The Cardinals designated infielder César Prieto for assignment, the club announced. That’s the corresponding 40-man roster move to finalize their one-year deal with reliever Pete Fairbanks."
+    "The Cardinals designated infielder César Prieto for assignment, the club announced. That’s the corresponding 40-man roster move to finalize their one-year deal with reliever Pete Fairbanks.",
+    "Prieto, one of three prospects acquired from Baltimore in the 2023 Jack Flaherty deadline deal, has appeared in 19 games over the last two years. He’s collected only four hits (three singles and a triple) in his first 45 trips to the plate. The 27-year-old has spent the majority of the past three seasons with the Cards’ top affiliate in Memphis. Prieto has been a better minor league hitter than his minuscule sample of MLB work would suggest. He carries a.293/.345/.454 batting line in more than 1700 Triple-A plate appearances.",
+    "The high batting average in the minors reflect Prieto’s excellent pure contact skills. That comes with a free-swinging approach that tamps down his walk rates, however, and Prieto doesn’t have huge exit velocities. He has defensive versatility but is generally viewed as a better fit at second or third base who is a little more stretched at shortstop.",
+    "St. Louis is set in the middle infield with JJ Wetherholt and Masyn Winn. They’re still looking for a short-term upgrade at third base, though that’s unlikely to happen before the lockout. Prieto will probably be waiting for months to learn his future, as his DFA limbo will continue through the work stoppage unless the Cardinals trade him in the next two hours. He still has a minor league option remaining and could be of interest on the waiver wire whenever MLB resumes."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/2026-05-23T214206Z_594075772_MT1USATODAY29041506_RTRMADP_3_MLB-GAME-TWO-ST-LOUIS-CARDINALS-AT-CINCINNATI-REDS-1024x683.jpg",
    "players": [
@@ -126,6 +131,18 @@
     [
      "Pete Fairbanks",
      664126
+    ],
+    [
+     "Jack Flaherty",
+     656427
+    ],
+    [
+     "JJ Wetherholt",
+     802139
+    ],
+    [
+     "Masyn Winn",
+     691026
     ]
    ]
   },
