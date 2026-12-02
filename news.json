@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-02T00:20:31.889Z",
+ "updated": "2026-12-02T00:30:39.347Z",
  "articles": [
+  {
+   "title": "Athletics Designate Carlos Cortes",
+   "link": "https://www.mlbtraderumors.com/2026/12/athletics-designate-carlos-cortes.html",
+   "date": "2026-12-02T00:25:57.000Z",
+   "teams": [
+    "ATH"
+   ],
+   "body": [
+    "The A’s annnounced that outfielder Carlos Cortes has been designated for assignment. Isiah Kiner-Falefa’s one-year, $6MM guarantee is now official, and the Athletics had to create room on their 40-man roster."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/07/CarlosCortes-2026Athletics-1024x683.jpg",
+   "players": [
+    [
+     "Carlos Cortes",
+     666126
+    ],
+    [
+     "Isiah Kiner-Falefa",
+     643396
+    ]
+   ]
+  },
   {
    "title": "Marlins Designate Brandan Bidois For Assignment",
    "link": "https://www.mlbtraderumors.com/2026/12/marlins-designate-brandan-bidois-for-assignment.html",
@@ -9,7 +31,8 @@
     "MIA"
    ],
    "body": [
-    "The Marlins announced that right-hander Brandan Bidois has been designated for assignment. The move opens a spot on Miami’s 40-man roster for Ildemaro Vargas, whose one-year, $3MM deal with the Fish is now official."
+    "The Marlins announced that right-hander Brandan Bidois has been designated for assignment. The move opens a spot on Miami’s 40-man roster for Ildemaro Vargas, whose one-year, $3MM deal with the Fish is now official.",
+    "The 25-year-old Bidois hails from Brisbane, and the Aussie was an international signing for the Pirates back in 2019. He made his Major League debut this season, posting a 6.32 ERA over 15 2/3 innings out of Pittsburgh’s bullpen after the Bucs selected Bidois’ contract in May. Bidois’ career took another turn at the trade deadline, when the righty was part of the three-player package sent to the Marlins in exchange for Lake Bachar."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/BrandanBidois-Pirates2026-1024x692.jpg",
    "players": [
@@ -20,6 +43,10 @@
     [
      "Ildemaro Vargas",
      545121
+    ],
+    [
+     "Lake Bachar",
+     669199
     ]
    ]
   },
@@ -29,8 +56,9 @@
    "date": "2026-12-02T00:10:09.000Z",
    "teams": [],
    "body": [
-    "Major League Baseball will officially implement the lockout at 12:01 am Eastern on Wednesday morning. Commissioner Rob Manfred made the announcement in a “letter to fans” this evening. There are five hours remaining in the current collective bargaining agreement.",
-    "“I deeply regret to inform you that, after months of negotiations with the Major League Baseball Players Association (MLBPA), and despite the 30 Clubs proposing significant gains for Major League players, our Collective Bargaining Agreement will expire tonight without a new agreement in place,” the commissioner wrote in the release. “Our latest negotiation took place today, and there are no further meetings scheduled this evening. As a result, MLB will initiate a lockout at 12:01 a.m. ET on December 2.”"
+    "Major League Baseball will officially implement the lockout at 12:01 am Eastern on Wednesday morning. Commissioner Rob Manfred made the announcement in a “letter to fans” this evening. There are five hours remaining in the current collective bargaining agreement. The commissioner will meet with reporters at 9:00 Eastern tonight; MLBPA executive director Bruce Meyer is scheduled to speak to the media on Wednesday morning.",
+    "“I deeply regret to inform you that, after months of negotiations with the Major League Baseball Players Association (MLBPA), and despite the 30 Clubs proposing significant gains for Major League players, our Collective Bargaining Agreement will expire tonight without a new agreement in place,” Manfred wrote in the league’s release. “Our latest negotiation took place today, and there are no further meetings scheduled this evening. As a result, MLB will initiate a lockout at 12:01 a.m. ET on December 2.”",
+    "Manfred’s letter goes on to restate many of the league’s most prominent talking points. He pointed to the massive payroll discrepancy between the highest- and lowest-spending clubs and claimed that the salary cap/floor system would benefit the majority of players. The commissioner also took another opportunity to criticize the MLBPA’s opposition to the salary cap."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
    "players": []
@@ -59,6 +87,31 @@
    ]
   },
   {
+   "title": "Marlins To Sign Ildemaro Vargas",
+   "link": "https://www.mlbtraderumors.com/2026/12/marlins-sign-ildemaro-vargas.html",
+   "date": "2026-12-02T00:05:47.000Z",
+   "teams": [
+    "MIA"
+   ],
+   "body": [
+    "December 1: The Marlins have officially announced the Vargas signing. Right-hander Brandan Bidois has been designated for assignment as the corresponding move.",
+    "November 30: The Marlins and veteran infielder Ildemaro Vargas are in agreement on a one-year, $3MM contract, ESPN’s Jeff Passan reports. Vargas is repped by the MAS+ Agency. Miami has a full 40-man roster, so a corresponding move will be needed.",
+    "Vargas spent the past two seasons with the Diamondbacks. He was one of the more surprising stories early in the 2026 campaign. Known more for his versatility and clubhouse presence, Vargas carried a 1.087 OPS through April. He hit safely in 24 straight games to open the year and earned NL Player of the Month honors.",
+    "After the torrid start, Vargas came tumbling back to earth. He posted a.540 OPS in May. His final line looks a lot like previous seasons. Vargas slashed.254/.298/.377 across 486 plate appearances. That workload was a career-high, as Arizona leaned on him to fill gaps on the right side of the infield. Vargas had never appeared in 100+ games in his lengthy big-league career until this past season, when he checked in 142 times."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/ildemaro-vargas-1024x683.jpg",
+   "players": [
+    [
+     "Ildemaro Vargas",
+     545121
+    ],
+    [
+     "Brandan Bidois",
+     684049
+    ]
+   ]
+  },
+  {
    "title": "Dodgers Designate Ronan Kopp For Assignment",
    "link": "https://www.mlbtraderumors.com/2026/12/dodgers-designate-ronan-kopp-for-assignment.html",
    "date": "2026-12-02T00:04:27.000Z",
@@ -66,14 +119,13 @@
     "LAD"
    ],
    "body": [
-    "The Dodgers announced that left-hander Ronan Kopp has been designated for assignment. That’s the corresponding move to open a 40-man spot for right-hander Clay Holmes, whose signing is now official."
+    "The Dodgers announced that left-hander Ronan Kopp has been designated for assignment. That’s the corresponding move to open a 40-man spot for right-hander Clay Holmes, whose signing is now official.",
+    "Kopp, now 24, was drafted by the Dodgers in the 12th round of the 2021 draft. Throughout his minor league career, he has racked up huge strikeout rates while also giving out a large number of walks. From 2021 to 2025, he logged 244 innings, striking out 35.6% of opponents while giving them free passes at a 16.6% pace.",
+    "Despite the wildness, the Dodgers didn’t want Kopp to get away. They added him to the 40-man roster in November of last year to keep him out of the Rule 5 draft. Ideally, Kopp would have shown some improvement with his control but the opposite happened. He walked 19.5% of batters faced this year and his strikeout rate also dipped to 23.2%. He finished the campaign with a 6.80 ERA at the Triple-A level.",
+    "That frustrating season has cost Kopp is roster spot. DFA limbo normally lasts no more than a week but today is not a normal day. Commissioner Rob Manfred has officially announced what has long been known by the baseball world, that a lockout will begin in the wee hours of Wednesday morning. As of this writing, there are less than five hours remaining until the lockout begins. Unless Kopp is traded soon or was already placed on waivers a few days ago, he will spend the lockout suspended in DFA limbo."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/Ronan_Kopp_Dodgers-scaled-e1796169790177-1024x602.jpg",
    "players": [
-    [
-     "Ronan Kopp",
-     691947
-    ],
     [
      "Clay Holmes",
      605280
@@ -2904,27 +2956,6 @@
     [
      "Chandler Simpson",
      802415
-    ]
-   ]
-  },
-  {
-   "title": "Marlins To Sign Ildemaro Vargas",
-   "link": "https://www.mlbtraderumors.com/2026/11/marlins-sign-ildemaro-vargas.html",
-   "date": "2026-11-30T14:31:47.000Z",
-   "teams": [
-    "MIA"
-   ],
-   "body": [
-    "The Marlins and veteran infielder Ildemaro Vargas are in agreement on a one-year, $3MM contract, ESPN’s Jeff Passan reports. Vargas is repped by the MAS+ Agency. Miami has a full 40-man roster, so a corresponding move will be needed.",
-    "Vargas spent the past two seasons with the Diamondbacks. He was one of the more surprising stories early in the 2026 campaign. Known more for his versatility and clubhouse presence, Vargas carried a 1.087 OPS through April. He hit safely in 24 straight games to open the year and earned NL Player of the Month honors.",
-    "After the torrid start, Vargas came tumbling back to earth. He posted a.540 OPS in May. His final line looks a lot like previous seasons. Vargas slashed.254/.298/.377 across 486 plate appearances. That workload was a career-high, as Arizona leaned on him to fill gaps on the right side of the infield. Vargas had never appeared in 100+ games in his lengthy big-league career until this past season, when he checked in 142 times.",
-    "Vargas is entering his age-35 season. His offensive contributions are generally below average, but he remains valuable as a defender. The utilityman has been a roughly neutral option at second base, third base, and the corner outfield spots in recent years. He’s survived at shortstop when needed. Arizona stuck him at first base this year. Vargas had only made 19 appearances at the position heading into the season. He racked up 7 Defensive Runs Saved in 74 games at first base."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/ildemaro-vargas-1024x683.jpg",
-   "players": [
-    [
-     "Ildemaro Vargas",
-     545121
     ]
    ]
   },
@@ -9062,9 +9093,9 @@
    "link": "https://www.mlbtraderumors.com/2026/11/mariners-notes-infield-needs-trade-candidates-sloan.html",
    "date": "2026-11-13T15:41:28.000Z",
    "teams": [
+    "CIN",
     "ATH",
     "BAL",
-    "CIN",
     "HOU",
     "LAA",
     "MIA",
