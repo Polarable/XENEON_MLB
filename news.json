@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:00:37.759Z",
+ "updated": "2026-12-02T05:10:32.089Z",
  "articles": [
   {
    "title": "Brewers Trade Garrett Stallings To Astros",
@@ -10,7 +10,8 @@
     "MIL"
    ],
    "body": [
-    "The Brewers are trading right-hander Garrett Stallings to the Astros for minor league catcher Luis De Leon, relays Curt Hogg of The Milwaukee Journal-Sentinel."
+    "The Brewers are trading right-hander Garrett Stallings to the Astros for minor league catcher Luis De Leon, relays Curt Hogg of The Milwaukee Journal-Sentinel. Milwaukee designated Stallings for assignment a few hours ago to finalize the Michael Soroka signing; Houston already had an opening on the 40-man roster.",
+    "This appears to have been the final MLB transaction for months. The Astros made a couple late depth adds on the pitching side, also acquiring right-hander Jeff Criswell from the Rockies a few hours ago. MLB implemented a lockout at 12:01am Eastern that’ll now freeze all big league roster movement."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/06/Garrett_Stallings_Brewers-1024x682.jpg",
    "players": [
@@ -21,6 +22,14 @@
     [
      "Luis De Leon",
      801725
+    ],
+    [
+     "Michael Soroka",
+     647336
+    ],
+    [
+     "Jeff Criswell",
+     676105
     ]
    ]
   },
