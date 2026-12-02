@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:40:31.959Z",
+ "updated": "2026-12-02T05:50:32.948Z",
  "articles": [
   {
    "title": "Major League Baseball Implements Lockout",
@@ -7,12 +7,65 @@
    "date": "2026-12-02T05:01:09.000Z",
    "teams": [],
    "body": [
-    "Major League Baseball officially implemented the lockout at 12:01 am Eastern on Wednesday. Commissioner Rob Manfred made the announcement in a “letter to fans” this evening.",
+    "Major League Baseball officially implemented the lockout at 12:01 am Eastern Time on Wednesday. Commissioner Rob Manfred made the announcement in a “letter to fans” on Tuesday evening.",
     "“I deeply regret to inform you that, after months of negotiations with the Major League Baseball Players Association (MLBPA), and despite the 30 Clubs proposing significant gains for Major League players, our Collective Bargaining Agreement will expire tonight without a new agreement in place,” Manfred wrote in the league’s release. “Our latest negotiation took place today, and there are no further meetings scheduled this evening. As a result, MLB will initiate a lockout at 12:01 a.m. ET on December 2.”",
     "Manfred’s letter goes on to restate many of the league’s most prominent talking points. He pointed to the massive payroll discrepancy between the highest- and lowest-spending clubs and claimed that the salary cap/floor system would benefit the majority of players. The commissioner also took another opportunity to criticize the MLBPA’s opposition to the salary cap."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
    "players": []
+  },
+  {
+   "title": "Padres Acquire Jarren Duran",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
+   "date": "2026-12-02T04:59:01.000Z",
+   "teams": [
+    "BOS",
+    "SD"
+   ],
+   "body": [
+    "The Padres have acquired outfielder Jarren Duran from the Red Sox, according to announcements from both clubs. The Red Sox receive three prospects in return. They are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp. Infielder Gage Workman has been designated for assignment by the Padres to open a 40-man spot for Duran.",
+    "In a sense, it’s not a shocking trade. The Red Sox have had a cluttered outfield mix for a while now and Duran has been in plenty of trade rumors, with the Padres often connected to his market. But it’s a stunning topper on an incredibly busy week for the Padres. In the past few days, they have signed free agents Michael King, Shane Bieber, Seiya Suzuki, Ty France, Bryan Abreu and JoJo Romero. They also signed closer Mason Miller to an extension. Now, just hours before the lockout is set to begin, they’ve grabbed Duran as icing on the cake.",
+    "Durran, 30, has shown tremendous ceiling as a big leaguer but his stock is down. His best season to date was 2024. That year, he gave the Red Sox 21 home runs and 34 stolen bases. He slashed.285/.342/.492 for a 132 wRC+, indicating he was 32% better than league average at the plate overall. On defense, he was credited with 23 Defensive Runs Saved, 10 Outs Above Average and a mark of 11 from Fielding Run Value. FanGraphs considered that whole package to be worth 6.9 wins above replacement, seventh-best among all position players that year. He finished eighth in American League MVP voting."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/Jarren_Duran_Red_Sox-copy-2-1024x683.jpg",
+   "players": [
+    [
+     "Jarren Duran",
+     680776
+    ],
+    [
+     "Gage Workman",
+     669398
+    ],
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Shane Bieber",
+     669456
+    ],
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Ty France",
+     664034
+    ],
+    [
+     "Bryan Abreu",
+     650556
+    ],
+    [
+     "JoJo Romero",
+     668941
+    ],
+    [
+     "Mason Miller",
+     695243
+    ]
+   ]
   },
   {
    "title": "Brewers Trade Garrett Stallings To Astros",
@@ -24,8 +77,9 @@
    ],
    "body": [
     "The Brewers are trading right-hander Garrett Stallings to the Astros for prospect Luis De Leon, relays Curt Hogg of The Milwaukee Journal-Sentinel. Milwaukee designated Stallings for assignment a few hours ago to finalize the Michael Soroka signing; Houston already had an opening on the 40-man roster.",
-    "This appears to have been the final MLB transaction for months. The Astros made a couple late depth adds on the pitching side, also acquiring right-hander Jeff Criswell from the Rockies a few hours ago. MLB implemented a lockout at 12:01am Eastern that’ll now freeze all big league roster movement.",
-    "Stallings is now on his fourth organization. Initially an Angels draftee, he was traded to Baltimore and to Milwaukee before reaching the big leagues this past June. Stallings pitched quite well in a limited look, tossing 14 scoreless innings with 17 strikeouts while only allowing nine baserunners. He had a solid season in a swing role at Triple-A Nashville, turning in a 3.95 earned run average across 82 innings. Stallings fanned 22% of opponents against a solid 8% walk rate in the minors."
+    "This appears to have been the final MLB transaction for months. The Astros made a couple late depth adds on the pitching side, also acquiring right-hander Jeff Criswell from the Rockies. MLB implemented a lockout at 12:01am Eastern that’ll now freeze all big league roster movement.",
+    "Stallings is now on his fourth organization. Initially an Angels draftee, he was traded to Baltimore and to Milwaukee before reaching the big leagues this past June. Stallings pitched quite well in a limited look, tossing 14 scoreless innings with 17 strikeouts while only allowing nine baserunners. He had a solid season in a swing role at Triple-A Nashville, turning in a 3.95 earned run average across 82 innings. Stallings fanned 22% of opponents against a solid 8% walk rate in the minors.",
+    "Despite the quality 2026 production, Stallings is viewed as more of a depth arm. He didn’t reach the majors until shortly before his 29th birthday. His fastball averages around 92 mph, leading him to rely more frequently upon his changeup. It’s not an overpowering arsenal, but Stallings has the deception and control to compete for a swing role. He also has a pair of minor league options remaining, giving Houston the flexibility to move him up and down from Triple-A Sugar Land once the work stoppage is over."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/06/Garrett_Stallings_Brewers-1024x682.jpg",
    "players": [
@@ -410,59 +464,6 @@
     [
      "Masyn Winn",
      691026
-    ]
-   ]
-  },
-  {
-   "title": "Padres Acquire Jarren Duran",
-   "link": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
-   "date": "2026-12-02T02:15:01.000Z",
-   "teams": [
-    "BOS",
-    "SD"
-   ],
-   "body": [
-    "The Padres have acquired outfielder Jarren Duran from the Red Sox, according to announcements from both clubs. The Red Sox receive three prospects in return. They are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp. Infielder Gage Workman has been designated for assignment by the Padres to open a 40-man spot for Duran.",
-    "In a sense, it’s not a shocking trade. The Red Sox have had a cluttered outfield mix for a while now and Duran has been in plenty of trade rumors, with the Padres often connected to his market. But it’s a stunning topper on an incredibly busy week for the Padres. In the past few days, they have signed free agents Michael King, Shane Bieber, Seiya Suzuki, Ty France, Bryan Abreu and JoJo Romero. They also signed closer Mason Miller to an extension. Now, just hours before the lockout is set to begin, they’ve grabbed Duran as icing on the cake.",
-    "Durran, 30, has shown tremendous ceiling as a big leaguer but his stock is down. His best season to date was 2024. That year, he gave the Red Sox 21 home runs and 34 stolen bases. He slashed.285/.342/.492 for a 132 wRC+, indicating he was 32% better than league average at the plate overall. On defense, he was credited with 23 Defensive Runs Saved, 10 Outs Above Average and a mark of 11 from Fielding Run Value. FanGraphs considered that whole package to be worth 6.9 wins above replacement, seventh-best among all position players that year. He finished eighth in American League MVP voting."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/10/Jarren_Duran_Red_Sox-copy-2-1024x683.jpg",
-   "players": [
-    [
-     "Jarren Duran",
-     680776
-    ],
-    [
-     "Gage Workman",
-     669398
-    ],
-    [
-     "Michael King",
-     650633
-    ],
-    [
-     "Shane Bieber",
-     669456
-    ],
-    [
-     "Seiya Suzuki",
-     673548
-    ],
-    [
-     "Ty France",
-     664034
-    ],
-    [
-     "Bryan Abreu",
-     650556
-    ],
-    [
-     "JoJo Romero",
-     668941
-    ],
-    [
-     "Mason Miller",
-     695243
     ]
    ]
   },
