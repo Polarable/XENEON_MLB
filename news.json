@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-02T01:10:32.842Z",
+ "updated": "2026-12-02T01:20:31.257Z",
  "articles": [
+  {
+   "title": "Padres To Acquire Jarren Duran",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
+   "date": "2026-12-02T01:10:01.000Z",
+   "teams": [
+    "BOS",
+    "SD"
+   ],
+   "body": [
+    "The Padres are acquiring outfielder Jarren Duran from the Red Sox, reports Jeff Passan of ESPN. The Red Sox will receive three players in return, per Chris Cotillo of MassLive. Those three players are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp, per Alex Speier of The Boston Globe.",
+    "In a sense, it’s not a shocking trade. The Red Sox have had a cluttered outfield mix for a while now and Duran has been in plenty of trade rumors, with the Padres often connected to his market. But it’s a stunning topper on an incredibly busy week for the Padres. In the past few days, they have signed free agents Michael King, Shane Bieber, Seiya Suzuki, Ty France, Bryan Abreu and JoJo Romero. They also signed closer Mason Miller to an extension. Now, just hours before the lockout is set to begin, they’ve grabbed Duran as icing on the cake.",
+    "Durran, 30, has shown tremendous ceiling as a big leaguer but his stock is down. His best season to date was 2024. That year, he gave the Red Sox 21 home runs and 34 stolen bases. He slashed.285/.342/.492 for a 132 wRC+, indicating he was 32% better than league average at the plate overall. On defense, he was credited with 23 Defensive Runs Saved, 10 Outs Above Average and a mark of 11 from Fielding Run Value. FanGraphs considered that whole package to be worth 6.9 wins above replacement, seventh-best among all position players that year. He finished eighth in American League MVP voting."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/Jarren_Duran_Red_Sox-copy-2-1024x683.jpg",
+   "players": [
+    [
+     "Jarren Duran",
+     680776
+    ],
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Shane Bieber",
+     669456
+    ],
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Ty France",
+     664034
+    ],
+    [
+     "Bryan Abreu",
+     650556
+    ],
+    [
+     "JoJo Romero",
+     668941
+    ],
+    [
+     "Mason Miller",
+     695243
+    ]
+   ]
+  },
   {
    "title": "Tigers Sign Davis Schneider To Minors Deal",
    "link": "https://www.mlbtraderumors.com/2026/12/tigers-sign-davis-schneider-to-minors-deal.html",
@@ -52,55 +101,6 @@
     [
      "Brendan Cellucci",
      676454
-    ]
-   ]
-  },
-  {
-   "title": "Padres To Acquire Jarren Duran",
-   "link": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
-   "date": "2026-12-02T00:44:01.000Z",
-   "teams": [
-    "BOS",
-    "SD"
-   ],
-   "body": [
-    "The Padres are acquiring outfielder Jarren Duran from the Red Sox, reports Jeff Passan of ESPN. The Red Sox will receive three players in return, per Chris Cotillo of MassLive. Those three players are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp, per Alex Speier of The Boston Globe.",
-    "In a sense, it’s not a shocking trade. The Red Sox have had a cluttered outfield mix for a while now and Duran has been in plenty of trade rumors, with the Padres often connected to his market. But it’s a stunning topper on an incredibly busy week for the Padres. In the past few days, they have signed free agents Michael King, Shane Bieber, Seiya Suzuki, Ty France, Bryan Abreu and JoJo Romero. They also signed closer Mason Miller to an extension. Now, just hours before the lockout is set to begin, they’ve grabbed Duran as icing on the cake.",
-    "Durran, 30, has shown tremendous ceiling as a big leaguer but his stock is down. His best season to date was 2024. That year, he gave the Red Sox 21 home runs and 34 stolen bases. He slashed.285/.342/.492 for a 132 wRC+, indicating he was 32% better than league average at the plate overall. On defense, he was credited with 23 Defensive Runs Saved, 10 Outs Above Average and a mark of 11 from Fielding Run Value. FanGraphs considered that whole package to be worth 6.9 wins above replacement, seventh-best among all position players that year. He finished eighth in American League MVP voting."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/10/Jarren_Duran_Red_Sox-copy-2-1024x683.jpg",
-   "players": [
-    [
-     "Jarren Duran",
-     680776
-    ],
-    [
-     "Michael King",
-     650633
-    ],
-    [
-     "Shane Bieber",
-     669456
-    ],
-    [
-     "Seiya Suzuki",
-     673548
-    ],
-    [
-     "Ty France",
-     664034
-    ],
-    [
-     "Bryan Abreu",
-     650556
-    ],
-    [
-     "JoJo Romero",
-     668941
-    ],
-    [
-     "Mason Miller",
-     695243
     ]
    ]
   },
