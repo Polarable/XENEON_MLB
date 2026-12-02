@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="m/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Doto:wght@400..900&display=swap" rel="stylesheet">
 <script>
   // Installed on an iPhone with a notch or Dynamic Island: iOS sometimes reports a zero top safe area
   // (after coming back from Safari or a video), which puts buttons under the clock. Keep a floor.
@@ -26,12 +26,15 @@
 <link href="views.css?v=__BUILD__" rel="stylesheet">
 <link href="bracket.css?v=__BUILD__" rel="stylesheet">
 <link href="m/mobile.css?v=__BUILD__" rel="stylesheet">
+<link href="slate.css?v=__BUILD__" rel="stylesheet">
+<link href="m/slate-m.css?v=__BUILD__" rel="stylesheet">
 </head>
 <body>
 <div id="stage">
   <div id="glow"></div>
+  <div class="grain"></div>
   <header id="m-top">
-    <div class="m-brand"><img src="brand/shutout-logo.png" alt=""><span class="name">SHUTOUT</span></div>
+    <div class="m-brand" id="strip"><canvas aria-hidden="true" data-cell="3" data-fade="0"></canvas><span class="name">SHUTOUT</span><span class="s-date"></span></div>
     <button id="picker-btn" aria-haspopup="true"><span id="picker-label">All teams</span><span class="chev"></span></button><button id="picker-clear" aria-label="Show all teams">×</button>
     <button id="settings-btn" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></button>
   </header>
@@ -71,6 +74,7 @@
 <script>const IS_MOBILE = true;</script>
 <script src="teams.js?v=__BUILD__"></script>
 <script src="mlb.js?v=__BUILD__"></script>
+<script src="slate.js?v=__BUILD__"></script>
 <script>
   // Phones scroll natively, so the Xeneon's drag-to-scroll (built for a touchscreen inside iCUE) is switched off here.
   dragScroll = function () {};
@@ -386,7 +390,7 @@
   })();
 
   buildPicker(); render(); refresh(); setInterval(refresh, REFRESH_MS);
-  Sheet.init(); Settings.init(); Scores.init(); Standings.init(); Rosters.init(); MyTeam.init(); LiveBar.init(); Search.init(); HotStove.init();
+  Sheet.init(); Settings.init(); Scores.init(); Standings.init(); Rosters.init(); MyTeam.init(); LiveBar.init(); Search.init(); HotStove.init(); Slate.init();
   window.closeReaderFromDash = () => { if (document.getElementById("reader").classList.contains("open")) hideReader(); };
   Dash.init();
   // Deep links from the taskbar widget, notifications and shortcuts: ?tab=scores, ?game=PK, ?player=ID, ?team=ID

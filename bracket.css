@@ -7,7 +7,7 @@
 .bcol:nth-child(3) .bcb, .bcol:nth-child(4) .bcb, .bcol:nth-child(5) .bcb { justify-content: center; gap: 28px; }
 
 /* Series card */
-.bc { padding: 10px 6px 6px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); cursor: pointer;
+.bc { padding: 10px 6px 6px; border-radius: 0; background: var(--surface); border: 1px solid var(--line); cursor: pointer;
   transition: transform .15s var(--ease), border-color .3s var(--ease); }
 .bc:active { transform: scale(.98); }
 .bc.pend { background: transparent; border-style: dashed; border-color: var(--line-2); cursor: default; }
@@ -16,7 +16,7 @@
 .bh .st { font-weight: 500; color: var(--text-2); font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; }
 .bh .dot { width: 8px; height: 8px; margin-right: 8px; }
 
-.bt { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 12px; border-radius: 10px; transition: opacity .3s var(--ease); }
+.bt { display: flex; align-items: center; gap: 12px; height: 52px; padding: 0 12px; border-radius: 0; transition: opacity .3s var(--ease); }
 .bt .sd { width: 14px; font-size: 15px; font-weight: 600; color: var(--text-3); text-align: right; font-variant-numeric: tabular-nums; }
 .bt img { width: 34px; height: 34px; flex: none; }
 .bt .lg-ph { width: 34px; height: 34px; flex: none; border-radius: 50%; border: 1px dashed var(--line-2); }
@@ -34,7 +34,7 @@
 .bc.ws .bt img, .bc.ws .bt .lg-ph { width: 44px; height: 44px; }
 .bc.ws .bt .nm { font-size: 26px; }
 .bc.ws .bt .w { font-size: 32px; }
-.champ { display: flex; align-items: center; gap: 18px; padding: 16px 20px; border-radius: var(--radius);
+.champ { display: flex; align-items: center; gap: 18px; padding: 16px 20px; border-radius: 0;
   background: linear-gradient(90deg, rgba(var(--tc-rgb), .16), rgba(var(--tc-rgb), .04)); border: 1px solid rgba(var(--tc-rgb), .35);
   animation: fade .4s var(--ease); }
 .champ img { width: 56px; height: 56px; }

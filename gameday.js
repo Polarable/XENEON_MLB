@@ -16,7 +16,7 @@ const Gameday = (pk) => {
   let feed = null;
   let sel = null;             // atBatIndex the user tapped; null = follow the live at-bat
 
-  const COLOR = { ball: "#4fc37a", strike: "#ef5b5b", inplay: "#4b8dff", other: "#9aa0a6" };
+  const COLOR = { ball: "#1f8a4c", strike: "#E2231A", inplay: "#4b8dff", other: "#9aa0a6" };
   const pitchesOf = (ab) => (ab?.playEvents || []).filter((e) => e.isPitch);
   const callOf = (d = {}) => (d.isInPlay ? "inplay" : d.isStrike ? "strike" : d.isBall ? "ball" : "other");
   const playsOf = (f) => (f.liveData?.plays?.allPlays || []).filter((p) => p.result?.description || (p.playEvents || []).length);
@@ -90,7 +90,7 @@ const Gameday = (pk) => {
     const ps = pitchesOf(ab);
     const top = ps.find((p) => p.pitchData?.strikeZoneTop)?.pitchData.strikeZoneTop || 3.4;
     const bot = ps.find((p) => p.pitchData?.strikeZoneBottom)?.pitchData.strikeZoneBottom || 1.6;
-    const img = batterImg("#3d3d40");
+    const img = batterImg("#cfcfcf");
     if (img) {
       const bh = 6.3 * pxFt, bw = bh * (img.width / img.height);
       const [, footY] = P(0, PLATE_Y, 0);
@@ -104,16 +104,16 @@ const Gameday = (pk) => {
     }
     // Plate (seen from the mound: flat edge toward us).
     const pl = [[-0.708, 0], [0.708, 0], [0.708, 0.5], [0, 1.2], [-0.708, 0.5]].map(([x, d]) => P(x, PLATE_Y + d * 0.35, 0));
-    ctx.fillStyle = "#3d3d40"; ctx.beginPath(); pl.forEach(([a, b], i) => (i ? ctx.lineTo(a, b) : ctx.moveTo(a, b))); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = "#cfcfcf"; ctx.beginPath(); pl.forEach(([a, b], i) => (i ? ctx.lineTo(a, b) : ctx.moveTo(a, b))); ctx.closePath(); ctx.fill();
     // Zone: a flat light fill, a 3x3 grid and a crisp outline (no hatching: it shimmered when scaled).
     const [x1, y1] = P(0.708, PLATE_Y, top), [x2, y2] = P(-0.708, PLATE_Y, bot);
-    ctx.fillStyle = "rgba(255,255,255,.06)"; ctx.fillRect(x1, y1, x2 - x1, y2 - y1);
-    ctx.strokeStyle = "rgba(255,255,255,.14)"; ctx.lineWidth = 1;
+    ctx.fillStyle = "rgba(17,17,17,.06)"; ctx.fillRect(x1, y1, x2 - x1, y2 - y1);
+    ctx.strokeStyle = "rgba(17,17,17,.14)"; ctx.lineWidth = 1;
     for (let i = 1; i < 3; i++) {
       ctx.beginPath(); ctx.moveTo(x1 + (x2 - x1) * i / 3, y1); ctx.lineTo(x1 + (x2 - x1) * i / 3, y2); ctx.stroke();
       ctx.beginPath(); ctx.moveTo(x1, y1 + (y2 - y1) * i / 3); ctx.lineTo(x2, y1 + (y2 - y1) * i / 3); ctx.stroke();
     }
-    ctx.strokeStyle = "rgba(255,255,255,.55)"; ctx.lineWidth = 1.5; ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
+    ctx.strokeStyle = "rgba(17,17,17,.55)"; ctx.lineWidth = 1.5; ctx.strokeRect(x1, y1, x2 - x1, y2 - y1);
     return P;
   }
 
@@ -148,7 +148,7 @@ const Gameday = (pk) => {
     ctx.globalAlpha = alpha;
     ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
     if (label && u >= 1) {
-      ctx.fillStyle = "#fff"; ctx.font = `700 ${Math.round(r * 1.1)}px "Inter Tight", sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillStyle = "#fff"; ctx.font = `700 ${Math.round(r * 1.1)}px "Archivo", sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
       ctx.fillText(String(idx + 1), x, y + 1);
     }
     ctx.globalAlpha = 1;

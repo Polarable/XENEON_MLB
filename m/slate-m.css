@@ -1,0 +1,72 @@
+/* Slate look on the phone (loaded after mobile.css and slate.css). The red strip becomes the top bar:
+   a small dithered baseball, the wordmark and the date in dot-matrix, all white on red. */
+:root { color-scheme: light; }
+.grain { position: fixed; }
+
+#m-top, :root #m-top { background: var(--red); color: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: 0 0 28px rgba(226,35,26,.35); }
+.m-brand { gap: 8px; }
+.m-brand canvas { width: 36px; height: 36px; display: block; flex: none; }
+.m-brand .name { color: #fff; font-weight: 800; letter-spacing: .16em; }
+.m-brand .s-date { font: 900 20px/1 var(--dot); color: #fff; -webkit-text-stroke: 1px #fff; letter-spacing: .02em; filter: blur(.3px); margin-left: 4px; }
+#m-top #picker-btn { background: transparent; border: 2px solid #fff; color: #fff; }
+#m-top #search-btn svg, #m-top #settings-btn svg, #m-top button svg { stroke: #fff; }
+#m-top #picker-btn img { filter: brightness(0) invert(1); }
+
+#m-title { font-weight: 800; letter-spacing: -.03em; }
+#m-head { border-bottom: 4px solid var(--ink); margin: 0 16px 14px; padding: 10px 0 8px; }
+#updated { font: 700 13px/1 var(--dot); color: var(--ink); }
+
+/* Bottom tabs: plain white bar with an ink rule, no glass. */
+@media (max-width: 1023px) {
+  #m-tabs { left: 0; right: 0; bottom: 0; padding: 4px 6px calc(var(--safe-b) + 2px); background: #fff; border-top: 2px solid var(--ink);
+    -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; }
+  #m-tabs .tab { color: rgba(17,17,17,.4); }
+  #m-tabs .tab.on { color: var(--ink); background: none; box-shadow: inset 0 3px 0 var(--red); font-weight: 800; }
+}
+
+/* Scores: the strip's game rows, one column. */
+.gsecs { display: block; width: auto; height: auto; padding: 0 22px; }
+.gsec { margin-bottom: 44px; }
+.ggrid { display: block; }
+.gcard { grid-template-columns: 128px minmax(0, 1fr); column-gap: 20px; padding: 16px 0 12px; }
+.gcard:nth-child(4n) { border-bottom: 1.5px solid var(--divider); }
+.gcard:last-child { border-bottom: 0; }
+.gcard .tr { height: 40px; }
+.gcard .tr .nm { font-size: 30px; }
+.gcard .foot { height: 30px; font-size: 18px; }
+@media (min-width: 700px) { .ggrid { display: grid; grid-auto-flow: row; grid-template-rows: none; grid-template-columns: 1fr 1fr; column-gap: 48px; }
+  .gcard:nth-last-child(2):nth-child(odd) { border-bottom: 0; } }
+
+/* News: photo above, story below a heavy ink rule. */
+.mcard { border: 0; background: #fff; box-shadow: none; }
+.mcard.hero { aspect-ratio: auto; max-height: none; display: flex; flex-direction: column; box-shadow: none; }
+.mcard.hero .fallback, .mcard.hero .photo { position: relative; inset: auto; height: 56vw; max-height: 340px; z-index: 0; }
+.mcard.hero .fallback { display: flex; background: #f1f1f1; }
+.mcard.hero .photo { position: absolute; top: 0; left: 0; right: 0; }
+.mcard.hero .fallback img { transform: none; }
+.mcard.hero .shade { display: none; }
+.mcard.hero .text { position: static; padding-top: 12px; border-top: 4px solid var(--ink); }
+.mcard.hero h2 { font-weight: 750; letter-spacing: -.02em; }
+.mcard.row { padding: 12px 0; border-bottom: 1.5px solid var(--divider); box-shadow: none; }
+.mcard.row h3 { font-weight: 750; letter-spacing: -.02em; }
+.mcard .kicker .team { font-weight: 750; }
+.mcard .kicker .age, #reader .kicker .age { font: 800 13px/1 var(--dot); color: var(--ink); }
+#reader h2 { font-weight: 750; letter-spacing: -.02em; }
+#reader .r-close { border-radius: 0; border: 2px solid var(--ink); background: #fff; }
+
+/* Pages */
+#sheet .s-nav { background: var(--red); border-bottom: 0; }
+#sheet .s-nav button { border: 2px solid #fff; background: transparent; color: #fff; }
+.page-game .g-left { background: #fff; border-bottom: 4px solid var(--ink); }
+#picker { border: 2px solid var(--ink); }
+#picker button { border: 1.5px solid var(--divider); background: #fff; }
+.p-cb { background: #fff; border: 1.5px solid var(--divider); }
+.ychart tr.tot th, .ychart tr.tot td { background: #fff; border-top: 3px solid var(--ink); }
+#livebar { border-radius: 0; }
+/* The brand reuses the strip's id for Slate.init, so undo the Xeneon strip's box. */
+#strip.m-brand { position: static; width: auto; background: none; box-shadow: none; overflow: visible; z-index: auto; }
+#strip.m-brand canvas { position: static; width: 36px; height: 36px; }
+#strip.m-brand .s-date { position: static; writing-mode: horizontal-tb; transform: none; font-size: 20px; -webkit-text-stroke: 1px #fff; }
+.gcard { grid-template-columns: 104px minmax(0, 1fr); }
+#strip.m-brand { flex: none; }
+@media (max-width: 480px) { #strip.m-brand .name { display: none; } }

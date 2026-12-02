@@ -22,7 +22,7 @@ const Scores = (() => {
     const side = (k) => {
       const s = g.teams[k] || {};
       const t = teamMeta(s.team);
-      return { t, score: s.score ?? ls.teams?.[k]?.runs, rec: s.leagueRecord, win: s.isWinner,
+      return { t, full: s.team?.name || "", score: s.score ?? ls.teams?.[k]?.runs, rec: s.leagueRecord, win: s.isWinner,
         prob: s.probablePitcher, hits: ls.teams?.[k]?.hits, errs: ls.teams?.[k]?.errors };
     };
     const st = g.status || {};
@@ -137,13 +137,38 @@ const Scores = (() => {
     return parts.join(" · ");
   }
 
-  function teamRow(s, g) {
+  // Slate look: the city in Archivo 400, the nickname in 750 ("Houston **Astros**"), the score in Doto at the
+  // end of the line, and a white-on-red flag (FINAL, PPD) right after the home team.
+  function teamName(s) {
+    const nick = s.t.name || "";
+    const city = s.full && nick && s.full.endsWith(nick) ? s.full.slice(0, -nick.length).trim() : "";
+    return `${city ? `<span class="city">${esc(city)}</span> ` : ""}<b>${esc(nick || s.full)}</b>`;
+  }
+  function flag(g) {
+    if (g.phase === "off") return /suspend/i.test(g.status.detailedState) ? "SUSP" : /cancel/i.test(g.status.detailedState) ? "CANC" : "PPD";
+    if (g.phase !== "final") return "";
+    if (g.series?.isOver && g.type !== "R" && !g.home.win) return "";   // the eliminated team carries the flag below
+    return g.innings && g.innings !== 9 ? `FINAL/${g.innings}` : "FINAL";
+  }
+  function teamRow(s, g, home) {
     const done = g.phase === "final";
     const lose = done && s.win === false;
-    const rec = s.rec ? `${s.rec.wins}-${s.rec.losses}` : "";
     const score = g.phase === "preview" || g.phase === "off" ? "" : num(s.score);
-    return `<div class="tr ${lose ? "lose" : ""}">
-      ${logoImg(s.t)}<span class="nm">${esc(s.t.name)}</span><span class="rec">${rec}</span><span class="sc">${score}</span></div>`;
+    const f = home ? flag(g) : "";
+    const elim = done && g.type !== "R" && g.series?.isOver && s.win === false ? `<i class="flag">ELIM</i>` : "";
+    return `<div class="tr ${lose ? "lose" : ""}"><span class="nm">${teamName(s)}</span>${f ? `<i class="flag">${f}</i>` : ""}${elim}<span class="sc">${score}</span></div>`;
+  }
+  // The time column: start time with AM/PM under it, or the inning while a game is live.
+  function timeCol(g) {
+    if (g.phase === "live") {
+      if (/delay/i.test(g.status.detailedState)) return `<span class="tm">DLY</span><span class="ap">${esc(g.ord || "")}</span>`;
+      const h = /mid/i.test(g.half || "") ? "MID" : /end/i.test(g.half || "") ? "END" : (g.half || "").startsWith("T") ? "TOP" : "BOT";
+      return `<span class="tm">${esc(String(g.inning || ""))}</span><span class="ap">${h}</span>`;
+    }
+    if (g.tbd) return `<span class="tm">TBD</span>`;
+    const d = new Date(g.start);
+    const hm = d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }).split(" ");
+    return `<span class="tm">${esc(hm[0])}</span><span class="ap">${esc(hm[1] || "")}</span>`;
   }
 
   function bases(o) {
@@ -180,9 +205,9 @@ const Scores = (() => {
     const fav = !teamMode && isFav(g) ? Settings.fav() : null;
     return `<div class="gcard ${g.phase}${fav ? " fav" : ""}" data-pk="${g.pk}" role="button"
       style="${vars(t)};${fav ? `--fav-rgb:${rgb(fav.bright)};` : ""}--delay:${Math.min(i, 12) * 25}ms">
-      <div class="top">${statusLine(g)}<span class="note">${note}</span></div>
-      ${teamRow(g.away, g)}${teamRow(g.home, g)}
-      <div class="foot">${footLine(g)}</div></div>`;
+      <div class="gtime">${timeCol(g)}</div>
+      <div class="gteams">${teamRow(g.away, g)}${teamRow(g.home, g, true)}
+      <div class="foot">${note ? `<span class="note">${note}</span>` : ""}${footLine(g)}</div></div></div>`;
   }
 
   // ---- Render ----
@@ -192,6 +217,30 @@ const Scores = (() => {
     const anyLive = list.some((g) => g.phase === "live" || g.phase === "preview");
     // The favorite team's games always lead.
     return [...list].sort((a, b) => isFav(b) - isFav(a) || (anyLive ? rank[a.phase] - rank[b.phase] : 0) || String(a.start).localeCompare(String(b.start)));
+  }
+
+  // Games grouped under a league-style header with a heavy rule: live / later / final on a day,
+  // one block per month for a team's season.
+  function sections(list, teamMode) {
+    const groups = [];
+    const add = (key, title, right, g) => {
+      let sec = groups.find((x) => x.key === key);
+      if (!sec) groups.push(sec = { key, title, right, games: [] });
+      sec.games.push(g);
+    };
+    list.forEach((g) => {
+      if (teamMode) {
+        const m = (g.date || "").slice(0, 7);
+        add(m, ymdLabel(`${m}-01`, { month: "long" }).toUpperCase(), m.slice(0, 4), g);
+      } else {
+        const fav = isFav(g) ? Settings.fav() : null;
+        if (fav) return add("fav", fav.name.toUpperCase(), "", g);
+        const k = g.phase === "live" ? ["live", "LIVE"] : g.phase === "preview" ? ["later", "LATER"] : ["final", "FINAL"];
+        add(k[0], k[1], "", g);
+      }
+    });
+    if (!teamMode && groups.length) groups[0].right = ymdLabel(day, { weekday: "short", month: "short", day: "numeric" }).toUpperCase();
+    return groups;
   }
 
   const prevScores = {};
@@ -209,7 +258,9 @@ const Scores = (() => {
       return;
     }
     const keepScroll = box.scrollLeft;
-    box.innerHTML = `<div class="ggrid ${first ? "" : "settled"}">${list.map((g, i) => card(g, i, teamMode)).join("")}</div>`;
+    box.innerHTML = `<div class="gsecs ${first ? "" : "settled"}">${sections(list, teamMode).map((sec) =>
+      `<section class="gsec"><div class="gsec-h"><span class="lg">${esc(sec.title)}</span><span class="gsec-r">${esc(sec.right || "")}</span></div>
+        <div class="ggrid">${sec.games.map((g) => card(g, list.indexOf(g), teamMode)).join("")}</div></section>`).join("")}</div>`;
     // Refreshes don't replay the entrance; a changed score pops instead.
     if (!first) list.forEach((g) => ["away", "home"].forEach((k, j) => {
       const was = prevScores[`${g.pk}:${k}`];
@@ -222,8 +273,8 @@ const Scores = (() => {
         // Land on the most recent game (live or finished) with a little of the past visible.
         let idx = list.findIndex((g) => g.phase === "live");
         if (idx < 0) idx = list.map((g) => g.phase === "final").lastIndexOf(true);
-        const col = Math.max(0, Math.floor(Math.max(0, idx) / 2) - 1);
-        box.scrollLeft = col * (470 + 24);
+        const c = box.querySelector(`.gcard[data-pk="${list[Math.max(0, idx)]?.pk}"]`);
+        box.scrollLeft = c ? Math.max(0, c.offsetLeft - 600) : 0;
       } else box.scrollLeft = 0;
     } else box.scrollLeft = keepScroll;
   }

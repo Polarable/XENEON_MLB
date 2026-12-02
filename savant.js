@@ -76,7 +76,7 @@ const Savant = (() => {
     if (!bb.length) return `<div class="sv-empty muted">No batted balls</div>`;
     const W = 520, H = 470, S = 2.4, ox = W / 2, oy = H - 24;
     const pt = (r) => [ox + (+r.hc_x - 125.42) * S, oy - (204 - +r.hc_y) * S];
-    const col = (e) => (e === "home_run" ? "#d82929" : e === "triple" ? "#f2a33a" : e === "double" ? "#2f9be0" : e === "single" ? "#5cc38b" : "rgba(255,255,255,.28)");
+    const col = (e) => (e === "home_run" ? "#d82929" : e === "triple" ? "#f2a33a" : e === "double" ? "#2f9be0" : e === "single" ? "#5cc38b" : "rgba(17,17,17,.28)");
     // Field drawn to scale: 330 ft lines, 375 ft gaps, 400 ft center, infield grass edge 95 ft from the rubber.
     const ft = (d) => (d / 2.5) * S;
     const at = (a, d) => [ox + Math.sin(a) * ft(d), oy - Math.cos(a) * ft(d)];
@@ -95,10 +95,10 @@ const Savant = (() => {
     const dots = bb.sort((a, b) => (a.events === "home_run") - (b.events === "home_run"))
       .map((r) => { const [x, y] = pt(r); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.events === "home_run" ? 5 : 3.6}" fill="${col(r.events)}"/>`; }).join("");
     return `<svg class="sv-svg" viewBox="0 0 ${W} ${H}">
-      <path d="${outfield}" fill="rgba(255,255,255,.035)" stroke="rgba(255,255,255,.2)" stroke-linejoin="round"/>
-      <path d="${infield}" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.1)"/>
-      <path d="${diamond}" fill="none" stroke="rgba(255,255,255,.22)"/>
-      <circle cx="${mx}" cy="${my}" r="${ft(9).toFixed(1)}" fill="rgba(255,255,255,.06)"/>
+      <path d="${outfield}" fill="rgba(17,17,17,.035)" stroke="rgba(17,17,17,.2)" stroke-linejoin="round"/>
+      <path d="${infield}" fill="rgba(17,17,17,.04)" stroke="rgba(17,17,17,.1)"/>
+      <path d="${diamond}" fill="none" stroke="rgba(17,17,17,.22)"/>
+      <circle cx="${mx}" cy="${my}" r="${ft(9).toFixed(1)}" fill="rgba(17,17,17,.06)"/>
       ${dots}</svg>
       <div class="sv-key">${[["Single", "single"], ["Double", "double"], ["Triple", "triple"], ["Home run", "home_run"], ["Out", "out"]]
         .map(([l, e]) => `<span><i style="background:${col(e)}"></i>${l}</span>`).join("")}</div>`;

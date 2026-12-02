@@ -1,0 +1,133 @@
+/* Slate aesthetic, shared by the Xeneon page and the phone site. Loaded after views.css and bracket.css.
+   Colors, fonts and rules come from the Slate daily-graphic renderer:
+   red #E2231A only for the strip, AM/PM-style labels and flags; ink #111 for text, logos and heavy rules;
+   white background; #D4D4D4 dividers. Archivo for words, Doto (dot matrix) for numbers and scoreboard parts. */
+:root {
+  --red: #E2231A;
+  --ink: #111111;
+  --divider: #D4D4D4;
+  --bg: #fff;
+  --surface: #fff;
+  --surface-2: #f3f3f3;
+  --line: #e4e4e4;
+  --line-2: #D4D4D4;
+  --text: #111111;
+  --text-2: rgba(17,17,17,.70);
+  --text-3: rgba(17,17,17,.52);
+  --text-4: rgba(17,17,17,.32);
+  --radius: 0px;
+  --dot: "Doto", ui-monospace, monospace;
+  --sans: "Archivo", system-ui, sans-serif;
+}
+html, body { background: var(--bg); color: var(--ink); font-family: var(--sans); letter-spacing: -.01em; font-synthesis: none; }
+
+/* Film grain over everything (the live-app stand-in for the graphic's screen-photo finish). */
+.grain { position: fixed; inset: 0; z-index: 999; pointer-events: none; opacity: .035; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+/* ---- Red strip ---- */
+#strip { position: absolute; left: 0; top: 0; bottom: 0; width: 200px; z-index: 60; background: var(--red); overflow: hidden;
+  box-shadow: 0 0 40px rgba(226,35,26,.35); }
+#strip canvas { position: absolute; left: 0; top: 12px; width: 200px; height: 220px; }
+#strip .s-date { position: absolute; left: 8px; bottom: 40px; writing-mode: vertical-rl; transform: rotate(180deg);
+  font: 900 132px/1 var(--dot); letter-spacing: .02em; color: #fff; -webkit-text-stroke: 2px #fff; filter: blur(.3px); white-space: nowrap; }
+
+/* ---- Controls: square, ink-ruled, no glass ---- */
+#picker-btn, .datebar, .seg, header .datebar, header .seg { border-radius: 0; border: 2px solid var(--ink); background: #fff; }
+.seg { padding: 0; gap: 0; }
+.seg button, header .seg button { border-radius: 0; color: var(--ink); font-family: var(--sans); font-weight: 500; height: 100%; }
+.seg button + button { border-left: 2px solid var(--ink); }
+.seg button.on { background: var(--ink); color: #fff; font-weight: 700; }
+.seg button:disabled, .datebar button:disabled { color: var(--text-4); opacity: 1; }
+.datebar .arrow { color: var(--ink); }
+.datebar .date { border-left: 2px solid var(--ink); border-right: 2px solid var(--ink); font-weight: 700; }
+.cal-ic { stroke: var(--ink); }
+#picker-clear { border-radius: 0; }
+
+/* Popovers: white sheet, ink frame. */
+.pop, #picker { border-radius: 0; background: #fff; border: 2px solid var(--ink); box-shadow: 0 18px 50px rgba(0,0,0,.14); }
+#picker button, .set-grid button { border-radius: 0; background: #fff; border: 1.5px solid var(--divider); color: var(--ink); }
+#picker button.on, .set-grid button.on { background: #fff; border: 2px solid var(--ink); }
+.cd { border-radius: 0; font-family: var(--dot); font-weight: 800; color: rgba(17,17,17,.2); }
+.cd.g { color: var(--ink); }
+.cd.sel { background: var(--ink); color: #fff; }
+.cd i { background: var(--red); }
+.cd.sel i { background: #fff; }
+.cal-months button { border-radius: 0; }
+.cal-months button.on { background: var(--ink); color: #fff; }
+.cal-title, .set-title { font-weight: 800; letter-spacing: -.02em; }
+
+/* Live dot: red, no glow. */
+.dot { background: var(--red); box-shadow: none; border-radius: 0; width: 10px; height: 10px; }
+.new { border-radius: 0; background: var(--red); color: #fff; font: 900 14px/1 var(--dot); letter-spacing: .02em; padding: .18em .4em; }
+
+/* ---- Tables: ink header with a heavy rule, gray dividers, numbers in Doto ---- */
+.stats th { background: #fff; color: var(--ink); font: 800 15px var(--sans); letter-spacing: .04em; text-transform: uppercase; border-bottom: 3px solid var(--ink); }
+.stats td { color: var(--ink); border-bottom: 1.5px solid var(--divider); }
+.stats tfoot td { background: #fff; border-top: 3px solid var(--ink); }
+.stats tbody tr[role=button]:active td { background: rgba(17,17,17,.05); }
+.stats .live { color: var(--red); }
+.stats tr.section td { color: var(--ink); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; border-bottom: 3px solid var(--ink); }
+table.standings td:not(.team) { font-family: var(--dot); font-weight: 800; font-size: 22px; letter-spacing: -.02em; }
+table.standings td.team .nm { font-weight: 750; letter-spacing: -.02em; }
+table.standings th.team { font: 800 20px var(--sans); letter-spacing: .04em; text-transform: uppercase; }
+table.standings tr.mine td { background: rgba(17,17,17,.05); }
+table.standings tr.mine td:first-child { box-shadow: inset 5px 0 0 var(--ink); }
+table.standings tr.cut td { border-bottom: 3px solid var(--ink); }
+.pos { color: var(--ink); } .neg { color: var(--red); }
+
+/* ---- Game page ---- */
+.page-game .g-left { background: #fff; border-right: 4px solid var(--ink); }
+.g-status { font: 800 22px var(--sans); letter-spacing: .04em; text-transform: uppercase; color: var(--ink); }
+.g-status.live { color: var(--red); }
+.g-name div { font-weight: 750; letter-spacing: -.02em; }
+.g-runs { font: 900 72px/1 var(--dot); letter-spacing: -.03em; -webkit-text-stroke: 1.5px currentColor; }
+.g-team.lose .g-name div, .g-team.lose .g-runs { color: rgba(17,17,17,.42); }
+table.linescore td, table.linescore th { border-bottom: 1.5px solid var(--divider); color: var(--ink); }
+table.linescore td { font: 800 21px var(--dot); }
+table.linescore tr:first-child td { font: 600 16px var(--dot); color: var(--red); letter-spacing: .06em; border-bottom: 3px solid var(--ink); }
+table.linescore .tot { font-weight: 900; }
+table.linescore th { font-weight: 800; }
+.g-dec b, .t-facts b, .bnotes b { color: var(--ink); font-weight: 800; }
+.play.scoring { box-shadow: inset 4px 0 0 var(--red); }
+#sheet { background: #fff; }
+#sheet .s-nav button { border-radius: 0; border: 2px solid var(--ink); background: #fff; color: var(--ink); }
+
+/* ---- Rosters and team page ---- */
+.rteam { border-radius: 0; border: 0; border-bottom: 1.5px solid var(--divider); background: #fff; }
+.rteam .rn { font-weight: 750; letter-spacing: -.02em; }
+.rteam .rr { font-family: var(--dot); font-weight: 800; font-size: 18px; color: var(--ink); }
+.rteam.mine { box-shadow: inset 5px 0 0 var(--ink); }
+.rdh { color: var(--ink); font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding-bottom: 10px; border-bottom: 4px solid var(--ink); margin-left: 0; }
+.t-head .t-logo { filter: none; }
+.t-title h1, .p-id h1 { font-weight: 750; letter-spacing: -.02em; }
+
+/* Live bar in the header: a scoreboard chip, ink frame, red inning. */
+#livebar { border-radius: 0; border: 2px solid var(--ink); background: #fff; font-family: var(--sans); }
+#livebar .lb-t b { font-weight: 750; }
+#livebar .lb-t em { font: 900 26px/1 var(--dot); -webkit-text-stroke: 1px currentColor; }
+#livebar .lb-i { font: 700 17px/1 var(--dot); color: var(--red); letter-spacing: .04em; text-transform: uppercase; }
+
+/* ---- Gameday, My team, leaders, hot stove: square panels with gray hairlines, ink headlines ---- */
+:root { --slate: #fff; --slate-2: #f0f0f0; --slate-line: var(--divider); --hl: var(--ink); }
+.gd-now, .pc, .g-next .nx, .mt-panel, .mt-game, .mt-last, .mt-form, .ld-card, .hs-p, .p-news, .sv-cells div, .p-hl-row, .mt-story img, .mt-story .ph {
+  border-radius: 0; }
+.gd-now, .pc, .g-next .nx, .mt-panel, .mt-game, .mt-last, .mt-form, .ld-card, .hs-p { background: #fff; border: 1.5px solid var(--divider); }
+.gd-now { border-top: 4px solid var(--ink); }
+.pc:active { background: #f4f4f4; }
+.pc .hl { font-weight: 750; letter-spacing: -.02em; }
+.pc-top .tag, .gd-follow, .gd-replay, .sv-years button, .sv-type button, .hs-st { border-radius: 0; }
+.fb { border-radius: 0; background: #e6e6e6; }
+.fr-run { background: var(--ink); }
+.bso b { color: var(--ink); font-family: var(--dot); font-weight: 900; }
+.bso i { background: #e2e2e2; }
+.bso i, .outs i { border-radius: 0; }
+.bso [data-k] i.on { box-shadow: none; }
+.bso [data-k=ball] i.on { background: var(--ink); }
+.nx-top b, .mt-game .nm { font-weight: 750; letter-spacing: -.02em; }
+.nx-stats, .ld-r .v { font-family: var(--dot); font-weight: 800; }
+.mt-last .wl, .mt-form .chip { border-radius: 0; font-family: var(--dot); font-weight: 900; }
+.wl.w, .chip.w { background: var(--ink); color: #fff; }
+.wl.l, .chip.l { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--divider); }
+.rcard { background: #fff; border: 1.5px solid var(--divider); }
+.rcard:active { background: #f4f4f4; }
