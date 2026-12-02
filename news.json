@@ -1,13 +1,31 @@
 {
- "updated": "2026-12-02T01:00:37.662Z",
+ "updated": "2026-12-02T01:10:32.842Z",
  "articles": [
+  {
+   "title": "Tigers Sign Davis Schneider To Minors Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/tigers-sign-davis-schneider-to-minors-deal.html",
+   "date": "2026-12-02T01:06:58.000Z",
+   "teams": [
+    "DET"
+   ],
+   "body": [
+    "The Tigers have signed Davis Schneider to a minor league contract, ESPN’s Jeff Passan reports. Schneider will get $1.6MM if he makes Detroit’s active roster, with another $250K available in incentives."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/05/Davis_Schneider_Blue_Jays-1024x683.jpg",
+   "players": [
+    [
+     "Davis Schneider",
+     676914
+    ]
+   ]
+  },
   {
    "title": "Major League Baseball To Implement Lockout When CBA Expires",
    "link": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html",
-   "date": "2026-12-02T00:55:09.000Z",
+   "date": "2026-12-02T01:00:09.000Z",
    "teams": [],
    "body": [
-    "Major League Baseball will officially implement the lockout at 12:01 am Eastern on Wednesday morning. Commissioner Rob Manfred made the announcement in a “letter to fans” this evening. There are roughly four hours remaining in the current collective bargaining agreement. The commissioner will meet with reporters at 9:00 Eastern tonight; MLBPA executive director Bruce Meyer is scheduled to speak to the media on Wednesday morning.",
+    "Major League Baseball will officially implement the lockout at 12:01 am Eastern on Wednesday morning. Commissioner Rob Manfred made the announcement in a “letter to fans” this evening. There are four hours remaining in the current collective bargaining agreement. The commissioner will meet with reporters at 9:00 Eastern tonight; MLBPA executive director Bruce Meyer is scheduled to speak to the media on Wednesday morning.",
     "“I deeply regret to inform you that, after months of negotiations with the Major League Baseball Players Association (MLBPA), and despite the 30 Clubs proposing significant gains for Major League players, our Collective Bargaining Agreement will expire tonight without a new agreement in place,” Manfred wrote in the league’s release. “Our latest negotiation took place today, and there are no further meetings scheduled this evening. As a result, MLB will initiate a lockout at 12:01 a.m. ET on December 2.”",
     "Manfred’s letter goes on to restate many of the league’s most prominent talking points. He pointed to the massive payroll discrepancy between the highest- and lowest-spending clubs and claimed that the salary cap/floor system would benefit the majority of players. The commissioner also took another opportunity to criticize the MLBPA’s opposition to the salary cap."
    ],
@@ -47,7 +65,8 @@
    ],
    "body": [
     "The Padres are acquiring outfielder Jarren Duran from the Red Sox, reports Jeff Passan of ESPN. The Red Sox will receive three players in return, per Chris Cotillo of MassLive. Those three players are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp, per Alex Speier of The Boston Globe.",
-    "In a sense, it’s not a shocking trade. The Red Sox have had a cluttered outfield mix for a while now and Duran has been in plenty of trade rumors, with the Padres often connected to his market. But it’s a stunning topper on an incredibly busy week for the Padres. In the past few days, they have signed free agents Michael King, Shane Bieber, Seiya Suzuki, Ty France, Bryan Abreu and JoJo Romero. They also signed closer Mason Miller to an extension."
+    "In a sense, it’s not a shocking trade. The Red Sox have had a cluttered outfield mix for a while now and Duran has been in plenty of trade rumors, with the Padres often connected to his market. But it’s a stunning topper on an incredibly busy week for the Padres. In the past few days, they have signed free agents Michael King, Shane Bieber, Seiya Suzuki, Ty France, Bryan Abreu and JoJo Romero. They also signed closer Mason Miller to an extension. Now, just hours before the lockout is set to begin, they’ve grabbed Duran as icing on the cake.",
+    "Durran, 30, has shown tremendous ceiling as a big leaguer but his stock is down. His best season to date was 2024. That year, he gave the Red Sox 21 home runs and 34 stolen bases. He slashed.285/.342/.492 for a 132 wRC+, indicating he was 32% better than league average at the plate overall. On defense, he was credited with 23 Defensive Runs Saved, 10 Outs Above Average and a mark of 11 from Fielding Run Value. FanGraphs considered that whole package to be worth 6.9 wins above replacement, seventh-best among all position players that year. He finished eighth in American League MVP voting."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/10/Jarren_Duran_Red_Sox-copy-2-1024x683.jpg",
    "players": [
@@ -122,7 +141,9 @@
     "ATH"
    ],
    "body": [
-    "The A’s annnounced that outfielder Carlos Cortes has been designated for assignment. Isiah Kiner-Falefa’s one-year, $6MM guarantee is now official, and the Athletics had to create room on their 40-man roster."
+    "The A’s annnounced that outfielder Carlos Cortes has been designated for assignment. Isiah Kiner-Falefa’s one-year, $6MM guarantee is now official, and the Athletics had to create room on their 40-man roster.",
+    "Cortes didn’t make his MLB debut until he was already 28 years old, but after breaking in with the A’s in July 2025, he delivered an.866 OPS over his first 99 plate appearances in the big leagues. He carried that hot bat into the first six weeks of the 2026 campaign before falling back to earth, and Cortes finished 2026 with a 93 wRC+ from 10 home runs and a.251/.318/.397 over 381 PA. The opportunity was there for Cortes to establish himself with so many Athletics regulars on the injured list, but he couldn’t capitalize.",
+    "There wasn’t much playing time available for Cortes with everyone healthy, as the A’s have Tyler Soderstrom, Henry Bolte, Lawrence Butler, and Denzel Clarke in the outfield, plus Brent Rooker as the DH. Rooker’s struggles opened the door for some platoon time, but the A’s are obviously going to prioritize Rooker’s playing time, leaving Cortes as an odd-man out of a 40-man roster crunch."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/07/CarlosCortes-2026Athletics-1024x683.jpg",
    "players": [
@@ -133,6 +154,26 @@
     [
      "Isiah Kiner-Falefa",
      643396
+    ],
+    [
+     "Tyler Soderstrom",
+     691016
+    ],
+    [
+     "Henry Bolte",
+     703607
+    ],
+    [
+     "Lawrence Butler",
+     671732
+    ],
+    [
+     "Denzel Clarke",
+     672016
+    ],
+    [
+     "Brent Rooker",
+     667670
     ]
    ]
   },
@@ -294,7 +335,9 @@
    ],
    "body": [
     "The Brewers are in agreement with free agent starter Michael Soroka on a one-year, $16.5MM free agent contract. Robert Murray of FanSided first reported the agreement, while ESPN’s Jeff Passan had the terms. Milwaukee will need to open a 40-man roster spot if they finalize the signing before the lockout.",
-    "It’s a surprise pivot for the Brew Crew, who were reportedly trying to complete a deal with Nick Pivetta as of Monday. Jon Becker of RosterResource suggests that’s not going to get done, at least not before the lockout, and Milwaukee moved quickly to a different mid-level starter."
+    "It’s a surprise pivot for the Brew Crew, who were reportedly trying to complete a deal with Nick Pivetta as of Monday. Jon Becker of RosterResource suggests that’s not going to get done, at least not before the lockout, and Milwaukee moved quickly to a different mid-level starter.",
+    "Soroka, 29, lands his third straight one-year deal in free agency. The talented but oft-injured righty had a strong 2026 season in Arizona, but missed time for separate IL stints due to a glute strain and inflammation in his pitching arm. When healthy, he logged 116 innings with a 3.41 ERA, a 24.1% strikeout rate, a 6.1% walk rate and a 35.9% ground-ball rate.",
+    "The 116 innings pitched by Soroka in 2026 mark the second-most of his career and the first time he’s topped 100 innings since a brilliant rookie showing with the Braves back in 2019. Despite the astronomical run-scoring environment in 2019’s juiced ball season, Soroka rattled off 174 2/3 innings of 2.68 ERA ball with a 20.3% strikeout rate, 5.8% walk rate and 51.3% ground-ball rate. He’d have been named Rookie of the Year in probably nine out of ten seasons with a performance like that, but he happened to be going up against Pete Alonso’s 53-homer, 120-RBI rookie showing and wound up finishing second place."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/10/2026-09-27T193834Z_1461544772_MT1USATODAY29933814_RTRMADP_3_MLB-ARIZONA-DIAMONDBACKS-AT-SAN-DIEGO-PADRES-1024x683.jpg",
    "players": [
@@ -305,6 +348,10 @@
     [
      "Nick Pivetta",
      601713
+    ],
+    [
+     "Pete Alonso",
+     624413
     ]
    ]
   },
