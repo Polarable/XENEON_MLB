@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-02T00:30:39.347Z",
+ "updated": "2026-12-02T00:40:32.192Z",
  "articles": [
+  {
+   "title": "Marlins, Javier Sanoja Sign Extension",
+   "link": "https://www.mlbtraderumors.com/2026/12/marlins-sign-javier-sanoja-extension-seven-years.html",
+   "date": "2026-12-02T00:35:57.000Z",
+   "teams": [
+    "MIA"
+   ],
+   "body": [
+    "December 1: The Marlins have made it official, announcing they have signed Sanoja to a seven-year extension.",
+    "November 30: The Marlins and breakout infielder Javier Sanoja are in agreement on a seven-year contract extension, reports Daniel Alvarez Montes of El Extra Base. The EVOLV Sports client will be guaranteed $65MM on the contract. There are no options on Sanoja’s contract, Barry Jackson of the Miami Herald reports. MLB.com’s Mark Feinsand adds that $5MM of the guarantee will be paid out as a signing bonus.",
+    "Sanoja, who turned 24 in September, was already under club control for an additional four seasons. He wouldn’t have reached arbitration eligibility until the 2027-28 offseason. Today’s new contract buys out his four remaining arbitration seasons and gives Miami control over what would have been three free-agent seasons. As can be seen in MLBTR’s Contract Tracker, Sanoja’s extension is the largest contract given out by Miami — extension or free agent signing — since Bruce Sherman purchased the team in 2017.",
+    "The extension for Sanoja is well-earned. Previously viewed as a glove-first, light-hitting utilityman, he broke out with a.295/.333/.458 batting line (115 wRC+) in 2026. Sanoja logged a career-high 490 plate appearances, popped 11 home runs and swiped 11 bases in 16 attempts. He doesn’t walk much (5.5%), but his flat 8% strikeout rate in 2026 was the third-lowest among the 205 big league hitters who logged at least 400 plate appearances; only Luis Arraez (4.3%) and Chandler Simpson (7.8%) posted lower marks."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/javier-sanoja-marlins-1024x683.jpg",
+   "players": [
+    [
+     "Javier Sanoja",
+     691594
+    ],
+    [
+     "Luis Arraez",
+     650333
+    ],
+    [
+     "Chandler Simpson",
+     802415
+    ]
+   ]
+  },
   {
    "title": "Athletics Designate Carlos Cortes",
    "link": "https://www.mlbtraderumors.com/2026/12/athletics-designate-carlos-cortes.html",
@@ -17,6 +46,28 @@
      "Carlos Cortes",
      666126
     ],
+    [
+     "Isiah Kiner-Falefa",
+     643396
+    ]
+   ]
+  },
+  {
+   "title": "Athletics Sign Isiah Kiner-Falefa",
+   "link": "https://www.mlbtraderumors.com/2026/12/athletics-sign-isiah-kiner-falefa.html",
+   "date": "2026-12-02T00:25:26.000Z",
+   "teams": [
+    "ATH"
+   ],
+   "body": [
+    "TODAY: Kiner-Falefa’s contract also includes a $9MM club option for 2028, as per FanSided’s Robert Murray. The deal is worth $6MM in guaranteed money, which breaks down as a $4.5MM base salary for 2027, and then a $1.5MM buyout on the option. The A’s officially announced the deal today.",
+    "NOVEMBER 30, 11:36am: It’s a one-year, major league contract for Kiner-Falega, reports Martin Gallegos of MLB.com.",
+    "11:13am: The A’s and utilityman Isiah Kiner-Falefa are in agreement on a contract, reports ESPN’s Jeff Passan. Kiner-Falefa is represented by ALIGND Sports Management.",
+    "It’s the first free agent pickup for the A’s this winter under new president of baseball operations Taylor Smith. Notably, Smith came over from the same Red Sox organization with which Kiner-Falefa spent the 2026 campaign.",
+    "Kiner-Falefa’s lone year in Boston didn’t go as either he or the team hoped. A forearm injury limited him to 66 games/183 plate appearances, and when he was healthy enough to take the field, his.242/.322/.311 batting line underwhelmed (80 wRC+). Those numbers aren’t too far from his career marks, but Kiner-Falefa showed a bit more punch at the plate in 2024 when he hit.269/.306/.376 with a career-high eight homers."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/isiah-kiner-falefa-infielder-1024x683.jpg",
+   "players": [
     [
      "Isiah Kiner-Falefa",
      643396
@@ -381,28 +432,6 @@
     [
      "Johan Oviedo",
      670912
-    ]
-   ]
-  },
-  {
-   "title": "Athletics To Sign Isiah Kiner-Falefa",
-   "link": "https://www.mlbtraderumors.com/2026/12/athletics-sign-isiah-kiner-falefa.html",
-   "date": "2026-12-01T23:10:26.000Z",
-   "teams": [
-    "ATH"
-   ],
-   "body": [
-    "TODAY: Kiner-Falefa’s contract also includes a $9MM club option for 2028, as per FanSided’s Robert Murray. The deal is worth $6MM in guaranteed money, which breaks down as a $4.5MM base salary for 2027, and then a $1.5MM buyout on the option.",
-    "NOVEMBER 30, 11:36am: It’s a one-year, major league contract for Kiner-Falega, reports Martin Gallegos of MLB.com.",
-    "11:13am: The A’s and utilityman Isiah Kiner-Falefa are in agreement on a contract, reports ESPN’s Jeff Passan. Kiner-Falefa is represented by ALIGND Sports Management.",
-    "It’s the first free agent pickup for the A’s this winter under new president of baseball operations Taylor Smith. Notably, Smith came over from the same Red Sox organization with which Kiner-Falefa spent the 2026 campaign.",
-    "Kiner-Falefa’s lone year in Boston didn’t go as either he or the team hoped. A forearm injury limited him to 66 games/183 plate appearances, and when he was healthy enough to take the field, his.242/.322/.311 batting line underwhelmed (80 wRC+). Those numbers aren’t too far from his career marks, but Kiner-Falefa showed a bit more punch at the plate in 2024 when he hit.269/.306/.376 with a career-high eight homers."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/isiah-kiner-falefa-infielder-1024x683.jpg",
-   "players": [
-    [
-     "Isiah Kiner-Falefa",
-     643396
     ]
    ]
   },
@@ -2927,35 +2956,6 @@
     [
      "Blake Walston",
      686796
-    ]
-   ]
-  },
-  {
-   "title": "Marlins, Javier Sanoja Agree To Extension",
-   "link": "https://www.mlbtraderumors.com/2026/11/marlins-sign-javier-sanoja-extension-seven-years.html",
-   "date": "2026-11-30T14:35:57.000Z",
-   "teams": [
-    "MIA"
-   ],
-   "body": [
-    "8:35am: There are no options on Sanoja’s contract, Barry Jackson of the Miami Herald reports. MLB.com’s Mark Feinsand adds that $5MM of the guarantee will be paid out as a signing bonus.",
-    "7:36am: The Marlins and breakout infielder Javier Sanoja are in agreement on a seven-year contract extension, reports Daniel Alvarez Montes of El Extra Base. The EVOLV Sports client will be guaranteed $65MM on the contract.",
-    "Sanoja, who turned 24 in September, was already under club control for an additional four seasons. He wouldn’t have reached arbitration eligibility until the 2027-28 offseason. Today’s new contract buys out his four remaining arbitration seasons and gives Miami control over what would have been three free-agent seasons. As can be seen in MLBTR’s Contract Tracker, Sanoja’s extension is the largest contract given out by Miami — extension or free agent signing — since Bruce Sherman purchased the team in 2017.",
-    "The extension for Sanoja is well-earned. Previously viewed as a glove-first, light-hitting utilityman, he broke out with a.295/.333/.458 batting line (115 wRC+) in 2026. Sanoja logged a career-high 490 plate appearances, popped 11 home runs and swiped 11 bases in 16 attempts. He doesn’t walk much (5.5%), but his flat 8% strikeout rate in 2026 was the third-lowest among the 205 big league hitters who logged at least 400 plate appearances; only Luis Arraez (4.3%) and Chandler Simpson (7.8%) posted lower marks."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/javier-sanoja-marlins-1024x683.jpg",
-   "players": [
-    [
-     "Javier Sanoja",
-     691594
-    ],
-    [
-     "Luis Arraez",
-     650333
-    ],
-    [
-     "Chandler Simpson",
-     802415
     ]
    ]
   },
