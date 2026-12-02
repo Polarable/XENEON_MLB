@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-02T00:50:34.161Z",
+ "updated": "2026-12-02T01:00:37.662Z",
  "articles": [
+  {
+   "title": "Major League Baseball To Implement Lockout When CBA Expires",
+   "link": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html",
+   "date": "2026-12-02T00:55:09.000Z",
+   "teams": [],
+   "body": [
+    "Major League Baseball will officially implement the lockout at 12:01 am Eastern on Wednesday morning. Commissioner Rob Manfred made the announcement in a “letter to fans” this evening. There are roughly four hours remaining in the current collective bargaining agreement. The commissioner will meet with reporters at 9:00 Eastern tonight; MLBPA executive director Bruce Meyer is scheduled to speak to the media on Wednesday morning.",
+    "“I deeply regret to inform you that, after months of negotiations with the Major League Baseball Players Association (MLBPA), and despite the 30 Clubs proposing significant gains for Major League players, our Collective Bargaining Agreement will expire tonight without a new agreement in place,” Manfred wrote in the league’s release. “Our latest negotiation took place today, and there are no further meetings scheduled this evening. As a result, MLB will initiate a lockout at 12:01 a.m. ET on December 2.”",
+    "Manfred’s letter goes on to restate many of the league’s most prominent talking points. He pointed to the massive payroll discrepancy between the highest- and lowest-spending clubs and claimed that the salary cap/floor system would benefit the majority of players. The commissioner also took another opportunity to criticize the MLBPA’s opposition to the salary cap."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
+   "players": []
+  },
   {
    "title": "Blue Jays To Acquire Carson Seymour From Giants",
    "link": "https://www.mlbtraderumors.com/2026/12/giants-trade-carson-seymour-blue-jays.html",
@@ -10,13 +23,17 @@
     "TOR"
    ],
    "body": [
-    "The Blue Jays and Giants are in agreement on a trade that’ll send right-hander Carson Seymour from San Francisco to Toronto, reports Jeff Passan of ESPN. The Giants are receiving a different pitcher in return, per Alex Pavlovic of NBC Sports Bay Area."
+    "The Blue Jays and Giants are in agreement on a trade that’ll send right-hander Carson Seymour from San Francisco to Toronto, reports Jeff Passan of ESPN. The Giants are receiving a different pitcher in return, per Alex Pavlovic of NBC Sports Bay Area. It’ll be lefty Brendan Cellucci going back to the Giants, according to FanSided’s Robert Murray."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/carson-seymour-giants-1024x683.jpg",
    "players": [
     [
      "Carson Seymour",
      693313
+    ],
+    [
+     "Brendan Cellucci",
+     676454
     ]
    ]
   },
@@ -29,13 +46,42 @@
     "SD"
    ],
    "body": [
-    "The Padres are acquiring outfielder Jarren Duran from the Red Sox, reports Jeff Passan of ESPN. Boston’s return in the trade has not yet been reported."
+    "The Padres are acquiring outfielder Jarren Duran from the Red Sox, reports Jeff Passan of ESPN. The Red Sox will receive three players in return, per Chris Cotillo of MassLive. Those three players are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp, per Alex Speier of The Boston Globe.",
+    "In a sense, it’s not a shocking trade. The Red Sox have had a cluttered outfield mix for a while now and Duran has been in plenty of trade rumors, with the Padres often connected to his market. But it’s a stunning topper on an incredibly busy week for the Padres. In the past few days, they have signed free agents Michael King, Shane Bieber, Seiya Suzuki, Ty France, Bryan Abreu and JoJo Romero. They also signed closer Mason Miller to an extension."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/10/Jarren_Duran_Red_Sox-copy-2-1024x683.jpg",
    "players": [
     [
      "Jarren Duran",
      680776
+    ],
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Shane Bieber",
+     669456
+    ],
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Ty France",
+     664034
+    ],
+    [
+     "Bryan Abreu",
+     650556
+    ],
+    [
+     "JoJo Romero",
+     668941
+    ],
+    [
+     "Mason Miller",
+     695243
     ]
    ]
   },
@@ -121,7 +167,8 @@
    ],
    "body": [
     "The Marlins announced that right-hander Brandan Bidois has been designated for assignment. The move opens a spot on Miami’s 40-man roster for Ildemaro Vargas, whose one-year, $3MM deal with the Fish is now official.",
-    "The 25-year-old Bidois hails from Brisbane, and the Aussie was an international signing for the Pirates back in 2019. He made his Major League debut this season, posting a 6.32 ERA over 15 2/3 innings out of Pittsburgh’s bullpen after the Bucs selected Bidois’ contract in May. Bidois’ career took another turn at the trade deadline, when the righty was part of the three-player package sent to the Marlins in exchange for Lake Bachar."
+    "The 25-year-old Bidois hails from Brisbane, and the Aussie was an international signing for the Pirates back in 2019. He made his Major League debut this season, posting a 6.32 ERA, 25% strikeout rate, and 15% walk rate over 15 2/3 relief innings after the Bucs selected Bidois’ contract in May. Bidois’ career took another turn at the trade deadline, when the righty was part of the three-player package sent to the Marlins in exchange for Lake Bachar.",
+    "Bidois had been placed on the Triple-A injured list just a few days before the deadline, and between that IL stint and another IL placement at the end of August, the righty’s Marlins tenure has thus far consisted of three games with Triple-A Jacksonville. This tenure might now be over entirely if Bidois is claimed off waivers or traded in the last few hours before the lockout begins, but barring such an eleventh-hour move, Bidois will be stuck in DFA limbo for however long the lockout lasts. If Bidois clears waivers, he’ll have to accept an outright to Triple-A since he hasn’t been outrighted in the past."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/BrandanBidois-Pirates2026-1024x692.jpg",
    "players": [
@@ -138,19 +185,6 @@
      669199
     ]
    ]
-  },
-  {
-   "title": "Major League Baseball To Implement Lockout When CBA Expires",
-   "link": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html",
-   "date": "2026-12-02T00:10:09.000Z",
-   "teams": [],
-   "body": [
-    "Major League Baseball will officially implement the lockout at 12:01 am Eastern on Wednesday morning. Commissioner Rob Manfred made the announcement in a “letter to fans” this evening. There are five hours remaining in the current collective bargaining agreement. The commissioner will meet with reporters at 9:00 Eastern tonight; MLBPA executive director Bruce Meyer is scheduled to speak to the media on Wednesday morning.",
-    "“I deeply regret to inform you that, after months of negotiations with the Major League Baseball Players Association (MLBPA), and despite the 30 Clubs proposing significant gains for Major League players, our Collective Bargaining Agreement will expire tonight without a new agreement in place,” Manfred wrote in the league’s release. “Our latest negotiation took place today, and there are no further meetings scheduled this evening. As a result, MLB will initiate a lockout at 12:01 a.m. ET on December 2.”",
-    "Manfred’s letter goes on to restate many of the league’s most prominent talking points. He pointed to the massive payroll discrepancy between the highest- and lowest-spending clubs and claimed that the salary cap/floor system would benefit the majority of players. The commissioner also took another opportunity to criticize the MLBPA’s opposition to the salary cap."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
-   "players": []
   },
   {
    "title": "Tigers, Mets, Braves Among Teams Pursuing Raisel Iglesias",
