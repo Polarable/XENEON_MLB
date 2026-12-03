@@ -1,6 +1,113 @@
 {
- "updated": "2026-12-03T16:40:32.695Z",
+ "updated": "2026-12-03T16:50:34.406Z",
  "articles": [
+  {
+   "title": "MLBTR Podcast: The Pre-Lockout Scramble",
+   "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-podcast-the-pre-lockout-scramble.html",
+   "date": "2026-12-03T16:42:35.000Z",
+   "teams": [
+    "CLE",
+    "COL",
+    "LAD",
+    "NYY",
+    "PHI",
+    "SD",
+    "TB",
+    "TOR"
+   ],
+   "body": [
+    "The latest episode of the MLB Trade Rumors Podcast is now live on Spotify, Apple Podcasts, and wherever you get your podcasts! Make sure you subscribe as well! You can also use the player at this link to listen, if you don’t use Spotify or Apple for podcasts.",
+    "This week, host Darragh McDonald is joined by Anthony Franco and Steve Adams of MLB Trade Rumors to discuss…",
+    "The Padres signing Seiya Suzuki and Michael King and Ty France and Bryan Abreu and JoJo Romero, extending Mason Miller, acquiring Jarren Duran and maybe moving Fernando Tatis Jr. to shortstop (2:35) Does the pre-lockout activity mean anything in the big picture? (4:20) The Padres’ unusual deal with France (9:35) The Padres’ deal with Abreu (15:45) The Padres seemingly moving Tatis to shortstop and how the San Diego roster looks top to bottom (27:15) The Blue Jays signing Adrián Morejón and Kaima Taira and Jazz Chisholm Jr. (31:55) The Rockies signing David Peterson and Patrick Sandoval (45:55) The Phillies signing Daulton Varsho and Gleyber Torres and Ramón Laureano (58:30) The Rays extending Drew Rasmussen (1:06:45) The Yankees signing Luis Arraez (1:15:40) The Guardians signing Foster Griffin and Kris Bubic (1:31:50) The Dodgers signing Clay Holmes (1:43:10) A special announcement from Anthony Franco (1:50:00) Check out our past episodes!"
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/Mason_Miller_Seiya_Suzuki_Ty_France_Padres-1024x683.jpg",
+   "players": [
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Ty France",
+     664034
+    ],
+    [
+     "Bryan Abreu",
+     650556
+    ],
+    [
+     "JoJo Romero",
+     668941
+    ],
+    [
+     "Mason Miller",
+     695243
+    ],
+    [
+     "Jarren Duran",
+     680776
+    ],
+    [
+     "Fernando Tatis Jr.",
+     665487
+    ],
+    [
+     "Adrián Morejón",
+     670970
+    ],
+    [
+     "Kaima Taira",
+     838343
+    ],
+    [
+     "Jazz Chisholm Jr.",
+     665862
+    ],
+    [
+     "David Peterson",
+     656849
+    ],
+    [
+     "Patrick Sandoval",
+     663776
+    ],
+    [
+     "Daulton Varsho",
+     662139
+    ],
+    [
+     "Gleyber Torres",
+     650402
+    ],
+    [
+     "Ramón Laureano",
+     657656
+    ],
+    [
+     "Drew Rasmussen",
+     656876
+    ],
+    [
+     "Luis Arraez",
+     650333
+    ],
+    [
+     "Foster Griffin",
+     656492
+    ],
+    [
+     "Kris Bubic",
+     663460
+    ],
+    [
+     "Clay Holmes",
+     605280
+    ]
+   ]
+  },
   {
    "title": "Giants Sign Carlos Estévez, Nick Mears, Six Others To Minor League Deals",
    "link": "https://www.mlbtraderumors.com/2026/12/giants-sign-carlos-estevez-nick-mears-several-others-minor-league-deals.html",
@@ -5886,27 +5993,6 @@
    ]
   },
   {
-   "title": "Padres To Sign JoJo Romero",
-   "link": "https://www.mlbtraderumors.com/2026/11/padres-to-sign-jojo-romero.html",
-   "date": "2026-11-25T21:50:15.000Z",
-   "teams": [
-    "SD"
-   ],
-   "body": [
-    "The Padres and left-hander JoJo Romero have reportedly agreed to a three-year deal worth $21MM. Romero is a client of PSI Sports Management. The Padres have multiple 40-man vacancies and won’t need to make a corresponding move to make this official.",
-    "Romero, 30, isn’t an elite pitcher but he has been pretty consistent in positing quality results. Overall, he has thrown 249 big league innings between the Phillies, Cardinals and Brewers. He has a 3.51 earned run average in that time. HIs 22.8% strikeout rate and 8.5% walk rate are right around typical league averages while his 53.1% ground ball rate is more than ten ticks better than par.",
-    "The southpaw just wrapped up his third straight season of logging at least 56 relief innings with an ERA of 3.36 or lower. His strikeout rate was in the 21-23% range in all three. His ground ball rate was in the 48-55% range in each. His walk rate spiked to 11.4% in 2025 but was at 6.6% the season prior and then dropped back down to 7.6% in 2026. He just earned a World Series ring with the Brewers, giving them eight postseason innings with just one earned run allowed.",
-    "His four-seamer and sinker both averaged around 94 miles per hour this year. He also threw a slider and changeup. It’s not a dominant arsenal but he has managed good results. That includes leverage work, as he has racked up 12 saves and 87 holds in his career."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/JoJoRomero-1024x683.jpg",
-   "players": [
-    [
-     "JoJo Romero",
-     668941
-    ]
-   ]
-  },
-  {
    "title": "Mariners Rumors: Vesia, Abreu, Soto, Suzuki",
    "link": "https://www.mlbtraderumors.com/2026/11/mariners-rumors-vesia-abreu-soto-suzuki.html",
    "date": "2026-11-25T20:58:32.000Z",
@@ -6005,63 +6091,6 @@
     [
      "Kris Bubic",
      663460
-    ]
-   ]
-  },
-  {
-   "title": "Latest On The Blue Jays’ Offseason Plans",
-   "link": "https://www.mlbtraderumors.com/2026/11/latest-on-the-blue-jays-offseason-plans.html",
-   "date": "2026-11-25T17:50:17.000Z",
-   "teams": [
-    "TOR"
-   ],
-   "body": [
-    "The Blue Jays made one of several notable signings on Tuesday, landing Kaima Taira on a five-year, $80MM agreement. It’s the first big offseason strike for the team after they’ve been linked to basically every notable pitcher on the market.",
-    "With Taira bolstering a rotation that includes Dylan Cease, Trey Yesavage, Jose Soriano, and Cody Ponce, the focus could shift to the hitting side. Mitch Bannon of The Athletic writes that the club “might still add a few more arms of varying significance, but the heavy lifting will come in the lineup.”",
-    "Bannon comped the game plan this winter to last offseason for Toronto, but with the priorities reversed. Taima represents the mid-range signing in an area that’s less of a need, a la Kazuma Okamoto’s four-year, $60MM pact in 2025. The Dylan Cease -level swing could come on the hitting side this time around, given the current needs of the roster.",
-    "Just like in the pitching pool, the Blue Jays have been connected to pretty much every high-end bat available. Toronto was known to be interested in Teruaki Sato before he signed with the Cubs. The club is keeping an eye on Randy Arozarena’s market, among the list of suitors for Brandon Lowe, and had interest in Seiya Suzuki before the offseason even started."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/RossAtkins-1024x683.jpg",
-   "players": [
-    [
-     "Kaima Taira",
-     838343
-    ],
-    [
-     "Dylan Cease",
-     656302
-    ],
-    [
-     "Trey Yesavage",
-     702056
-    ],
-    [
-     "Jose Soriano",
-     667755
-    ],
-    [
-     "Cody Ponce",
-     664074
-    ],
-    [
-     "Kazuma Okamoto",
-     672960
-    ],
-    [
-     "Teruaki Sato",
-     831664
-    ],
-    [
-     "Randy Arozarena",
-     668227
-    ],
-    [
-     "Brandon Lowe",
-     664040
-    ],
-    [
-     "Seiya Suzuki",
-     673548
     ]
    ]
   },
@@ -6336,8 +6365,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/latest-on-adrian-morejons-market.html",
    "date": "2026-11-25T01:11:56.000Z",
    "teams": [
-    "NYY",
     "PHI",
+    "NYY",
     "TOR"
    ],
    "body": [
@@ -7906,27 +7935,6 @@
    ]
   },
   {
-   "title": "Blue Jays Claim Christian Cairo, Designate Chase Lee For Assignment",
-   "link": "https://www.mlbtraderumors.com/2026/11/blue-jays-claim-christian-cairo-designate-chase-lee-for-assignment.html",
-   "date": "2026-11-19T21:45:59.000Z",
-   "teams": [
-    "LAD",
-    "TOR"
-   ],
-   "body": [
-    "The Blue Jays announced that they have claimed infielder Christian Cairo off waivers from the Dodgers. Right-hander Chase Lee has been designated for assignment in a corresponding 40-man move. The Dodgers designated Cairo for assignment earlier this week when they added several young players to the roster in order to protect them from the Rule 5 draft.",
-    "Cairo, 26 in June, is a glove-first infielder. He hasn’t made his major league debut yet but he is clearly valued as a borderline roster player. Atlanta took him from Cleveland in the Rule 5 draft two years ago. He didn’t break camp and was sent back to the Guardians at the end of 2025 spring training. He became a free agent a year later and got a minor league deal with the Phillies. That deal had an upward mobility clause in it. The Phils gave him a roster spot but kept Cairo on optional assignment. He was put on waivers in September and claimed by the Mets.",
-    "Earlier this month, the Mets signed Cairo to a contract for 2027, even though he hasn’t yet qualified for arbitration. The specific salary on that deal hasn’t been reported but teams do this sometimes with the goal of getting the player through waivers, hoping that the salary is high enough for other teams to pass. It hasn’t worked in this case as the Dodgers and now the Blue Jays have grabbed him from the wire."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/ChristianCairo-1024x683.jpg",
-   "players": [
-    [
-     "Chase Lee",
-     695445
-    ]
-   ]
-  },
-  {
    "title": "Royals, Randy Dobnak Avoid Arbitration",
    "link": "https://www.mlbtraderumors.com/2026/11/royals-randy-dobnak-avoid-arbitration.html",
    "date": "2026-11-19T21:15:13.000Z",
@@ -8955,25 +8963,6 @@
    ]
   },
   {
-   "title": "Phillies Select Bryan Rincon",
-   "link": "https://www.mlbtraderumors.com/2026/11/phillies-select-bryan-rincon.html",
-   "date": "2026-11-17T21:02:12.000Z",
-   "teams": [
-    "PHI"
-   ],
-   "body": [
-    "The Phillies have selected shortstop prospect Bryan Rincon onto their 40-man roster, according to Francys Romero of BeisbolFR. The move protects Rincon from being taken in this year’s Rule 5 draft. Philadelphia’s 40-man roster now stands at 39 players, leaving one more spot to protect a prospect in advance of today’s 5:00 pm CT deadline.",
-    "Rincon is a Top 100 prospect in the sport and No. 4 in the Phillies’ system in the view of MLB Pipeline. The club took him in the late rounds of the 2022 draft, and he’s since worked his way through the lower levels of their farm system. This year was the switch-hitting Rincon’s first exposure to Double-A. In 534 plate appearances there, he announced himself with a.267/.410/.517 batting line and a 140 wRC+. Rincon put his plate discipline and speed on full display, walking at a 17.8% clip and stealing 30 bases. He also broke out as a power threat with 26 home runs, despite having combined to hit just 18 in the prior four seasons."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/bryan-rincon-phillies-2026-scaled-e1794945440175-1024x685.jpg",
-   "players": [
-    [
-     "Bryan Rincon",
-     804858
-    ]
-   ]
-  },
-  {
    "title": "Braves Claim Cameron Foster",
    "link": "https://www.mlbtraderumors.com/2026/11/braves-claim-cameron-foster-waivers-orioles.html",
    "date": "2026-11-17T20:40:37.000Z",
@@ -9922,30 +9911,6 @@
     [
      "Antwone Kelly",
      699008
-    ]
-   ]
-  },
-  {
-   "title": "Looking For A Match In A Steven Kwan Trade",
-   "link": "https://www.mlbtraderumors.com/2026/11/looking-for-a-match-in-a-steven-kwan-trade.html",
-   "date": "2026-11-09T05:26:31.000Z",
-   "teams": [
-    "CLE"
-   ],
-   "body": [
-    "“As we sit here today, we’re expecting Steven Kwan to be a big part of a contending team next year,” Guardians president of baseball operations Chris Antonetti told reporters during the team’s season wrap-up press conference after the ALCS. This was something less than a confirmation that Kwan will be back with the Guards in 2027, and it could indeed be that Kwan’s “contending team” plays somewhere other than Cleveland.",
-    "The Guardians have made a habit of winning without much offense in recent years, and the club’s collective 97 wRC+ (ranking 22nd in baseball) in 2026 was no exception. Trading one of their most dependable hitters therefore doesn’t make too much sense on paper for the Guardians, especially when the outfield in particular has been a weak link, and Kwan adds a ton of defensive value beyond his contributions at the plate.",
-    "That said, trading an increasingly expensive veteran a year or two prior to free agency has long been a favored tactic of the Guardians’ front office (not to mention other consistently small-market teams like the Brewers or Rays). Kwan is projected to earn $11.3MM in his final season of arbitration eligibility, before he is slated to hit the open market next winter. Unless Kwan is open to a very team-friendly extension a la Jose Ramirez, chances are Kwan will be playing for another team by 2028 anyway, so trading him now would allow Cleveland to again restock the roster for both 2027 and the future."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/09/steven-kwan-guardians-1024x683.jpg",
-   "players": [
-    [
-     "Steven Kwan",
-     680757
-    ],
-    [
-     "Jose Ramirez",
-     608070
     ]
    ]
   },
