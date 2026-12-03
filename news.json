@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-03T15:50:35.215Z",
+ "updated": "2026-12-03T16:00:40.489Z",
  "articles": [
+  {
+   "title": "Giants Sign Carlos Estévez, Nick Mears, Six Others To Minor League Deals",
+   "link": "https://www.mlbtraderumors.com/2026/12/giants-sign-carlos-estevez-nick-mears-several-others-minor-league-deals.html",
+   "date": "2026-12-03T15:57:55.000Z",
+   "teams": [
+    "SF"
+   ],
+   "body": [
+    "The Giants agreed to minor league deals with a host of veterans, most notably including relievers Carlos Estévez and Nick Mears. Also joining the Giants on minor league pacts are left-hander Anthony Gose, righties Rowan Wick and Javy Guerra, infielders Leo Jiménez and Chad Stevens, and catcher Jason Delay. All of these additions were first noted on the team’s transaction log at MLB.com.",
+    "Estévez, 33, is a two-time All-Star who led the American League with 42 saves as recently as 2025. A shoulder injury limited him to just one game this past season — the second of a two-year, $22MM deal with Kansas City. He allowed six runs in only one-third of an inning before hitting the injured list and never returning. Estévez eventually underwent surgery in September. The Royals unsurprisingly declined a 2027 club option on him. Ken Rosenthal of The Athletic reported this week that he’s not expected to be throwing at 100% until around June 1.",
+    "In the four years prior to this injury-ruined 2026 campaign, Estévez pitched 240 1/3 innings with a 3.07 earned run average, 101 saves and 15 holds. He set down 23.7% of his opponents on strikes, issued walks at a reasonable 8.8% clip and spent much of that time averaging north of 97 mph on his heater. There were some red flags on the tail end of that run, however; his average fastball had been at 97.5 mph in 2022 but sat 95.9 mph in 2025. He also posted career-low marks in strikeout rate (20.1%) and swinging-strike rate (8.7%) in’25."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/carlos-estevez-closer-royals-1024x714.jpg",
+   "players": [
+    [
+     "Carlos Estévez",
+     608032
+    ],
+    [
+     "Nick Mears",
+     683232
+    ],
+    [
+     "Anthony Gose",
+     543238
+    ],
+    [
+     "Leo Jiménez",
+     677870
+    ],
+    [
+     "Chad Stevens",
+     677060
+    ]
+   ]
+  },
   {
    "title": "The Opener: Labor Comments, Rule 5 Draft, Tatis",
    "link": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-comments-rule-5-draft-tatis.html",
@@ -322,19 +358,6 @@
      518886
     ]
    ]
-  },
-  {
-   "title": "Major League Baseball Implements Lockout",
-   "link": "https://www.mlbtraderumors.com/2026/12/major-league-baseball-to-implement-lockout-when-cba-expires.html",
-   "date": "2026-12-02T05:01:09.000Z",
-   "teams": [],
-   "body": [
-    "Major League Baseball officially implemented the lockout at 12:01 am Eastern Time on Wednesday. Commissioner Rob Manfred made the announcement in a “letter to fans” on Tuesday evening.",
-    "“I deeply regret to inform you that, after months of negotiations with the Major League Baseball Players Association (MLBPA), and despite the 30 Clubs proposing significant gains for Major League players, our Collective Bargaining Agreement will expire tonight without a new agreement in place,” Manfred wrote in the league’s release. “Our latest negotiation took place today, and there are no further meetings scheduled this evening. As a result, MLB will initiate a lockout at 12:01 a.m. ET on December 2.”",
-    "Manfred’s letter goes on to restate many of the league’s most prominent talking points. He pointed to the massive payroll discrepancy between the highest- and lowest-spending clubs and claimed that the salary cap/floor system would benefit the majority of players. The commissioner also took another opportunity to criticize the MLBPA’s opposition to the salary cap."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
-   "players": []
   },
   {
    "title": "Padres Acquire Jarren Duran",
