@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T19:20:40.481Z",
+ "updated": "2026-12-03T19:30:37.000Z",
  "articles": [
+  {
+   "title": "Royals, Steven Wilson Agree To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/royals-steven-wilson-agree-to-minor-league-deal.html",
+   "date": "2026-12-03T19:28:57.000Z",
+   "teams": [
+    "KC"
+   ],
+   "body": [
+    "The Royals and righty Steven Wilson agreed to a minor league deal prior to the lockout’s implementation, per the team’s transaction log at MLB.com.",
+    "Wilson didn’t pitch in the majors this past season due primarily to a back injury. He was traded from the White Sox to the Rays in Nov. 2025 but wound up experiencing back discomfort in camp. He was eventually diagnosed with a lumbar disc injury that landed him on the 15-day IL and later the 60-day IL. He wasn’t ready to be activated until early August, at which point the Rays reinstated Wilson from the IL, designated him for assignment, and passed him through outright waivers unclaimed. He pitched 21 1/3 minor league frames overall in 2026, logging a 4.22 ERA, 22.2% strikeout rate and 10% walk rate.",
+    "Prior to 2026’s health struggles, Wilson had been a serviceable setup option for the Padres (2022-23) and White Sox (2024-25). He was one of four players who went from San Diego to Chicago in the Dylan Cease trade. In four major league seasons, the 2018 eighth-rounder has pitched to a 3.86 ERA in 196 frames. He’s tallied 45 holds and three saves in the big leagues while fanning 23.3% of opponents against an 11.4% walk rate."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/steven-wilson-reliever-1024x695.jpg",
+   "players": [
+    [
+     "Steven Wilson",
+     621051
+    ],
+    [
+     "Dylan Cease",
+     656302
+    ]
+   ]
+  },
   {
    "title": "Padres, Twins Showed Interest In Ketel Marte Prior To Lockout",
    "link": "https://www.mlbtraderumors.com/2026/12/ketel-marte-trade-rumors-padres-twins-orioles-jackson-holliday-diamondbacks.html",
@@ -432,20 +456,6 @@
      642759
     ]
    ]
-  },
-  {
-   "title": "The Opener: Lockout Begins, Meyer Speaks, Free Agent Check-In",
-   "link": "https://www.mlbtraderumors.com/2026/12/the-opener-lockout-begins-meyer-speaks-free-agent-check-in.html",
-   "date": "2026-12-02T15:29:17.000Z",
-   "teams": [],
-   "body": [
-    "News will slow down eventually, but for now, there’s still plenty to talk about on day one of the lockout.",
-    "As of 12:01 am ET on Wednesday, December 2, Major League Baseball is in a lockout. Commissioner Rob Manfred formally announced the decision last night. The lockout is expected to continue until MLB and the Major League Baseball Players Association agree to a new collective bargaining agreement. In the meantime, teams and their representatives cannot communicate with major league players or their agents. Most notably, that means no major league trades or free agent signings, or any other 40-man roster transactions. The last lockout lasted 99 days from December 2, 2021 to March 10, 2022. While it delayed the start of the 2022 season, no games were lost. Hopefully, that will be the case once again, and we’ll get to watch a full, 162-game season in 2027.",
-    "2. Bruce Meyer to address the media",
-    "Rob Manfred made his announcement about MLB’s decision to implement a lockout on Tuesday. This morning at 9:30 am CT, Bruce Meyer, the interim executive director of the MLBPA, will talk with members of the media to offer his side’s perspective (per Evan Drellich of The Athletic). The MLBPA issued a press release following Manfred’s announcement last night, but this will be Meyer’s first time speaking publicly since the start of the lockout."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/2022-12-14T210306Z_1866764656_MT1USATODAY19623565_RTRMADP_3_MARCH-4-2022-A-SECURITY-GUARD-LOCKS-THE-GATES-NEAR-THE-1024x683.jpg",
-   "players": []
   },
   {
    "title": "Nationals Sign Nick Pivetta",
@@ -8232,8 +8242,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/mariners-to-acquire-maikel-garcia.html",
    "date": "2026-11-19T05:59:22.000Z",
    "teams": [
-    "KC",
-    "SEA"
+    "SEA",
+    "KC"
    ],
    "body": [
     "The Mariners and Royals have lined up on a six-player blockbuster, announcing Wednesday that infielder Maikel Garcia, reliever James McArthur and right-handed pitching prospect L.P. Langevin are going from Kansas City to Seattle in exchange for right-handed starters Bryce Miller and Logan Evans as well as left-handed reliever Jose A. Ferrer.",
