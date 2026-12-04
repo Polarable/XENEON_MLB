@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-04T17:40:40.238Z",
+ "updated": "2026-12-04T17:50:30.384Z",
  "articles": [
+  {
+   "title": "Reds Agree To Minor League Deal With Orlando Arcia",
+   "link": "https://www.mlbtraderumors.com/2026/12/reds-sign-orlando-arcia-pj-higgins-cj-van-eyk.html",
+   "date": "2026-12-04T17:48:42.000Z",
+   "teams": [
+    "CIN"
+   ],
+   "body": [
+    "The Reds and veteran infielder Orlando Arcia agreed to a minor league contract yesterday, per their transaction log at MLB.com. Cincinnati also signed catcher/first baseman P.J. Higgins and right-hander CJ Van Eyk to minor league contracts just prior to the lockout.",
+    "Arcia appeared briefly in the Reds’ system late in the 2026 season but should be plenty familiar to longtime Cincinnati fans regardless. He spent several seasons as a top prospect in the Brewers’ system and was Milwaukee’s primary shortstop from 2017 through 2020. Arcia never reached the lofty heights projected of him when he was considered one of the ten best prospects in the sport, but he’s had decent seasons in both Milwaukee and Atlanta over the course of a lengthy MLB career. And while he’s slipped into journeyman status at this point, he’s appeared in each of the past 11 major league seasons.",
+    "The 32-year-old Arcia spent the majority of the 2026 season in the same Twins system where his older brother, Oswaldo, ranked as a top prospect. The elder Arcia brother spent parts of four seasons as a Twin, and Orlando logged 19 games with the Twins in 2026. He hit.271/.300/.354 in a small sample of 50 plate appearances before being designated for assignment, passed through waivers and sent back to Triple-A St. Paul, where he slashed.282/.336/.498 in 262 turns at the plate."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/orlando-arcia-infielder-1024x683.jpg",
+   "players": [
+    [
+     "Orlando Arcia",
+     606115
+    ],
+    [
+     "P.J. Higgins",
+     664731
+    ],
+    [
+     "CJ Van Eyk",
+     669310
+    ]
+   ]
+  },
   {
    "title": "Are You A Current Or Former MLB Player?",
    "link": "https://www.mlbtraderumors.com/2026/12/are-you-a-current-or-former-mlb-player-2.html",
@@ -408,25 +436,6 @@
     [
      "Chad Stevens",
      677060
-    ]
-   ]
-  },
-  {
-   "title": "The Opener: Labor Comments, Rule 5 Draft, Tatis",
-   "link": "https://www.mlbtraderumors.com/2026/12/the-opener-labor-comments-rule-5-draft-tatis.html",
-   "date": "2026-12-03T14:46:06.000Z",
-   "teams": [],
-   "body": [
-    "Could Brandon Lowe return to the Pirates? The winter has played out well for Pittsburgh’s pursuit.",
-    "MLBPA interim executive director Bruce Meyer held a press conference yesterday. With labor negotiations going nowhere, the lead rep for the union said a lockout was inevitable. “We knew this was coming for years,” Meyer said, relayed by Daniel Guerrero of the St. Louis Post-Dispatch. “The league has made basically no secret of the fact that they’re going to lock players out. In a sense, it’s been coming for decades.” The league and the union met on Monday and Tuesday before the CBA expired. Meyer said his side “will continue to meet as often and wherever they’re willing to talk to us.”",
-    "The Rule 5 Draft hasn’t been officially canceled, but it’s not going to happen this month. The major league phase of the draft was reportedly postponed indefinitely. During the 2021 lockout, the draft was also postponed. It was eventually scrapped entirely for that year when a new CBA was established. The union made a proposal over the summer to move the draft to November in the last year of a CBA. If it’s agreed to by the league, we won’t run into this problem in the future.",
-    "3. Tatis playing shortstop in winter ball"
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/FernandoTatis-1024x683.jpg",
-   "players": [
-    [
-     "Brandon Lowe",
-     664040
     ]
    ]
   },
@@ -9805,30 +9814,6 @@
     [
      "Chris Martin",
      455119
-    ]
-   ]
-  },
-  {
-   "title": "Reds Notes: Sal, Elly, Rotation, Coaching Staff",
-   "link": "https://www.mlbtraderumors.com/2026/11/reds-trade-rumors-elly-de-la-cruz-sal-stewart-extension.html",
-   "date": "2026-11-11T17:47:09.000Z",
-   "teams": [
-    "CIN"
-   ],
-   "body": [
-    "Newly minted National League Rookie of the Year Sal Stewart is a clear building block in Cincinnati, but the Reds have yet to approach Stewart about a contract extension, reports Gordon Wittenmyer of the Cincinnati Enquirer. The Reds locked up budding ace Chase Burns on a seven-year, $105MM contract over the summer. It wouldn’t be a surprise to see them try to work something out with Stewart, though his price tag will probably exceed that of Burns — particularly with some hardware under his belt and a chance to earn some more next week, when Silver Slugger winners are announced.",
-    "Stewart, 23 next month, split his 2026 season between the infield corners and batted.263/.330/.457 (112 wRC+) with 32 home runs and an MLB-best 115 runs batted in. He walked at a nine percent clip, fanned at a roughly average 22.1% rate and chipped in 15 stolen bases — albeit in less-than-efficient fashion; he attempted 23 steals on the year (65.2% success rate).",
-    "The Reds control Stewart for five more seasons. He won’t reach arbitration until the 2028-29 offseason. Most of the recent pre-arb extensions for players with under two years of service have gone to young stars who play more premium defensive positions than Stewart, who played 948 of his 1311 innings at first base."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/sal-stewart-elly-de-la-cruz-reds-1024x725.jpg",
-   "players": [
-    [
-     "Sal Stewart",
-     701398
-    ],
-    [
-     "Chase Burns",
-     695505
     ]
    ]
   },
