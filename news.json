@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-05T17:30:33.386Z",
+ "updated": "2026-12-05T17:40:31.400Z",
  "articles": [
+  {
+   "title": "Orioles Notes: Rogers, Westburg, Coaching Staff",
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-notes-rogers-westburg-coaching-staff.html",
+   "date": "2026-12-05T17:32:29.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles recently saw left-hander Trevor Rogers depart for the Cubs on a five-year, $120MM contract. It seems that while Baltimore had some interest in bringing Rogers back, that was outweighed by their preference for Freddy Peralta, who signed a five-year, $125MM deal. The O’s reportedly made no formal offer to Rogers, according to Roch Kubatko of MASN Sports.",
+    "With the deals that the two players ended up getting, there’s logic to the Orioles replacing Rogers with Peralta. The latter required only $5MM in additional money over the same term. Signing Peralta also spares the club from losing a draft pick, since his mid-season trade from the Mets to the Rays rendered him ineligible to receive a qualifying offer. The O’s issued the $23.15MM QO to Rogers. Since Baltimore is a revenue-sharing recipient and Rogers signed for far more than $50MM with the Cubs, the Orioles will get a compensatory pick after the first round of the 2027 draft.",
+    "The team’s preference for Peralta may also be a matter of track record. From 2021-25 with the Brewers, Peralta was one of the better starters in the game. He posted a 3.27 earned run average over 139 starts along with a 29.5% strikeout rate. The latter was fourth-highest among starters with at least 600 innings pitched in that span. Peralta’s 14.8 fWAR in that span was tied for 18th out of 167 qualified starters."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/jordan-westburg-orioles-2025-1024x682.jpg",
+   "players": [
+    [
+     "Trevor Rogers",
+     669432
+    ],
+    [
+     "Freddy Peralta",
+     642547
+    ]
+   ]
+  },
   {
    "title": "This Date In Transactions History: The Blue Jays/Padres 1990 Blockbuster",
    "link": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-blue-jays-padres-1990-blockbuster.html",
@@ -296,26 +320,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/bruce-meyer-mlbpa-silvia-alvarez-1024x768.jpg",
    "players": []
-  },
-  {
-   "title": "The Opener: This Day In Baseball, Marte, Padres",
-   "link": "https://www.mlbtraderumors.com/2026/12/the-opener-this-day-in-baseball-marte-padres.html",
-   "date": "2026-12-04T14:43:23.000Z",
-   "teams": [],
-   "body": [
-    "Did you know we have an archive of top posts available through our This Day in Baseball tool? Just use the date selector to pick which day you want to view. We’ll use this space as an occasional spot to highlight popular historical stories moving forward during the lockout.",
-    "1. This Day in Baseball – Berkman to STL",
-    "Longtime Astro Lance Berkman signed with the division rival (at the time) Cardinals on this day in 2010. The modest one-year, $8MM deal turned out to be a massive win for St. Louis. Berkman hit.301 with 35 homers as a crucial piece of a 90-win squad. The 35-year-old had an.851 OPS in 18 playoff games. The Cardinals beat the Rangers to win the World Series that year.",
-    "Diamondbacks second baseman Ketel Marte has been a frequent subject of trade talk for months. That conversation heated up earlier this week after Marte indicated he’d only waive his no-trade clause if a deal got done before the lockout. While a trade didn’t come to fruition, several teams were known to be interested. The Red Sox, Orioles, and Blue Jays had been connected to Marte. The Padres and Twins were added to the list this week. San Diego and Minnesota have been two of the most active teams this winter, so it’s no surprise both clubs were vying for Marte’s services.",
-    "3. San Diego makes minor additions"
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/LanceBerkman-1024x749.jpg",
-   "players": [
-    [
-     "Ketel Marte",
-     606466
-    ]
-   ]
   },
   {
    "title": "Padres, Twins Showed Interest In Ketel Marte Prior To Lockout",
@@ -7821,8 +7825,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
    "date": "2026-11-20T22:17:02.000Z",
    "teams": [
-    "BAL",
     "BOS",
+    "BAL",
     "CLE",
     "HOU",
     "LAA",
