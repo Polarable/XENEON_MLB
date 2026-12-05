@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-05T21:00:34.625Z",
+ "updated": "2026-12-05T21:10:29.570Z",
  "articles": [
+  {
+   "title": "Cubs Sign Four Players To Minor League Deals",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
+   "date": "2026-12-05T21:01:29.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "The Cubs have brought in a handful of players on minor league deals in recent weeks. They are right-hander Justin Lawrence, right-hander Michael Kelly, infielder Buddy Kennedy, and infielder Owen Miller. The deals are listed on the players’ transaction logs at MLB.com. They are all assigned to Triple-A Iowa, and since they’re not on the Cubs’ 40-man roster, they can remain in contact with the big league club for the duration of the lockout.",
+    "The 32-year-old Lawrence is the more experienced of the two pitchers on that list. He was a late-round draft pick by the Rockies in 2015 and pitched for the club from 2021-24. The 2023 season was Lawrence’s best. He fired off 75 innings with a 3.72 earned run average, 23.9% strikeout rate, and 48.5% ground ball rate, accumulating 1.2 wins above replacement in the eyes of FanGraphs. While Lawrence had a Coors Field-inflated 5.40 ERA at home, he held opposing hitters to a 1.62 ERA and.493 OPS on the road.",
+    "The 2024-26 seasons weren’t as kind to Lawrence. His ERA shot up to 6.49 in about 60 innings in 2024, and he had a 0.51 ERA for the Pirates in 2025, but in just 17 appearances. Lawrence missed most of that season with right elbow inflammation. He returned in 2026 and ultimately finished with a 7.34 ERA and 15.8% walk rate in 37 appearances split between Pittsburgh, Minnesota, and Washington. He elected minor league free agency after the season."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/justin-lawrence-nationals-2026-1024x683.jpg",
+   "players": [
+    [
+     "Justin Lawrence",
+     664875
+    ],
+    [
+     "Michael Kelly",
+     547184
+    ],
+    [
+     "Buddy Kennedy",
+     671083
+    ],
+    [
+     "Owen Miller",
+     680911
+    ]
+   ]
+  },
   {
    "title": "Yankees Have Shown Interest In Casey Schmitt",
    "link": "https://www.mlbtraderumors.com/2026/12/yankees-have-shown-interest-in-casey-schmitt.html",
@@ -354,22 +386,6 @@
     "Arguably, the most notable segment of the interview related to television contracts. It was reported a few months ago that MLB’s national broadcast deals have specific provisions related to the lockout and its impact on the upcoming season. If the lockout extends long enough that at least 60 games are missed next year, then the contracts would all push through 2029, instead of ending after 2028 as currently scheduled. The broadcasters would reportedly get the 2029 rights at a discounted rate, or for no fee at all if the 2027 season is completely canceled."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/rob-manfred-commissioner-mlb-1024x683.jpg",
-   "players": []
-  },
-  {
-   "title": "Are You A Current Or Former MLB Player?",
-   "link": "https://www.mlbtraderumors.com/2026/12/are-you-a-current-or-former-mlb-player-2.html",
-   "date": "2026-12-04T17:21:41.000Z",
-   "teams": [],
-   "body": [
-    "During the last lockout five years ago, we connected with former Royals infielder and MLBTR fan Christian Colón to hold a live chat with our readers. Since then, roughly 40 players and executives have participated in these chats. We’ve had current players, free agents, retired players, All-Stars, role players, cup of coffee guys, a former GM, scouts, and even a Hall of Famer. Links to all of those chats are at the bottom of this post, in case you missed them!",
-    "If you’re reading this and you’ve played Major League Baseball, we’d love to have you do a one-hour online chat with our readers.",
-    "MLBTR player chats are a really cool way to have positive interactions with baseball fans in a controlled setting. Hundreds of questions will be submitted, but you get to scroll through and choose which ones to publish and answer. The response to these chats has been overwhelmingly positive, and many players enjoyed the experience so much that they stuck around well beyond their allotted hour.",
-    "The chats are entirely text-based, so there’s no need to set up a camera or microphone. All you need is a computer and an hour of your time. MLBTR also reaches a wide audience, and we’re happy to promote your favorite charity or whatever project you’re currently working on.",
-    "If you’re interested, please reach out through MLBTR’s contact form. Or, if you’re on X, just reply to one of our tweets and we can connect via direct message.",
-    "List of past MLBTR player chats from 2021-23:"
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2021/02/chipper-jones-braves-1024x686.jpg",
    "players": []
   },
   {
@@ -8020,8 +8036,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/cubs-acquire-joey-bart.html",
    "date": "2026-11-20T18:28:25.000Z",
    "teams": [
-    "CHC",
-    "CWS"
+    "CWS",
+    "CHC"
    ],
    "body": [
     "Joey Bart is headed north. The Cubs have claimed the catcher off waivers from their crosstown rivals, according to Robert Murray of FanSided. The White Sox designated him for assignment earlier this week.",
