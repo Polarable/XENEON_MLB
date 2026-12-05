@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-05T22:30:35.425Z",
+ "updated": "2026-12-05T22:40:29.428Z",
  "articles": [
+  {
+   "title": "Aaron Civale To Compete For Rotation Spot With Red Sox",
+   "link": "https://www.mlbtraderumors.com/2026/12/aaron-civale-to-compete-for-rotation-spot-with-red-sox.html",
+   "date": "2026-12-05T22:33:48.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox added veteran righty Aaron Civale on a one-year pact earlier this week. It’s a homecoming of sorts for Civale, who grew up in Connecticut and attended Northeastern University in Boston. The local ties are enough to justify the landing spot, but there was reportedly other motivation. Civale will get the chance to compete for a rotation spot with his new team, per Peter Abraham of the Boston Globe.",
+    "Civale struggled as a starter with the A’s last season, but had a strong run out of the bullpen with the Cubs. His campaign played out similarly in 2025. He was largely ineffective during stops with the Brewers and White Sox, then emerged as a reliable reliever for the Cubs.",
+    "Boston has one rotation spot up for grabs. Garrett Crochet, Payton Tolle, Ranger Suarez, and Jake Bennett are locked in. After that foursome, it’s Brayan Bello, Tanner Houck, Kutter Crawford, and Civale battling for the No. 5 gig. Johan Oviedo was set to be part of the group, but he was dealt to the Diamondbacks. The arms that come up short for the last spot will likely end up in the bullpen. Crawford also has minor league options left, so he could begin the year at Triple-A. Bello does as well, but it’d be surprising to see him demoted after his big second half."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/AaronCivale-1-1024x683.jpg",
+   "players": [
+    [
+     "Aaron Civale",
+     650644
+    ],
+    [
+     "Garrett Crochet",
+     676979
+    ],
+    [
+     "Payton Tolle",
+     801139
+    ],
+    [
+     "Ranger Suarez",
+     624133
+    ],
+    [
+     "Jake Bennett",
+     687562
+    ],
+    [
+     "Brayan Bello",
+     678394
+    ],
+    [
+     "Tanner Houck",
+     656557
+    ],
+    [
+     "Kutter Crawford",
+     676710
+    ],
+    [
+     "Johan Oviedo",
+     670912
+    ]
+   ]
+  },
   {
    "title": "Cubs Sign Four Players To Minor League Deals",
    "link": "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
@@ -373,20 +425,6 @@
      669310
     ]
    ]
-  },
-  {
-   "title": "Rob Manfred Discusses Lockout, Salary Cap, Broadcast Contracts",
-   "link": "https://www.mlbtraderumors.com/2026/12/rob-manfred-discusses-lockout-salary-cap-broadcast-contracts.html",
-   "date": "2026-12-04T19:40:29.000Z",
-   "teams": [],
-   "body": [
-    "MLB commissioner Rob Manfred recently spoke to Chris Russo on Russo’s Mad Dog Sports Radio show on SiriusXM to discuss the current lockout, salary cap and other issues related to the shutdown.",
-    "As baseball fans know by now, the league is trying to get a cap/floor system in place, something the MLB Players Association opposes. The league implemented a lockout earlier this week when the collective bargaining agreement expired without a new deal in place.",
-    "Many of Manfred’s comments to Russo were similar to things he has said before, expressing his opinion that a salary cap and floor system would be good for the game, and generally expressing optimism that a new CBA would be in place before games need to be canceled in the 2027 season.",
-    "Arguably, the most notable segment of the interview related to television contracts. It was reported a few months ago that MLB’s national broadcast deals have specific provisions related to the lockout and its impact on the upcoming season. If the lockout extends long enough that at least 60 games are missed next year, then the contracts would all push through 2029, instead of ending after 2028 as currently scheduled. The broadcasters would reportedly get the 2029 rights at a discounted rate, or for no fee at all if the 2027 season is completely canceled."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/rob-manfred-commissioner-mlb-1024x683.jpg",
-   "players": []
   },
   {
    "title": "Yankees Add Joe Espada To Player Development Department",
@@ -9196,28 +9234,6 @@
     [
      "Raymond Burgos",
      670103
-    ]
-   ]
-  },
-  {
-   "title": "Red Sox Trade Angel Bastardo To Royals",
-   "link": "https://www.mlbtraderumors.com/2026/11/red-sox-trade-angel-bastardo-to-royals.html",
-   "date": "2026-11-17T19:47:41.000Z",
-   "teams": [
-    "BOS",
-    "KC"
-   ],
-   "body": [
-    "1:47pm: The Royals have confirmed the trade and announced that Bastardo has indeed been selected to the 40-man roster.",
-    "1:01pm: The Red Sox and Royals have lined up on a minor trade. Right-hander Angel Bastardo is heading to Kansas City, reports Francys Romero of BeisbolFR. Boston gets minor league infielder Jack Pineda in return, according to Alex Speier of the Boston Globe. The Royals may add Bastardo to their 40-man roster, according to Chris Cotillo of MassLive.",
-    "The 24-year-old Bastardo was selected by the Blue Jays in the 2024 Rule 5 Draft. He’d been working his way through the Red Sox’ system since signing as an amateur out of Venezuela in 2018. He reached Double-A in 2023 and repeated there in 2024, posting an earned run average over 5.00 in ten starts before undergoing Tommy John surgery that June. After the Rule 5 selection, Toronto stashed Bastardo on the 60-day IL while he continued his recovery. He was returned to Boston this past April after he didn’t make the Blue Jays’ roster out of camp.",
-    "In 2026, Bastardo worked as a full-time reliever for the Sox’ Triple-A affiliate in Worcester, posting a 4.64 ERA over 54 1/3 innings. His 31.6% strikeout rate was impressive, but both his 36.6% ground ball rate and especially his 14.3% walk rate were worse than par. Boston re-signed Bastardo to a minors pact a few weeks ago, though he’ll now work towards his major league debut with the Royals."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/03/AngelBastardo-BlueJays2026-1024x683.jpg",
-   "players": [
-    [
-     "Angel Bastardo",
-     682785
     ]
    ]
   },
