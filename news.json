@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-06T20:00:36.584Z",
+ "updated": "2026-12-06T20:10:30.915Z",
  "articles": [
+  {
+   "title": "Rockies Open To Trading From Position Player Depth",
+   "link": "https://www.mlbtraderumors.com/2026/12/rockies-open-to-trading-from-position-player-depth.html",
+   "date": "2026-12-06T20:08:43.000Z",
+   "teams": [
+    "COL"
+   ],
+   "body": [
+    "The Rockies were surprisingly active leading up to the lockout, particularly on the pitching front. After finishing 2026 with the Majors’ worst rotation by ERA (6.28), strikeout rate (16.1%), and fWAR (3.3), they absorbed Luis Castillo’s $22.75MM salary to acquire him and Davis Martin from the White Sox, while signing David Peterson and Patrick Sandoval for a combined $74MM in guaranteed money.",
+    "Obviously, that’s not enough to make the perennially 100-loss Rockies into a contender. Rather, the goal is to simply be not as bad in 2027 as they were this year, when they finished with just 58 wins, and to keep adding young talent through the trade market. To that end, the Rockies may consider trading from their position player depth after the lockout, according to Ken Rosenthal, Katie Woo, and Will Sammon of The Athletic. Their piece lists outfielders Sterlin Thompson and Zac Veen, as well as second baseman Adael Amador as players who could be considered expendable once consensus Top 100 prospect Charlie Condon makes his debut.",
+    "The Rockies took Condon No. 3 overall in the 2024 draft. He is a first baseman by trade but also played 460 innings in right field this year for Triple-A Albuquerque. Condon handled Triple-A with aplomb, batting.273/.390/.514 with 27 home runs and a 118 wRC+. He’ll run into his share of strikeouts, but the power and on-base ability should help him make the jump to the Majors. Condon’s power, in particular, will play up at Coors Field."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/04/zac-veen-rockies-1024x683.jpg",
+   "players": [
+    [
+     "Luis Castillo",
+     622491
+    ],
+    [
+     "Davis Martin",
+     663436
+    ],
+    [
+     "David Peterson",
+     656849
+    ],
+    [
+     "Patrick Sandoval",
+     663776
+    ],
+    [
+     "Sterlin Thompson",
+     694514
+    ],
+    [
+     "Zac Veen",
+     691728
+    ],
+    [
+     "Adael Amador",
+     691182
+    ]
+   ]
+  },
   {
    "title": "Diamondbacks Sign Wyatt Mills, Miles Mastrobuoni To Minor League Deals",
    "link": "https://www.mlbtraderumors.com/2026/12/diamondbacks-sign-wyatt-mills-miles-mastrobuoni-to-minor-league-deals.html",
@@ -487,49 +531,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/JoeCarter-2026-1024x683.jpg",
    "players": []
-  },
-  {
-   "title": "The Opener: San Juan Game, Astros, Burris",
-   "link": "https://www.mlbtraderumors.com/2026/12/the-opener-san-juan-game-astros-burris.html",
-   "date": "2026-12-05T14:09:40.000Z",
-   "teams": [],
-   "body": [
-    "It was on this day in 2014 that the Rays hired Kevin Cash as the team’s new manager. After playing in parts of eight MLB seasons from 2002-10, Cash spent a year as a Toronto advance scout, two years as Cleveland’s bullpen coach, and was also a top contender for Texas’ managerial vacancy in the 2014-15 offseason (before the Rangers hired Jeff Banister). Cash had big shoes to fill in Tampa Bay as Joe Maddon’s replacement, but it’s safe to say the Rays made a great call. Cash’s 12 years in Tampa is the longest tenure of any active MLB manager, and he has led the Rays to six playoff appearances, three AL East titles, two AL pennants, and a 994-848 overall record.",
-    "1. Dominican Republic vs. Puerto Rico today",
-    "Several current and former big leaguers will be taking the field today in San Juan as part of a game between the Dominican Republic and Puerto Rico, dubbed “the Caribbean Duel.” Mets star shortstop Francisco Lindor is the headline name on the Puerto Rican side, along with such notables as Enrique Hernandez, Heliot Ramos, and Christian Vazquez. Robinson Cano (who has been playing in the Mexican League for the last three years), Starling Marte, Hector Neris, and Adael Amador are some of the players suiting up for the D.R.",
-    "2. Astros announce (most of) their coaches"
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/09/FranciscoLindor-1024x683.jpg",
-   "players": [
-    [
-     "Francisco Lindor",
-     596019
-    ],
-    [
-     "Enrique Hernandez",
-     571771
-    ],
-    [
-     "Heliot Ramos",
-     671218
-    ],
-    [
-     "Christian Vazquez",
-     543877
-    ],
-    [
-     "Starling Marte",
-     516782
-    ],
-    [
-     "Hector Neris",
-     593576
-    ],
-    [
-     "Adael Amador",
-     691182
-    ]
-   ]
   },
   {
    "title": "Twins Sign Taj Bradley To Five-Year Extension",
