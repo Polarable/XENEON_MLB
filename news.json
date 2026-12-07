@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-07T14:40:32.790Z",
+ "updated": "2026-12-07T14:50:31.190Z",
  "articles": [
+  {
+   "title": "Twins Sign Steven Okert",
+   "link": "https://www.mlbtraderumors.com/2026/12/twins-steven-okert-nearing-deal.html",
+   "date": "2026-12-07T14:43:23.000Z",
+   "teams": [
+    "MIN"
+   ],
+   "body": [
+    "Dec. 7: Okert is actually guaranteed $5MM rather than $7MM, per Dave Campbell of the Associated Press. He receives a $500K signing bonus, a $3MM salary and a $1.5MM buyout on a $7MM club option for 2028. He still can reach $7MM in 2027 earnings, but that’s the maximum rather than the guarantee; his contract contains $2MM of incentives, paid out in the form of $500K bonuses for reaching 30, 35, 40 and 45 appearances on the season.",
+    "Nov. 30: The Twins have agreed to a one-year, $7MM deal with free agent left-hander Steven Okert. The agreement includes a $7.5MM club option with a $1MM buyout for 2028. Okert is represented by Pro Agents, Inc.",
+    "Okert was one of the top remaining southpaw relievers available with Adrian Morejon (Blue Jays) and Alex Vesia (Mets) coming off the board over the weekend. He’s the latest addition for the Twins as part of a remarkably active offseason.",
+    "Minnesota bolstered its rotation with Sonny Gray and rounded out its bench with Edmundo Sosa. The club also brought in Kevin Ginkel to strengthen the bullpen. Just today, the Twins inked Taj Bradley to a five-year extension. The former top prospect swap of Royce Lewis and Bobby Miller with the Dodgers barely cracks the top five as far as interesting offseason moves."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/StevenOkert-1024x683.jpg",
+   "players": [
+    [
+     "Steven Okert",
+     595345
+    ],
+    [
+     "Adrian Morejon",
+     670970
+    ],
+    [
+     "Alex Vesia",
+     681911
+    ],
+    [
+     "Sonny Gray",
+     543243
+    ],
+    [
+     "Edmundo Sosa",
+     624641
+    ],
+    [
+     "Kevin Ginkel",
+     656464
+    ],
+    [
+     "Taj Bradley",
+     671737
+    ],
+    [
+     "Royce Lewis",
+     668904
+    ],
+    [
+     "Bobby Miller",
+     676272
+    ]
+   ]
+  },
   {
    "title": "Eddie Rosario Retires",
    "link": "https://www.mlbtraderumors.com/2026/12/eddie-rosario-retires.html",
@@ -4266,64 +4319,6 @@
     [
      "William Contreras",
      661388
-    ]
-   ]
-  },
-  {
-   "title": "Twins, Steven Okert Agree To Deal",
-   "link": "https://www.mlbtraderumors.com/2026/11/twins-steven-okert-nearing-deal.html",
-   "date": "2026-11-30T20:19:23.000Z",
-   "teams": [
-    "MIN"
-   ],
-   "body": [
-    "The Twins have agreed to a one-year, $7MM deal with free agent left-hander Steven Okert. The agreement includes a $7.5MM club option with a $1MM buyout for 2028. Okert is represented by Pro Agents, Inc.",
-    "Okert was one of the top remaining southpaw relievers available with Adrian Morejon (Blue Jays) and Alex Vesia (Mets) coming off the board over the weekend. He’s the latest addition for the Twins as part of a remarkably active offseason.",
-    "Minnesota bolstered its rotation with Sonny Gray and rounded out its bench with Edmundo Sosa. The club also brought in Kevin Ginkel to strengthen the bullpen. Just today, the Twins inked Taj Bradley to a five-year extension. The former top prospect swap of Royce Lewis and Bobby Miller with the Dodgers barely cracks the top five as far as interesting offseason moves.",
-    "It’s a reunion for Okert and the Twins. He spent the 2024 campaign in Minnesota. Okert stumbled to a 5.09 ERA over 44 games and was designated for assignment in August of that season. The Astros took a flyer on him that winter. Okert tossed 11 scoreless frames in the spring and made the team out of camp. He’s since put together two tremendous seasons as a key piece in Houston’s bullpen.",
-    "Okert notched a career-best 30.4% strikeout rate to go with a 3.01 ERA in 68 appearances with the Astros in 2025. The strikeouts ticked down this past season, but he shaved nearly a run off his ERA. Okert led Houston with 21 holds as an important setup option ahead of closer Josh Hader. He was one of 10 lefties to reach 20 holds."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/StevenOkert-1024x683.jpg",
-   "players": [
-    [
-     "Steven Okert",
-     595345
-    ],
-    [
-     "Adrian Morejon",
-     670970
-    ],
-    [
-     "Alex Vesia",
-     681911
-    ],
-    [
-     "Sonny Gray",
-     543243
-    ],
-    [
-     "Edmundo Sosa",
-     624641
-    ],
-    [
-     "Kevin Ginkel",
-     656464
-    ],
-    [
-     "Taj Bradley",
-     671737
-    ],
-    [
-     "Royce Lewis",
-     668904
-    ],
-    [
-     "Bobby Miller",
-     676272
-    ],
-    [
-     "Josh Hader",
-     623352
     ]
    ]
   },
