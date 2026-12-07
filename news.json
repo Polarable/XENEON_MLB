@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:50:32.243Z",
+ "updated": "2026-12-07T10:00:39.133Z",
  "articles": [
   {
    "title": "Eddie Rosario Retires",
@@ -666,8 +666,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-blue-jays-padres-1990-blockbuster.html",
    "date": "2026-12-05T16:21:24.000Z",
    "teams": [
-    "TOR",
-    "SD"
+    "SD",
+    "TOR"
    ],
    "body": [
     "In the style of Vesper Lynd discussing dinner jackets, there are blockbuster trades and blockbuster trades. The four-player deal swung on December 5, 1990 between the Padres and Blue Jays was the latter. Still cited today as one of the largest trades in baseball history, it was 36 years ago today that San Diego sent Joe Carter and Roberto Alomar to Toronto in exchange for Fred McGriff and Tony Fernandez.",
@@ -873,6 +873,35 @@
     [
      "Carlos Santana",
      467793
+    ]
+   ]
+  },
+  {
+   "title": "Padres Sign Luis Rengifo, TJ Friedl, Sauryn Lao To Minor League Deals",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-sign-luis-rengifo-tj-friedl-sauryn-lao-to-minor-league-deals.html",
+   "date": "2026-12-03T23:20:03.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "The Padres have signed minor league deals with infielder/outfielder Luis Rengifo, outfielder TJ Friedl and right-hander Sauryn Lao, according to each player’s respective transactions tracker at MLB.com. MadFriars reported on the Rengifo and Friedl deals. Lao was first reported by Edwin Hernández Jr..",
+    "Rengifo, 30 in February, was just with the Padres. He seemed to be engineering a bounceback showing after a few years of struggle. Unfortunately, his rebound was interrupted by a torn anterior cruciate ligament and a sprained medial collateral ligament in his right knee. He underwent surgery in August and missed the remainder of the season.",
+    "Once a solid regular with the Angels, Rengifo hit a combined.273/.323/.431 from 2022 to 2024. That led to a 111 wRC+, indicating he was 11% better than average offensively for that time. A dip came in 2025, as he hit.238/.287/.335 for a 75 wRC+. That was ill-timed, as it was just before he qualified for free agency. He got a $3.5MM guarantee from the Brewers for 2026 but was released in June after hitting.205/.280/.254 for that club.",
+    "The Padres then scooped him up and, as mentioned, seemed to be getting a bounceback out of him. Rengifo got into 38 games for the Friars and slashed.291/.375/.409 for a 126 wRC+ before suffering his knee injury."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/08/2026-08-26T205700Z_1079198088_MT1USATODAY29666680_RTRMADP_3_MLB-PITTSBURGH-PIRATES-AT-SAN-DIEGO-PADRES-1024x683.jpg",
+   "players": [
+    [
+     "Luis Rengifo",
+     650859
+    ],
+    [
+     "TJ Friedl",
+     670770
+    ],
+    [
+     "Sauryn Lao",
+     666659
     ]
    ]
   },
@@ -2439,8 +2468,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/padres-among-teams-showing-interest-in-rafael-devers.html",
    "date": "2026-12-01T22:42:23.000Z",
    "teams": [
-    "SF",
-    "SD"
+    "SD",
+    "SF"
    ],
    "body": [
     "TODAY: Devers isn’t being traded, according to Ken Rosenthal.",
@@ -2549,6 +2578,43 @@
    ]
   },
   {
+   "title": "Padres Sign Seiya Suzuki",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-to-sign-seiya-suzuki.html",
+   "date": "2026-12-01T22:03:24.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "TODAY, 4:03PM: Suzuki’s deal contains a full no-trade clause for the first two seasons, and partial no-trade protection for 2029-31, according to the New York Post’s Jon Heyman. The financial breakdown of the deal sees Suzuki earn $10MM in 2027, and then $25MM in each of the next four seasons. For the last four years of the deal, $5.25MM of Suzuki’s salary will be deferred without interest.",
+    "DECEMBER 1, 1:35PM: The Padres announced their agreement with Seiya Suzuki on Tuesday, confirming he has signed a five-year contract. He will earn $110MM over the length of the deal. Suzuki is represented by THE TEAM.",
+    "San Diego was having a relatively quiet offseason but has completely flipped the script in shockingly rapid fashion. In one night, they have reportedly reached agreements with Suzuki, starter Michael King, reliever Bryan Abreu, first baseman Ty France and reclamation project Shane Bieber.",
+    "With Suzuki, the Padres are adding one of the best bats available in free agency this offseason. He has five big league seasons under his belt and has been fairly consistent at the plate. He has stepped to the plate almost 3,000 times in total. His 24.8% strikeout rate is to the high side but barely. His 10.9% walk rate is above average. He has hit 113 home runs. He has a.269/.351/.472 batting line and 128 wRC+. He had a 118 wRC+ in his rookie season but has been in the 123-137 range in each season since."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/SeiyaSuzuki-1024x683.jpg",
+   "players": [
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Bryan Abreu",
+     650556
+    ],
+    [
+     "Ty France",
+     664034
+    ],
+    [
+     "Shane Bieber",
+     669456
+    ]
+   ]
+  },
+  {
    "title": "Phillies Sign Daulton Varsho",
    "link": "https://www.mlbtraderumors.com/2026/12/phillies-sign-daulton-varsho.html",
    "date": "2026-12-01T22:02:50.000Z",
@@ -2632,6 +2698,49 @@
     [
      "Gleyber Torres",
      650402
+    ]
+   ]
+  },
+  {
+   "title": "Padres Planning To Sign At Least Two More Starting Pitchers",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-planning-to-sign-at-least-two-more-starting-pitchers.html",
+   "date": "2026-12-01T21:38:39.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "The Padres have been extraordinarily active since last Sunday night, and we may not have heard the last of them in the run-up to the lockout. President of baseball operations A.J. Preller is still planning to sign a minimum of two more starting pitchers this winter, Kevin Acee of the San Diego Union-Tribune reports. If the Padres don’t accomplish that before the lockout begins at 11:59 p.m. ET on Tuesday, it will remain on their to-do list whenever the work stoppage ends.",
+    "San Diego came into the offseason with a nearly empty rotation, as Michael King, Nick Pivetta, Walker Buehler, Robbie Ray and Casey Mize were among their free agents. The Padres have since re-signed King to a four-year, $108MM contract and added former AL Cy Young winner Shane Bieber on a one-year, $6MM deal. King and Bieber are locks for next year’s rotation, while holdover Randy Vásquez is likely to join them. Otherwise, questions abound."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/AJPreller-1024x683.jpg",
+   "players": [
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Nick Pivetta",
+     601713
+    ],
+    [
+     "Walker Buehler",
+     621111
+    ],
+    [
+     "Robbie Ray",
+     592662
+    ],
+    [
+     "Casey Mize",
+     663554
+    ],
+    [
+     "Shane Bieber",
+     669456
+    ],
+    [
+     "Randy Vásquez",
+     681190
     ]
    ]
   },
@@ -2922,6 +3031,71 @@
    ]
   },
   {
+   "title": "Padres Re-Sign Ty France",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-close-to-agreement-with-ty-france.html",
+   "date": "2026-12-01T19:40:30.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "The Padres didn’t want to let Ty France get away after his scintillating rebound campaign in 2026, and they’ve succeeded in keeping their first baseman around with one of the most unconventional contract structures the sport has ever seen. San Diego announced Tuesday that France has re-signed on a six-year contract — the final five seasons of which are player options. The Equity Baseball client is reportedly guaranteed $45MM, but both he and the team have multiple opportunities to change that specific amount.",
+    "France will be paid $5MM this coming season. His five player options are valued at (in order) $8.5MM, $8.5MM, $8MM, $7.5MM and $7.5MM. If he declines the first of those player options next year (essentially walking away from a net five years and $40MM), the Padres can negate the opt-out by picking up a three-year, $45MM club option. All three years must be exercised at once.",
+    "If France exercises that $8.5MM player option for the’28 season but rejects his 2029 player option for the same amount, the Padres will be able to pick up a two-year, $28MM club option covering the 2029-30 seasons. France also receives a full no-trade clause. Winning a Gold Glove at any point in the contract will increase the next year’s player option value by $500K. Being named a Gold Glove finalist but not winning will bump the next year’s option value by $250K."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/TyFrance-1024x683.jpg",
+   "players": [
+    [
+     "Ty France",
+     664034
+    ]
+   ]
+  },
+  {
+   "title": "Padres Re-Sign Michael King",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-re-sign-michael-king.html",
+   "date": "2026-12-01T19:15:23.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "Dec. 1: San Diego has announced the King deal. He’ll be back to headline a rotation that now includes Shane Bieber, part of a slew of transactions from the club over the past few days.",
+    "Nov. 29: The Padres have reunited with Michael King on a four-year, $108MMM contract. The deal includes an opt-out clause after the second season, and $60MM of the salary (including an $8MM signing bonus) is frontloaded into the contract’s first two years. There is also a partial no-trade clause included, giving King the ability to block trades to 10 teams. King is represented by Excel Sports Management.",
+    "King was one of several Padres starters or occasional starters (along with Nick Pivetta, Casey Mize, Robbie Ray, Walker Buehler, Griffin Canning) hitting the open market this winter, in King’s case after he opted out of the final two years of the three-year, $75MM deal he signed with San Diego last offseason. The right-hander left $53MM on the table to pursue a longer-term commitment, and he has indeed achieved that goal while retaining some flexibility in the form of another opt-out. King turns 32 in May, so he’d have the opportunity to test the market yet again as he enters his age-34 season.",
+    "Shoulder and knee problems limited King to 73 1/3 innings in 2025, though he still felt secure enough in his market to turn down the Padres’ one-year, $22.025MM qualifying offer last winter. That meant King entered this year’s free agent class free of the QO, though draft compensation ended up being a bit of a moot point since he just returned to his former team."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/MichaelKing-1-1024x684.jpg",
+   "players": [
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Shane Bieber",
+     669456
+    ],
+    [
+     "Nick Pivetta",
+     601713
+    ],
+    [
+     "Casey Mize",
+     663554
+    ],
+    [
+     "Robbie Ray",
+     592662
+    ],
+    [
+     "Walker Buehler",
+     621111
+    ],
+    [
+     "Griffin Canning",
+     656288
+    ]
+   ]
+  },
+  {
    "title": "Cubs Sign Hiromi Itoh",
    "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
    "date": "2026-12-01T18:57:40.000Z",
@@ -3154,6 +3328,64 @@
    ]
   },
   {
+   "title": "Padres Sign Shane Bieber",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-to-sign-shane-bieber.html",
+   "date": "2026-12-01T16:33:57.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "Dec. 1: Bieber’s deal with the Padres is a one-year, $6MM contract, reports Kevin Acee of the San Diego Union-Tribune. It includes a mutual option for 2028.",
+    "Nov. 29: The Padres are somehow still at it, as ESPN’s Jeff Passan and Jesse Rogers report that San Diego has signed right-hander Shane Bieber (a client of Rosenhaus Sports Representation). Terms have not yet been disclosed. It’s been a Sunday evening frenzy for president of baseball operations and GM A.J. Preller, who also reached agreements with Seiya Suzuki, Michael King, Ty France, and Bryan Abreu. All of the reported deals broke within the span of one hour.",
+    "With King, Nick Pivetta, Robbie Ray, Walker Buehler, Casey Mize, Griffin Canning, and others reaching free agency, the Padres’ rotation was in need of a reboot. Bieber, the 2020 AL Cy Young winner, now slots in behind King as the Padres’ number two starter.",
+    "Bieber, 32 in May, was a fourth round pick out of UC Santa Barbara in 2016. Though Bieber rooted for the Angels in his youth, the signing marks a homecoming for a pitcher who grew up about 75 miles away from Petco Park in Laguna Hills. The righty will reunite with pitching coach Ruben Niebla, who helped develop Bieber in the minors and served as Cleveland’s assistant pitching coach during his 2020 Cy Young campaign.",
+    "Bieber took a leap forward in the minors in 2017 and began to shed his “command over stuff” prospect label. He became a fixture in Cleveland’s rotation in the summer of 2018. From 2019-22, Bieber ranked sixth among all pitchers with 16.0 FanGraphs WAR."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/07/USATSI_29406975-1024x717.jpg",
+   "players": [
+    [
+     "Shane Bieber",
+     669456
+    ],
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Michael King",
+     650633
+    ],
+    [
+     "Ty France",
+     664034
+    ],
+    [
+     "Bryan Abreu",
+     650556
+    ],
+    [
+     "Nick Pivetta",
+     601713
+    ],
+    [
+     "Robbie Ray",
+     592662
+    ],
+    [
+     "Walker Buehler",
+     621111
+    ],
+    [
+     "Casey Mize",
+     663554
+    ],
+    [
+     "Griffin Canning",
+     656288
+    ]
+   ]
+  },
+  {
    "title": "Tigers Sign Kevin Gausman",
    "link": "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-kevin-gausman.html",
    "date": "2026-12-01T16:07:50.000Z",
@@ -3190,6 +3422,28 @@
     [
      "Tarik Skubal",
      669373
+    ]
+   ]
+  },
+  {
+   "title": "Padres, Mason Miller Agree To Extension",
+   "link": "https://www.mlbtraderumors.com/2026/12/padres-mason-miller-agree-to-extension.html",
+   "date": "2026-12-01T15:13:16.000Z",
+   "teams": [
+    "SD"
+   ],
+   "body": [
+    "The Padres have agreed to a six-year, $83MM contract extension with closer Mason Miller. He’ll receive a $5MM signing bonus. The agreement includes an opt-out after four seasons. Miller is represented by Covenant Sports Group.",
+    "Miller will make $45MM over the first four years of the deal, which covers one year of free agency. He has a pair of $19MM player options for the final two years of the agreement. If he declines the first option, the Padres can retain him on a two-year, $65MM team option.",
+    "The team option pushes the maximum potential value of the deal to $110MM. It appears the Padres would have to decide on the final two years of the contract at once, choosing to pick up the team option for the duration of the deal if Miller were to decline his player option for 2031. Miller seems to have the flexibility of deciding on the 2031 and 2032 options separately.",
+    "There’s another interesting wrinkle in the contract. Katie Woo and Dennis Lin of The Athletic report that there are salary escalators tied to innings pitched and games started. Miller gets an extra $500K each year for reaching 60 and 70 innings. He’ll receive an additional $500K for making 10 starts. The bonus jumps to $1MM if he gets to 15, 20, and 25 starts.",
+    "That means a 25-start campaign would net Miller another $3.5MM. He’d almost certainly pick up another $1MM from the innings-based incentives in that scenario, too. The bonus structure could hint at Miller’s potential trajectory with the club. He came up as a starter, but has been strictly a reliever since 2024."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/2026-09-20T035544Z_1201708110_MT1USATODAY29869128_RTRMADP_3_MLB-MIAMI-MARLINS-AT-SAN-DIEGO-PADRES-1024x683.jpg",
+   "players": [
+    [
+     "Mason Miller",
+     695243
     ]
    ]
   },
