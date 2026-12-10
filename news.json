@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T01:00:34.228Z",
+ "updated": "2026-12-10T01:10:34.544Z",
  "articles": [
+  {
+   "title": "This Date In Transactions History: The Shelby Miller/Dansby Swanson Trade",
+   "link": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-shelby-miller-dansby-swanson-trade.html",
+   "date": "2026-12-10T01:08:31.000Z",
+   "teams": [
+    "ARI",
+    "ATL"
+   ],
+   "body": [
+    "On this date in 2015, the Diamondbacks and Braves officially announced the Shelby Miller trade. Atlanta parted with Miller and reliever Gabe Speier for a package headlined by shortstop Dansby Swanson and outfielder Ender Inciarte. The Braves also received right-hander Aaron Blair in the deal.",
+    "Rumors began swirling heading into December that Miller was on the block. He was coming off a stellar 2015 campaign that saw him post a 3.02 ERA across 205 1/3 innings. He had three seasons of team control remaining. The fact that Miller had a 6-17 record in 2015 indicates where Atlanta was at the time. The Braves went 68-93 and finished dead last in the NL East for the first time since 1990. They were in rebuild mode, looking to pick up young talent.",
+    "It was the second straight winter Miller was on the move. In November of 2014, the Cardinals dealt him and fellow righty Tyrell Jenkins to Atlanta for outfielder Jason Heyward and reliever Jordan Walden. Miller had established himself as a reliable starter in his first two full years in St. Louis. He helped the Cardinals land a year of Heyward’s elite defense and a high-leverage bullpen piece in Walden."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/ShelbyMiller-1024x768.jpg",
+   "players": [
+    [
+     "Shelby Miller",
+     571946
+    ],
+    [
+     "Dansby Swanson",
+     621020
+    ],
+    [
+     "Gabe Speier",
+     642100
+    ],
+    [
+     "Jason Heyward",
+     518792
+    ]
+   ]
+  },
   {
    "title": "Astros Acquire International Bonus Money From Guardians",
    "link": "https://www.mlbtraderumors.com/2026/12/astros-acquire-international-bonus-money-from-guardians.html",
@@ -396,24 +429,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/marc-narducci-1024x768.jpeg",
    "players": []
-  },
-  {
-   "title": "NPB’s Yakult Swallows Sign Jared Shuster",
-   "link": "https://www.mlbtraderumors.com/2026/12/jared-shuster-signs-japan-yakult-swallows.html",
-   "date": "2026-12-08T16:57:15.000Z",
-   "teams": [],
-   "body": [
-    "Former Braves, White Sox and Cardinals left-hander Jared Shuster is headed to Japan. He’s signed with Nippon Professional Baseball’s Yakult Swallows, the team announced this week. It’s a one-year deal, with Japanese outlet Sankei Sports reporting that he’ll be paid more than $800K.",
-    "Shuster, 28, was a first-round pick by Atlanta back in 2020. He’s pitched in parts of four major league seasons and totaled 150 2/3 innings with a 5.50 ERA, 15.1% strikeout rate, 10.3% walk rate and 37% ground-ball rate. He’s posted similar run-prevention numbers (5.38 ERA) in parts of five Triple-A seasons but has shown better strikeout and walk rates at the top minor league level (19% and 9.6%, respectively).",
-    "A standout at Wake Forest, Shuster ranked as high as No. 3 in Atlanta’s farm system over at Baseball America (heading into the 2023 season). However, the velocity he showed late in his college days never carried over to pro ball. He touched the upper 90s on occasion in NCAA ball but has averaged 92.1 mph on his four-seamer in the majors. Baseball America still called him a high-probability big leaguer in that’23 report, even if the velocity never truly bounced back, but Shuster’s command hasn’t been as sharp as projected and a changeup that drew plus ratings as a prospect has been hit hard by big leaguers."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/jared-shuster-pitching-1024x683.jpg",
-   "players": [
-    [
-     "Jared Shuster",
-     694363
-    ]
-   ]
   },
   {
    "title": "The Blue Jays Still Have A Major Need",
@@ -8055,8 +8070,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/diamondbacks-to-acquire-johan-oviedo.html",
    "date": "2026-11-20T23:07:33.000Z",
    "teams": [
-    "ARI",
-    "BOS"
+    "BOS",
+    "ARI"
    ],
    "body": [
     "The Diamondbacks announced the acquisition of right-hander Johan Oviedo from the Red Sox for relief prospect Luke Dotson and a player to be named later or cash considerations. Arizona’s 40-man roster tally sits at 38.",
@@ -9321,10 +9336,10 @@
    "link": "https://www.mlbtraderumors.com/2026/11/nl-east-notes-braves-iglesias-nationals-thompson-marlins.html",
    "date": "2026-11-14T20:33:38.000Z",
    "teams": [
+    "MIA",
     "ATL",
     "DET",
     "LAD",
-    "MIA",
     "NYY",
     "WSH"
    ],
