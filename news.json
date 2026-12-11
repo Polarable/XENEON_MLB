@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:00:37.505Z",
+ "updated": "2026-12-11T02:10:34.131Z",
  "articles": [
   {
    "title": "Astros Notes: Coaching, Abreu, Okert, Trades",
@@ -833,8 +833,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/dusty-baker-bruce-bochy-elected-to-baseball-hall-of-fame.html",
    "date": "2026-12-07T01:27:46.000Z",
    "teams": [
-    "CIN",
     "CHC",
+    "CIN",
     "HOU",
     "SD",
     "SF",
@@ -1186,6 +1186,38 @@
     [
      "Johan Oviedo",
      670912
+    ]
+   ]
+  },
+  {
+   "title": "Cubs Sign Four Players To Minor League Deals",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-sign-four-players-to-minor-league-deals.html",
+   "date": "2026-12-05T21:01:29.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "The Cubs have brought in a handful of players on minor league deals in recent weeks. They are right-hander Justin Lawrence, right-hander Michael Kelly, infielder Buddy Kennedy, and infielder Owen Miller. The deals are listed on the players’ transaction logs at MLB.com. They are all assigned to Triple-A Iowa, and since they’re not on the Cubs’ 40-man roster, they can remain in contact with the big league club for the duration of the lockout.",
+    "The 32-year-old Lawrence is the more experienced of the two pitchers on that list. He was a late-round draft pick by the Rockies in 2015 and pitched for the club from 2021-24. The 2023 season was Lawrence’s best. He fired off 75 innings with a 3.72 earned run average, 23.9% strikeout rate, and 48.5% ground ball rate, accumulating 1.2 wins above replacement in the eyes of FanGraphs. While Lawrence had a Coors Field-inflated 5.40 ERA at home, he held opposing hitters to a 1.62 ERA and.493 OPS on the road.",
+    "The 2024-26 seasons weren’t as kind to Lawrence. His ERA shot up to 6.49 in about 60 innings in 2024, and he had a 0.51 ERA for the Pirates in 2025, but in just 17 appearances. Lawrence missed most of that season with right elbow inflammation. He returned in 2026 and ultimately finished with a 7.34 ERA and 15.8% walk rate in 37 appearances split between Pittsburgh, Minnesota, and Washington. He elected minor league free agency after the season."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/justin-lawrence-nationals-2026-1024x683.jpg",
+   "players": [
+    [
+     "Justin Lawrence",
+     664875
+    ],
+    [
+     "Michael Kelly",
+     547184
+    ],
+    [
+     "Buddy Kennedy",
+     671083
+    ],
+    [
+     "Owen Miller",
+     680911
     ]
    ]
   },
@@ -2330,6 +2362,65 @@
    ]
   },
   {
+   "title": "Cubs Designate Justin Dean For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-designate-justin-dean-for-assignment.html",
+   "date": "2026-12-02T02:37:48.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "The Cubs announced they’ve designated outfielder Justin Dean for assignment. They needed to open a spot on the 40-man roster to finalize their free agent deals with Hiromi Itoh and Ryan Yarbrough before the lockout.",
+    "Dean has spent nearly a full calendar year on Chicago’s 40-man roster. They claimed him off waivers from the Giants in January. The speedster had a couple stints on the MLB club in a depth role. He appeared in 17 games but always as a defensive replacement or pinch-runner. Dean went 3-8 in his handful of scattered at-bats and stole one base.",
+    "The 5’8″ outfielder can play all three outfield spots but doesn’t bring much to the table offensively. He hit.213/.326/.297 across 352 plate appearances with Triple-A Iowa. Dean went 25-27 in stolen base tries in the minors but had bottom of the scale exit velocities.",
+    "It’s unlikely that Dean will know the result of his DFA for months. There’ll be a transaction freeze in two hours that lasts until the lockout is lifted. Dean will probably land on waivers within the first few days after a new collective bargaining agreement is reached, whenever that may be."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/2026-06-27T222528Z_711864382_MT1USATODAY29285810_RTRMADP_3_MLB-CHICAGO-CUBS-AT-MILWAUKEE-BREWERS-1024x683.jpg",
+   "players": [
+    [
+     "Justin Dean",
+     681909
+    ],
+    [
+     "Hiromi Itoh",
+     808955
+    ],
+    [
+     "Ryan Yarbrough",
+     642232
+    ]
+   ]
+  },
+  {
+   "title": "Cubs Sign Ryan Yarbrough",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-ryan-yarbrough.html",
+   "date": "2026-12-02T02:35:55.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "December 1: The Cubs have officially announced the Yarbrough signing. Outfielder Justin Dean has been designated for assignment as the corresponding move.",
+    "November 28: Yarbrough will earn $2.5MM in 2027, and the contract includes a $3.5MM club option for 2028, according to the New York Post’s Joel Sherman.",
+    "November 27: The Cubs and left-hander Ryan Yarbrough have agreed to a one-year deal, reports Robert Murray of FanSided. The salary for the Excel Sports Management client has not yet been reported. Chicago technically has an open 40-man roster spot but has also agreed to a deal with Hiromi Itoh, so they will need to open one spot in order to make both deals official.",
+    "Yarbrough, 35 next month, doesn’t have overpowering stuff but he has good control and avoids damage. He does that while showing a strong ability to change roles, easily oscillating between starting and relieving and pitching both short and long outings.",
+    "This will be the third straight offseason signing a one-year deal for Yarbrough. The last two came with the Yankees. He got $2MM going into 2025. He missed over two months with an oblique strain but posted a 4.36 earned run average in 64 innings over 19 appearances."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Ryan_Yarbrough_Yankees-1024x682.jpg",
+   "players": [
+    [
+     "Ryan Yarbrough",
+     642232
+    ],
+    [
+     "Justin Dean",
+     681909
+    ],
+    [
+     "Hiromi Itoh",
+     808955
+    ]
+   ]
+  },
+  {
    "title": "Rays, Albert Suarez Agree To Minor League Deal",
    "link": "https://www.mlbtraderumors.com/2026/12/rays-sign-albert-suarez-pitcher-orioles.html",
    "date": "2026-12-02T02:34:05.000Z",
@@ -3311,6 +3402,31 @@
    ]
   },
   {
+   "title": "Cubs To Sign Yoán Moncada On Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-sign-yoan-moncada.html",
+   "date": "2026-12-01T21:32:57.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "The Cubs and third baseman Yoán Moncada have agreed to a minor league contract, reports Francys Romero of BeisbolFR.com. The Movement Baseball client’s deal can max out at $3.2MM if he makes the club and hits all of the baked-in incentives, Romero adds.",
+    "One of the most notable international signees ever and the game’s formerly No. 1-ranked prospect, Moncada’s career has been punctuated by injuries rather than the All-Star level performances envisioned by the Red Sox when signing him and by the White Sox when trading Chris Sale to Boston for a Moncada-headlined package. The now-32-year-old switch-hitter did enjoy a star-level 2019 campaign that looked to be a breakout (.315/.367/.548), and he rebounded from a middling 2020 showing to post a strong.263/.375/.412 line in 2021.",
+    "It’s been downhill since. Moncada has reached 100 games only once (2022) in five subsequent seasons. He’s posted a combined.231/.303/.391 in 333 games/1254 plate appearances since Opening Day 2022. That includes a woeful.189/.308/.297 batting line in 130 plate appearances with the Angels last year.",
+    "Since 2022, Moncada has fallen to a dizzying series of injuries. He’s twice been on the IL for hamstring strains (one in each leg), had two separate IL stints owing to knee inflammation (both in 2026, with one sending him to the 60-day IL), two stints for lower back injuries, a thumb sprain, and an adductor strain that sent him to the 60-day IL as well. He’s been on a major league roster for the entirety of the past half decade but has suited up for just 333 of 810 possible games (41.1%)."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/yoan-moncada-third-baseman-1024x683.jpg",
+   "players": [
+    [
+     "Yoán Moncada",
+     660162
+    ],
+    [
+     "Chris Sale",
+     519242
+    ]
+   ]
+  },
+  {
    "title": "Rockies To Acquire Rikuu Nishida",
    "link": "https://www.mlbtraderumors.com/2026/12/rockies-to-acquire-rikuu-nishida.html",
    "date": "2026-12-01T21:32:42.000Z",
@@ -3588,6 +3704,27 @@
     [
      "Ty France",
      664034
+    ]
+   ]
+  },
+  {
+   "title": "Cubs Sign Hiromi Itoh",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-to-sign-hiromi-itoh.html",
+   "date": "2026-12-01T18:57:40.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "The Cubs officially announced the signing of NPB right-hander Hiromi Itoh to a one-year deal with a 2028 club option. It’s reportedly an $8MM guarantee that includes an $11MM option price or a $1MM buyout. Chicago also owes the Nippon-Ham Fighters, who’d made Itoh available via the posting system, a $1.6MM posting fee.",
+    "Itoh, 29, has an excellent track record in Japan but he comes to MLB with questions about how well he lines up against MLB hitters. The NPB numbers are unquestionably impressive. He has thrown just over 1,000 innings with a 2.92 earned run average. He won the Sawamura Award, Japan’s equivalent of the Cy Young, in 2025. That year, he had a 2.52 ERA over 27 starts. His 24.5% strikeout rate was strong and his 3.6% walk rate outstanding.",
+    "His 2026 numbers weren’t quite as gaudy but he still performed well. He took the ball 26 times for the Fighters and finished the season with a 3.23 ERA. His strikeout rate dipped a few ticks to 21.8%. His 4.7% walk rate trended in the wrong direction but was still a great figure.",
+    "Despite the nice stat sheet, his projection in North American ball is hard to gauge. He doesn’t have overpowering stuff but rather excels by throwing the kitchen sink at opponents. His fastball sat in the low-90s this year, fairly soft by today’s standards. Some reports have indicated he has as many as ten total pitches/grips but none of them are really considered to be plus. There’s also his size, as he’s listed at 5’9″ and 180 pounds."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/hiromi-itoh-npb-2026-1024x683.jpg",
+   "players": [
+    [
+     "Hiromi Itoh",
+     808955
     ]
    ]
   },
@@ -4279,6 +4416,44 @@
     [
      "Joe Ryan",
      657746
+    ]
+   ]
+  },
+  {
+   "title": "Cubs Sign Teruaki Sato",
+   "link": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html",
+   "date": "2026-11-30T23:46:59.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "TODAY: Sato’s deal includes a full no-trade clause for the first two seasons and then an eight-team no-trade list thereafter, according to The Associated Press’ Jay Cohen. Sato will earn $8MM in 2027, $18MM in 2028, $23MM in both 2029 and 2030, and $24MM in both 2031 and 2032.",
+    "Nov. 27: The Cubs have officially announced the signing of Sato.",
+    "Nov. 24: The Cubs have agreed to a six-year, $120MM deal with slugger Teruaki Sato. He’s expected to play a corner outfield spot in Chicago. Sato is represented by VC Sports Group.",
+    "Chicago has dropped $240MM in the span of 12 hours on two massive additions. The club signed left-hander Trevor Rogers last night, and now locks up one of the top bats in the free agent market. Sato won the Triple Crown in NPB last season, slashing.306/.383/.609 with 39 home runs.",
+    "The 27-year-old Sato has mostly played third base with the Hanshin Tigers, but he does have experience in the outfield. He’s made 44 starts in right field over the past two seasons. The Cubs entered the offseason with multiple voids to fill alongside Pete Crow-Armstrong with longtime outfielders Seiya Suzuki and Ian Happ hitting free agency."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/TeruakiSato-1-1024x683.jpg",
+   "players": [
+    [
+     "Teruaki Sato",
+     831664
+    ],
+    [
+     "Trevor Rogers",
+     669432
+    ],
+    [
+     "Pete Crow-Armstrong",
+     691718
+    ],
+    [
+     "Seiya Suzuki",
+     673548
+    ],
+    [
+     "Ian Happ",
+     664023
     ]
    ]
   },
@@ -5169,8 +5344,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/cubs-white-sox-interested-in-logan-webb.html",
    "date": "2026-11-30T02:01:26.000Z",
    "teams": [
-    "CWS",
     "CHC",
+    "CWS",
     "SF"
    ],
    "body": [
@@ -6856,9 +7031,9 @@
    "link": "https://www.mlbtraderumors.com/2026/11/mlbtr-podcast-skubals-deal-cubs-signings-starting-pitcher-contracts-and-other-hot-stove-action.html",
    "date": "2026-11-25T15:42:24.000Z",
    "teams": [
-    "CWS",
-    "BAL",
     "CHC",
+    "BAL",
+    "CWS",
     "CLE",
     "COL",
     "KC",
@@ -7087,10 +7262,10 @@
    "link": "https://www.mlbtraderumors.com/2026/11/multiple-teams-showing-interest-in-tyler-austin.html",
    "date": "2026-11-24T22:38:10.000Z",
    "teams": [
-    "TB",
     "CHC",
     "NYM",
     "NYY",
+    "TB",
     "TOR"
    ],
    "body": [
@@ -7186,6 +7361,30 @@
     [
      "Noah Murdock",
      668716
+    ]
+   ]
+  },
+  {
+   "title": "Cubs, Sam Moll Agree To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/11/cubs-sign-sam-moll-reliever-lefty-reds.html",
+   "date": "2026-11-24T17:53:03.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "The Cubs and free agent reliever Sam Moll are in agreement on a minor league contract with a spring training invitation, reports Jon Heyman of the New York Post. The 34-year-old lefty (35 in January) has spent parts of the past four seasons with the division-rival Reds.",
+    "Moll joined the Reds at the 2023 trade deadline, coming over from the A’s in a trade that sent hard-throwing but command-challenged righty Joe Boyle to the Athletics. He’d go on to pitch 137 innings over the next three-plus seasons, recording a 3.88 ERA, 23.5% strikeout rate, 11.1% walk rate and 48.1% ground-ball rate as a Red. Moll collected a save and 22 holds in that time.",
+    "Most of Moll’s success in Cincinnati came in 2023-24, however. He missed time in 2025 due to a shoulder impingement and was roughed up for a 6.38 ERA — while sitting at a career-low 92.1 mph with his average four-seamer — in 18 1/3 innings when healthy."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/sam-moll-relief-pitcher-1024x683.jpg",
+   "players": [
+    [
+     "Sam Moll",
+     594580
+    ],
+    [
+     "Joe Boyle",
+     671212
     ]
    ]
   },
@@ -7525,8 +7724,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/hiromi-itoh-reportedly-visited-chicago.html",
    "date": "2026-11-22T02:31:18.000Z",
    "teams": [
-    "CWS",
-    "CHC"
+    "CHC",
+    "CWS"
    ],
    "body": [
     "Free agent right-hander Hiromi Itoh was in Chicago on Friday, reported Jesse Rogers and Jorge Castillo of ESPN. The report didn’t specify whether he visited the Cubs, White Sox, or both. The White Sox are known to be interested in Itoh. The Cubs haven’t been publicly connected to him, but they are in need of pitching.",
@@ -7751,8 +7950,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/latest-on-freddy-peralta.html",
    "date": "2026-11-21T15:34:43.000Z",
    "teams": [
-    "CWS",
     "CHC",
+    "CWS",
     "TB"
    ],
    "body": [
