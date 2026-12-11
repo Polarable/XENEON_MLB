@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:30:35.397Z",
+ "updated": "2026-12-11T10:40:39.034Z",
  "articles": [
   {
    "title": "MLBPA Rejects MLB Proposal For Shorter Season, Expanded Playoffs",
@@ -397,8 +397,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/clay-dalrymple-passes-away.html",
    "date": "2026-12-09T16:55:16.000Z",
    "teams": [
-    "PHI",
-    "BAL"
+    "BAL",
+    "PHI"
    ],
    "body": [
     "Longtime big leaguer Clay Dalrymple passed away last week, according to multiple sources. He was 89 years old.",
@@ -414,8 +414,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-catcher-terry-kennedy.html",
    "date": "2026-12-09T03:59:48.000Z",
    "teams": [
-    "SD",
     "BAL",
+    "SD",
     "SF",
     "STL"
    ],
@@ -1343,6 +1343,30 @@
    ]
   },
   {
+   "title": "Orioles Notes: Rogers, Westburg, Coaching Staff",
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-notes-rogers-westburg-coaching-staff.html",
+   "date": "2026-12-05T17:32:29.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles recently saw left-hander Trevor Rogers depart for the Cubs on a five-year, $120MM contract. It seems that while Baltimore had some interest in bringing Rogers back, that was outweighed by their preference for Freddy Peralta, who signed a five-year, $125MM deal. The O’s reportedly made no formal offer to Rogers, according to Roch Kubatko of MASN Sports.",
+    "With the deals that the two players ended up getting, there’s logic to the Orioles replacing Rogers with Peralta. The latter required only $5MM in additional money over the same term. Signing Peralta also spares the club from losing a draft pick, since his mid-season trade from the Mets to the Rays rendered him ineligible to receive a qualifying offer. The O’s issued the $23.15MM QO to Rogers. Since Baltimore is a revenue-sharing recipient and Rogers signed for far more than $50MM with the Cubs, the Orioles will get a compensatory pick after the first round of the 2027 draft.",
+    "The team’s preference for Peralta may also be a matter of track record. From 2021-25 with the Brewers, Peralta was one of the better starters in the game. He posted a 3.27 earned run average over 139 starts along with a 29.5% strikeout rate. The latter was fourth-highest among starters with at least 600 innings pitched in that span. Peralta’s 14.8 fWAR in that span was tied for 18th out of 167 qualified starters."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/jordan-westburg-orioles-2025-1024x682.jpg",
+   "players": [
+    [
+     "Trevor Rogers",
+     669432
+    ],
+    [
+     "Freddy Peralta",
+     642547
+    ]
+   ]
+  },
+  {
    "title": "This Date In Transactions History: The Blue Jays/Padres 1990 Blockbuster",
    "link": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-blue-jays-padres-1990-blockbuster.html",
    "date": "2026-12-05T16:21:24.000Z",
@@ -1418,6 +1442,26 @@
     [
      "Jair Camargo",
      665856
+    ]
+   ]
+  },
+  {
+   "title": "Orioles Sign Angel Perdomo To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-sign-angel-perdomo-to-minor-league-deal.html",
+   "date": "2026-12-04T23:45:09.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles announced that they have agreed to terms on a minor league deal with left-hander Angel Perdomo. The southpaw will presumably be invited to big league camp in spring training, if the lockout is resolved in time for that to occur as scheduled.",
+    "Perdomo, 33 in May, has generally had big strikeout numbers in his career while also giving out too many walks. He throws a four-seamer, slider and changeup. His fastball has sat around 94 miles per hour in his career but his 6’8″ frame helps him drive down the mound and perhaps make it seem faster to hitters. Conversely, it’s also possible that his long levers make it harder for him to find the plate.",
+    "In 52 big league innings, Perdomo has faced 231 batters and racked up 79 strikeouts, an amazing 34.2% clip. But he has also given out 37 walks, an awful 16% pace. He’s also hit seven batters, so it’s actually been 19% of opponents getting a free trip to first base. That has surely played a role in his 5.54 earned run average. It’s been a similar story in the minors, though with more success. From 2021 to 2023, he logged 70 2/3 frames on the farm with a 2.17 ERA, 40.3% strikeout rate and 13.2% walk rate."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/04/AngelPerdomo-Athletics-1024x683.jpg",
+   "players": [
+    [
+     "Angel Perdomo",
+     622780
     ]
    ]
   },
@@ -3530,8 +3574,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/multiple-teams-interested-in-sean-newcomb.html",
    "date": "2026-12-01T21:15:44.000Z",
    "teams": [
-    "CLE",
     "BAL",
+    "CLE",
     "LAD",
     "MIA",
     "MIN",
@@ -5930,6 +5974,64 @@
    ]
   },
   {
+   "title": "Orioles Designate Braden Nett For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/11/orioles-designate-braden-nett-for-assignment.html",
+   "date": "2026-11-28T18:54:10.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles announced that right-hander Braden Nett has been designated for assignment. The move opens up a 40-man roster spot for Luis Robert Jr., whose one-year contract is now official.",
+    "It’s the second DFA for Nett in less than two weeks, as Baltimore only just claimed the righty off the Athletics’ waiver wire on November 19. He has never been outrighted off a 40-man roster, so if he clears waivers, the Orioles would be able to outright the 24-year-old to the minors and keep him in the organization.",
+    "Another waiver claim wouldn’t be a surprise, as another club could look past Nett’s rough 2026 season just as Baltimore did only days ago. It was just over a year ago that the A’s thought enough of Nett to put him on their 40-man roster in advance of the Rule 5 Draft, since Nett posted some intriguing results in Double-A ball and was part of the four-prospect package the Athletics received from the Padres for Mason Miller and JP Sears.",
+    "Injuries sidelined Nett for most of the first two months of the 2026 campaign, and he struggled both at Double-A and in his first taste of Triple-A ball. Over 41 2/3 combined innings for the Athletics’ top two affiliates and their rookie ball club while on injury rehab, Nett posted a 7.99 ERA and a garish 21.7% walk rate. Control had frequently been an issue in Nett’s previous four seasons, but the 2026 campaign took things to an unwelcome new low point."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-02-20T180710Z_1964284397_MT1USATODAY28292909_RTRMADP_3_MLB-ATHLETICS-MEDIA-DAY-scaled-e1794943322311-1024x684.jpg",
+   "players": [
+    [
+     "Luis Robert Jr.",
+     673357
+    ],
+    [
+     "Mason Miller",
+     695243
+    ],
+    [
+     "JP Sears",
+     676664
+    ]
+   ]
+  },
+  {
+   "title": "Orioles Re-Sign Luis Robert Jr.",
+   "link": "https://www.mlbtraderumors.com/2026/11/orioles-luis-robert-jr-reportedly-finalizing-contract.html",
+   "date": "2026-11-28T18:50:41.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "TODAY: The Orioles have officially announced the Robert signing, and designated right-hander Braden Nett for assignment in the 40-man roster move. (Nett’s DFA is covered in greater detail in this post.)",
+    "NOVEMBER 25: The Orioles are reportedly in agreement to bring back center fielder Luis Robert Jr. on a one-year deal. It’ll be a $12MM guarantee for the Boras Corporation client, who is expected to be the team’s everyday center fielder. Baltimore’s 40-man roster is at capacity, so they’ll need to designate someone for assignment to finalize the contract.",
+    "Playing Robert up the middle pushes Colton Cowser to a corner, likely opposite Dylan Beavers. Cowser has improved defensively and handled himself well in center this year, so he should be a plus in either left or right field. He’ll maintain the ability to move back to center field if Robert misses any time with injury.",
+    "There’s a good chance that’ll be necessary. Robert’s injury history is well known. He has yet to make it through a 162-game season without at least one stint on the injured list. Robert has only once exceeded 110 games played, when he logged 145 contests and tallied just shy of 600 plate appearances for the 2023 White Sox. He hit 38 homers with plus center field defense that year, showing a down-ballot MVP ceiling if he put everything together."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/09/2026-09-04T022021Z_1565601483_MT1USATODAY29730878_RTRMADP_3_MLB-BOSTON-RED-SOX-AT-BALTIMORE-ORIOLES-1024x683.jpg",
+   "players": [
+    [
+     "Luis Robert Jr.",
+     673357
+    ],
+    [
+     "Colton Cowser",
+     681297
+    ],
+    [
+     "Dylan Beavers",
+     687637
+    ]
+   ]
+  },
+  {
    "title": "Braves Sign Tyler Mahle",
    "link": "https://www.mlbtraderumors.com/2026/11/braves-sign-tyler-mahle.html",
    "date": "2026-11-28T16:58:00.000Z",
@@ -5994,8 +6096,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html",
    "date": "2026-11-28T04:30:34.000Z",
    "teams": [
-    "CHC",
-    "BAL"
+    "BAL",
+    "CHC"
    ],
    "body": [
     "Nov. 27: The Cubs have officially announced the signing of Rogers. Per Jon Heyman of The New York Post, Rogers will make a salary of $17MM next year, followed by $23MM in the next three years, and then $24MM in the final season. $2.5MM is deferred annually in the final four years. There’s a 2032 mutual option worth $25MM, with a $10MM buyout. $5MM of the buyout will be deferred.",
@@ -6448,8 +6550,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/marlins-blue-jays-reportedly-showed-interest-in-luis-robert-jr.html",
    "date": "2026-11-26T20:45:05.000Z",
    "teams": [
-    "MIA",
     "BAL",
+    "MIA",
     "TOR"
    ],
    "body": [
@@ -6545,6 +6647,58 @@
     [
      "Charlie Barnes",
      656212
+    ]
+   ]
+  },
+  {
+   "title": "Orioles Reportedly Willing To Trade Infielders For Starting Pitchers",
+   "link": "https://www.mlbtraderumors.com/2026/11/orioles-reportedly-willing-to-trade-infielders-for-starting-pitchers.html",
+   "date": "2026-11-26T18:06:58.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles have been busy but still have more to do. Ken Rosenthal and Will Sammon of The Athletic report that the club could trade from its infield surplus to make further additions to the rotation. Joel Sherman of The New York Post has a similar report, specifying that the O’s have told teams they are willing to use their pile of third basemen to add starting pitching. Sherman’s report names Blaze Alexander, Christian Encarnacion-Strand, Coby Mayo and Jordan Westburg.",
+    "It was reported earlier in the offseason that the Orioles were very open-minded about shaking up the roster. First baseman Pete Alonso wasn’t going to be available but no one else was considered untouchable. Thus far, the club has mostly been focused on free agency. They made a big signing for their rotation by adding Freddy Peralta. They reportedly also have an agreement in place with outfielder Luis Robert Jr.",
+    "The infield situation remains largely the same. Alonso is cemented at first. Gunnar Henderson is apparently available in trade talks but the asking price is presumably huge, so it’s likely he’ll be back at shortstop next year. Jackson Holliday could potentially be back at second base if he’s not traded."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Gunnar_Henderson_Christian_Encarnacion_Strand_Coby_Mayo_Jackson_Holliday_Orioles-1024x683.jpg",
+   "players": [
+    [
+     "Blaze Alexander",
+     677942
+    ],
+    [
+     "Christian Encarnacion-Strand",
+     687952
+    ],
+    [
+     "Coby Mayo",
+     691723
+    ],
+    [
+     "Jordan Westburg",
+     676059
+    ],
+    [
+     "Pete Alonso",
+     624413
+    ],
+    [
+     "Freddy Peralta",
+     642547
+    ],
+    [
+     "Luis Robert Jr.",
+     673357
+    ],
+    [
+     "Gunnar Henderson",
+     683002
+    ],
+    [
+     "Jackson Holliday",
+     702616
     ]
    ]
   },
@@ -6844,6 +6998,71 @@
     [
      "Kris Bubic",
      663460
+    ]
+   ]
+  },
+  {
+   "title": "Yankees To Hire Brandon Hyde As Bench Coach",
+   "link": "https://www.mlbtraderumors.com/2026/11/yankees-hire-brandon-hyde-bench-coach-former-orioles-manager.html",
+   "date": "2026-11-25T16:37:08.000Z",
+   "teams": [
+    "BAL",
+    "NYY"
+   ],
+   "body": [
+    "The Yankees are hiring former Orioles skipper Brandon Hyde as their new bench coach, Ken Rosenthal of The Athletic reports. Manager Aaron Boone’s former bench coach, Brad Ausmus, was hired as the Astros’ new skipper earlier this month. Jon Heyman of the New York Post reports that former Astros manager Joe Espada — Hyde’s brother-in-law — also interviewed for the position and was a finalist.",
+    "Hyde, 53, had a four-year career as a minor leaguer but has spent the bulk of his baseball life managing and coaching. He skippered the Orioles from 2019-25 but was fired after Baltimore’s 15-28 start to the 2025 season. He’s been in the Rays’ baseball operations department as a senior advisor for the past year. Hyde spoke to the Mariners about their managerial vacancy this offseason, but that job ultimately went to Cubs director of player development Jason Kanzler.",
+    "Prior to his time in Baltimore, Hyde spent several seasons as a first base coach and bench coach with the Cubs, where he worked under Rick Renteria and Joe Maddon. He’s also been the bench coach for the Marlins and spent five years as a manager in Miami’s minor league ranks.",
+    "Hyde checks one box on Boone’s coaching staff, but there’s still work to be done. Hitting coach James Rowson departed the organization and was hired by the Giants with the title of “offensive coordinator.” The Yankees interviewed former Dodgers hitting coach Aaron Bates after he unexpectedly left Los Angeles, but Bates has joined Ausmus in Houston as the new Astros’ hitting coach."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/brandon-hyde-orioles-manager-1024x697.jpg",
+   "players": []
+  },
+  {
+   "title": "Orioles Interested In Ian Happ, Mauricio Dubón",
+   "link": "https://www.mlbtraderumors.com/2026/11/orioles-rumors-ian-happ-mauricio-dubon-myles-straw.html",
+   "date": "2026-11-25T16:29:35.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles have solidified their rotation with the addition of right-hander Freddy Peralta, but they’re not finished with their offseason shopping yet. Ken Rosenthal and Will Sammon of The Athletic report that the Orioles are in the market for outfield help and have expressed interest in free agents Ian Happ, Mauricio Dubón and Myles Straw. They’ve also explored various options on the trade market.",
+    "Baltimore’s outfield is largely unsettled. Their 2024-25 offseason signing of Tyler O’Neill to a three-year, $49.5MM contract has been a flop due to persistent injuries, and top prospect Dylan Beavers posted poor numbers on both sides of the ball in his first full big league campaign in 2026. Colton Cowser had a rebound performance in center field but still can’t hit left-handed pitching. Utilityman Blaze Alexander played plenty of outfield in’26 and had a big year, but his.303/.358/.414 slash came in a relatively small sample (293 plate appearances) and was buoyed by a mammoth.385 average on balls in play that he’s not going to sustain.",
+    "Happ, 32, has the biggest track record of the Orioles’ reported three targets. He’s also a known commodity for new Baltimore general manager Jared Banner, who was hired out of the Cubs organization earlier this winter. The veteran switch-hitter, however, is coming off a down season."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/ian-happ-1024x683.jpg",
+   "players": [
+    [
+     "Ian Happ",
+     664023
+    ],
+    [
+     "Mauricio Dubón",
+     643289
+    ],
+    [
+     "Freddy Peralta",
+     642547
+    ],
+    [
+     "Myles Straw",
+     664702
+    ],
+    [
+     "Tyler O’Neill",
+     641933
+    ],
+    [
+     "Dylan Beavers",
+     687637
+    ],
+    [
+     "Colton Cowser",
+     681297
+    ],
+    [
+     "Blaze Alexander",
+     677942
     ]
    ]
   },
