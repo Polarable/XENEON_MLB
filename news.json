@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-11T02:20:33.161Z",
+ "updated": "2026-12-11T02:30:37.525Z",
  "articles": [
+  {
+   "title": "Red Sox Sign Nash Walters To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-nash-walters-to-minor-league-deal.html",
+   "date": "2026-12-11T02:21:31.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox have inked righty Nash Walters to a minor league deal, per his MLB.com transactions tracker. Walters has pitched in Japan for the past two seasons. He was assigned to Triple-A Worcester.",
+    "Walters pitched in a swingman role for the Yakult Swallows in 2026. He made five starts and 19 relief appearances, which included some high-leverage work. Walters picked up five saves out of the Yakult bullpen.",
+    "The Brewers selected Walters with a third-round pick in 2015. He reached Triple-A with the organization in 2022, but didn’t ascend to the majors. Milwaukee sent him to the Angels for cash near the end of that season. He was promoted for the last week of the year. Walters appeared in the season finale, relieving starter Shohei Ohtani. He recorded one out and permitted a hit and a walk in his lone MLB appearance.",
+    "After a brief stint with the White Sox, Walters found his way to the Nationals midway through the 2023 campaign. His first full year in Washington’s system was a productive one. Walters compiled a 2.43 ERA over 26 games between three levels in 2024. He topped out at Triple-A and made the move to Japan at the end of the season."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/NashWalters.jpg",
+   "players": [
+    [
+     "Shohei Ohtani",
+     660271
+    ]
+   ]
+  },
   {
    "title": "Astros Notes: Coaching, Abreu, Okert, Trades",
    "link": "https://www.mlbtraderumors.com/2026/12/astros-notes-coaching-abreu-okert-trades.html",
@@ -8199,8 +8220,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-american-league.html",
    "date": "2026-11-20T22:13:59.000Z",
    "teams": [
-    "BOS",
     "CLE",
+    "BOS",
     "DET",
     "HOU",
     "KC",
