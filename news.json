@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-11T17:20:31.685Z",
+ "updated": "2026-12-11T17:30:37.762Z",
  "articles": [
+  {
+   "title": "Red Sox Acquire Danny Serretti As PTBNL In Johan Oviedo Trade",
+   "link": "https://www.mlbtraderumors.com/2026/12/red-sox-acquire-danny-serretti-as-ptbnl-in-johan-oviedo-trade.html",
+   "date": "2026-12-11T17:23:55.000Z",
+   "teams": [
+    "ARI",
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox have acquired infielder Danny Serretti from the Diamondbacks as the player to be named later in the trade sending right-hander Johan Oviedo to Arizona, per Gabrielle Starr of the Boston Herald. Back in November, Boston sent Oviedo to the Snakes for pitching prospect Luke Dotson and a player to be named later or cash. Serretti’s inclusion now completes that trade. Transactions of major league players are frozen during the lockout but Serretti is a minor leaguer and was therefore eligible for this move."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/Danny_Serretti_minors-1024x636.jpg",
+   "players": [
+    [
+     "Johan Oviedo",
+     670912
+    ]
+   ]
+  },
   {
    "title": "Luis García Jr. Could Play Third Base In Winter Ball",
    "link": "https://www.mlbtraderumors.com/2026/12/luis-garcia-jr-could-play-third-base-in-winter-ball.html",
@@ -7438,28 +7457,6 @@
    ]
   },
   {
-   "title": "Nolan Arenado Working Out At First Base",
-   "link": "https://www.mlbtraderumors.com/2026/11/nolan-arenado-working-out-at-first-base.html",
-   "date": "2026-11-24T17:50:23.000Z",
-   "teams": [
-    "ARI"
-   ],
-   "body": [
-    "There was a report in late October about the Diamondbacks considering a shift from third to first base for Nolan Arenado. Steve Gilbert of MLB.com provided more details on the discussion last week.",
-    "The more recent report (both of which were from Gilbert) mentions Arenado approaching the team about making the move, with the caveat that the club finds another option at the hot corner. Arenado is expected to start taking ground balls at first base soon.",
-    "“If they can get a third baseman, somebody that moves maybe a little bit better than I did, I’m OK with it,” Arenado told Gilbert. “If it can help the team win, I’m down to do it.”",
-    "The 35-year-old Arenado had a stellar offensive season in Arizona, slugging 30 homers and posting a 120 wRC+. His all-world defense slipped, though. The 10-time Gold Glove Award winner recorded negative Defensive Runs Saved for the first time in his career. He rated positively by Statcast’s Outs Above Average, but still nowhere near the numbers he was putting up with the Rockies and at times with the Cardinals.",
-    "Arenado is entering the final year of his contract. St. Louis tacked on this season to the original extension he signed in Colorado. Arenado will make $15MM in 2027, with the Cardinals paying $9MM of that figure. Adding some positional versatility would be useful for Arenado if he’s on the open market next winter."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/NolanArenado-1024x676.jpg",
-   "players": [
-    [
-     "Nolan Arenado",
-     571448
-    ]
-   ]
-  },
-  {
    "title": "Astros To Add Aaron Bates, J.P. Martinez To Coaching Staff",
    "link": "https://www.mlbtraderumors.com/2026/11/astros-to-add-aaron-bates-j-p-martinez-to-coaching-staff.html",
    "date": "2026-11-24T00:46:49.000Z",
@@ -8218,9 +8215,9 @@
    "link": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
    "date": "2026-11-20T22:17:02.000Z",
    "teams": [
-    "BOS",
-    "BAL",
     "CLE",
+    "BAL",
+    "BOS",
     "HOU",
     "LAA",
     "LAD",
