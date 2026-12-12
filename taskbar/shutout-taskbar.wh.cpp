@@ -2,7 +2,7 @@
 // @id              shutout-taskbar
 // @name            SHUTOUT taskbar scorebug
 // @description     Live MLB scorebug with big-play callouts and baseball news at the left end of the taskbar, where the weather sits
-// @version         1.4.0
+// @version         1.5.0
 // @author          polarable
 // @github          https://github.com/Polarable
 // @homepage        https://polarable.github.io/XENEON_MLB/m/
@@ -594,6 +594,25 @@ static bool TaskbarHidden(HWND tb, const RECT& r) {
     RECT vis; IntersectRect(&vis, &r, &mi.rcMonitor);
     return (vis.bottom - vis.top) < (r.bottom - r.top) / 2;
 }
+
+// Everything that has to ask explorer something slow runs on its own background thread, never on the
+// widget's window thread: where the Start button is (UI Automation, which has to be answered by the taskbar's
+// own thread) and whether a fullscreen app is running. Any of those can take seconds while explorer is busy,
+// and the window thread has to stay free so the taskbar never waits on it. The window thread only reads the
+// latest answers below.
+//
+// The Start button (and the search box after it) is found once and kept, so reading where it is now is cheap
+// enough to do several times a second: on a centered taskbar it moves left every time an app opens.
+// 0 when they can't be found.
+constexpr UINT WM_APP_PROBE = WM_APP + 2;     // the probe saw something change
+static std::atomic<int> g_startLeftA{0};      // left edge of Start / search, screen px (0 = unknown)
+static std::atomic<bool> g_fullscreenA{false};
+static std::atomic<bool> g_refindA{true};     // the taskbar moved: search for the buttons again
+static std::atomic<HWND> g_probeTarget{nullptr};
+static HANDLE g_probeStop = nullptr;
+static HANDLE g_probeThread = nullptr;
+static HWINEVENTHOOK g_winEventHook = nullptr;
+
 static bool FullscreenAppRunning() {
     QUERY_USER_NOTIFICATION_STATE st;
     if (SUCCEEDED(SHQueryUserNotificationState(&st)))
@@ -601,55 +620,106 @@ static bool FullscreenAppRunning() {
     return false;
 }
 
-// Left edge of the Start button (and the search box after it), found with UI Automation, so the bar
-// never covers them. The elements are found once and kept, so reading where they are now is cheap enough to
-// do several times a second: on a centered taskbar the Start button moves left every time an app opens.
-// 0 when they can't be found.
-static IUIAutomation* g_uia = nullptr;
-static IUIAutomationElement* g_startEls[3] = {};
-static int g_startLeft = 0;
-static DWORD g_startFoundAt = 0;
-static void ReleaseStartEls() {
-    for (auto& e : g_startEls) if (e) { e->Release(); e = nullptr; }
-}
-static bool FindStartEls(HWND tb) {
-    ReleaseStartEls();
-    if (!g_uia && FAILED(CoCreateInstance(CLSID_CUIAutomation, nullptr, CLSCTX_INPROC_SERVER, IID_IUIAutomation, (void**)&g_uia))) return false;
-    IUIAutomationElement* root = nullptr;
-    if (FAILED(g_uia->ElementFromHandle(tb, &root)) || !root) return false;
-    const wchar_t* ids[] = {L"StartButton", L"SearchButton", L"SearchBoxButton"};
-    bool any = false;
-    for (int i = 0; i < 3; i++) {
-        VARIANT v; v.vt = VT_BSTR; v.bstrVal = SysAllocString(ids[i]);
-        IUIAutomationCondition* cond = nullptr;
-        if (SUCCEEDED(g_uia->CreatePropertyCondition(UIA_AutomationIdPropertyId, v, &cond)) && cond) {
-            if (SUCCEEDED(root->FindFirst(TreeScope_Descendants, cond, &g_startEls[i])) && g_startEls[i]) any = true;
-            cond->Release();
-        }
-        VariantClear(&v);
-    }
-    root->Release();
-    return any;
-}
-static int StartButtonLeft(HWND tb, bool refind) {
-    bool have = false;
-    for (auto e : g_startEls) if (e) have = true;
-    if (refind || !have) {
-        // Searching the whole taskbar is the slow part: at most every 5 seconds unless the taskbar itself moved.
-        if (!refind && g_startFoundAt && GetTickCount() - g_startFoundAt < 5000) return g_startLeft;
-        g_startFoundAt = GetTickCount();
-        if (!FindStartEls(tb)) return g_startLeft = 0;
-    }
+struct StartFinder {
+    IUIAutomation* uia = nullptr;
+    IUIAutomationElement* els[3] = {};
+    DWORD foundAt = 0;
     int left = 0;
-    bool stale = false;
-    for (auto e : g_startEls) {
-        if (!e) continue;
-        RECT r{};
-        if (FAILED(e->get_CurrentBoundingRectangle(&r))) { stale = true; continue; }
-        if (r.right > r.left && (!left || r.left < left)) left = r.left;
+    void Release() { for (auto& e : els) if (e) { e->Release(); e = nullptr; } }
+    bool Find(HWND tb) {
+        Release();
+        if (!uia && FAILED(CoCreateInstance(CLSID_CUIAutomation, nullptr, CLSCTX_INPROC_SERVER, IID_IUIAutomation, (void**)&uia))) return false;
+        IUIAutomationElement* root = nullptr;
+        if (FAILED(uia->ElementFromHandle(tb, &root)) || !root) return false;
+        const wchar_t* ids[] = {L"StartButton", L"SearchButton", L"SearchBoxButton"};
+        bool any = false;
+        for (int i = 0; i < 3; i++) {
+            VARIANT v; v.vt = VT_BSTR; v.bstrVal = SysAllocString(ids[i]);
+            IUIAutomationCondition* cond = nullptr;
+            if (SUCCEEDED(uia->CreatePropertyCondition(UIA_AutomationIdPropertyId, v, &cond)) && cond) {
+                if (SUCCEEDED(root->FindFirst(TreeScope_Descendants, cond, &els[i])) && els[i]) any = true;
+                cond->Release();
+            }
+            VariantClear(&v);
+        }
+        root->Release();
+        return any;
     }
-    if (stale) { ReleaseStartEls(); g_startFoundAt = 0; }   // the taskbar was rebuilt: find them again next time
-    return g_startLeft = left ? left : (stale ? g_startLeft : 0);
+    int Left(HWND tb, bool refind) {
+        bool have = false;
+        for (auto e : els) if (e) have = true;
+        if (refind || !have) {
+            // Searching the whole taskbar is the slow part: at most every 5 seconds unless the taskbar itself moved.
+            if (!refind && foundAt && GetTickCount() - foundAt < 5000) return left;
+            foundAt = GetTickCount();
+            if (!Find(tb)) return left = 0;
+        }
+        int l = 0;
+        bool stale = false;
+        for (auto e : els) {
+            if (!e) continue;
+            RECT r{};
+            if (FAILED(e->get_CurrentBoundingRectangle(&r))) { stale = true; continue; }
+            if (r.right > r.left && (!l || r.left < l)) l = r.left;
+        }
+        if (stale) { Release(); foundAt = 0; }   // the taskbar was rebuilt: find them again next time
+        return left = l ? l : (stale ? left : 0);
+    }
+};
+
+static DWORD WINAPI ProbeThread(LPVOID) {
+    CoInitializeEx(nullptr, COINIT_MULTITHREADED);
+    StartFinder f;
+    DWORD wait = POS_MS;
+    while (WaitForSingleObject(g_probeStop, wait) == WAIT_TIMEOUT) {
+        HWND tb = g_probeTarget.load();
+        if (!tb || !IsWindow(tb)) { wait = 1000; continue; }
+        DWORD t0 = GetTickCount();
+        bool full = g_set.hideFullscreen && FullscreenAppRunning();
+        int left = f.Left(tb, g_refindA.exchange(false));
+        DWORD took = GetTickCount() - t0;
+        bool changed = (left != g_startLeftA.exchange(left)) | (full != g_fullscreenA.exchange(full));
+        HWND h = g_hwnd;
+        if (changed && h) PostMessageW(h, WM_APP_PROBE, 0, 0);   // never SendMessage: it would wait on the window thread
+        // Explorer is slow to answer right now: ask less often until it catches up, so we don't add to its load.
+        if (took > 150) { wait = std::min<DWORD>(4000, std::max<DWORD>(wait * 2, took * 4)); Wh_Log(L"Taskbar slow to answer (%lu ms), checking every %lu ms", took, wait); }
+        else wait = POS_MS;
+    }
+    f.Release();
+    if (f.uia) f.uia->Release();
+    CoUninitialize();
+    return 0;
+}
+static void StartProbe(HWND tb) {
+    g_probeTarget = tb;
+    if (g_probeThread) return;
+    g_probeStop = CreateEventW(nullptr, TRUE, FALSE, nullptr);
+    g_probeThread = CreateThread(nullptr, 0, ProbeThread, nullptr, 0, nullptr);
+}
+static void StopProbe() {
+    if (g_probeStop) SetEvent(g_probeStop);
+    if (g_probeThread) {
+        // A UI Automation call in flight gives up on its own within a few seconds.
+        if (WaitForSingleObject(g_probeThread, 20000) == WAIT_TIMEOUT) Wh_Log(L"Probe thread still busy at exit");
+        CloseHandle(g_probeThread); g_probeThread = nullptr;
+    }
+    if (g_probeStop) { CloseHandle(g_probeStop); g_probeStop = nullptr; }
+}
+
+// The bar is a top-level window of its own (not owned by the taskbar), so the taskbar never has to wait on
+// it or on the web view inside it. It is kept above the taskbar by putting it back on top whenever the taskbar
+// comes forward, which is cheap and never waits on explorer.
+static bool AboveTaskbar(HWND h, HWND tb) {
+    for (HWND w = GetWindow(h, GW_HWNDPREV); w; w = GetWindow(w, GW_HWNDPREV))
+        if (w == tb) return false;   // the taskbar is above us
+    return true;
+}
+static void KeepOnTop(HWND tb) {
+    if (!g_hwnd || !tb || !IsWindowVisible(g_hwnd) || AboveTaskbar(g_hwnd, tb)) return;
+    // Slot in just above the taskbar, so the bar doesn't jump over the Start menu or other popups.
+    HWND above = GetWindow(tb, GW_HWNDPREV);
+    if (!above || !(GetWindowLongPtrW(above, GWL_EXSTYLE) & WS_EX_TOPMOST)) above = HWND_TOPMOST;
+    SetWindowPos(g_hwnd, above, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE | SWP_NOOWNERZORDER);
 }
 
 static void ResizeWebView() {
@@ -678,7 +748,7 @@ static void ApplyGeometry() {
         g_lastCssBarW = cssBarW;
         g_webview->ExecuteScript((L"window.Bar && Bar.setBarWidth(" + std::to_wstring(cssBarW) + L")").c_str(), nullptr);
     }
-    SetWindowPos(g_hwnd, HWND_TOPMOST, g_geo.x, y, w, h, SWP_NOACTIVATE | SWP_SHOWWINDOW);
+    SetWindowPos(g_hwnd, HWND_TOPMOST, g_geo.x, y, w, h, SWP_NOACTIVATE | SWP_NOOWNERZORDER | SWP_SHOWWINDOW);
     // While open, the window is only the panel plus the bar, so the Start button next to the bar keeps working.
     if (g_expanded && w > barW) {
         HRGN rgn = CreateRectRgn(0, 0, w, h - g_geo.barH);
@@ -712,7 +782,7 @@ static void Place() {
     UINT dpi = DpiOf(tb);
     double scale = dpi / 96.0;
     int barH = r.bottom - r.top;
-    bool hide = TaskbarHidden(tb, r) || (g_set.hideFullscreen && FullscreenAppRunning());
+    bool hide = TaskbarHidden(tb, r) || (g_set.hideFullscreen && g_fullscreenA.load());
     if (hide) {
         if (IsWindowVisible(g_hwnd)) ShowWindow(g_hwnd, SW_HIDE);
         g_hiddenForFullscreen = true;
@@ -726,12 +796,13 @@ static void Place() {
         PostMessageW(g_hwnd, WM_APP_RELOAD, 0, 0);
     }
     bool moved = !EqualRect(&r, &g_lastTaskbar);
+    if (moved) g_refindA = true;   // the background probe looks for Start again
     g_geo.x = r.left + (int)(g_set.offset * scale + 0.5);
     g_geo.bottom = r.bottom;
     g_geo.barH = barH;
     g_geo.scale = scale;
     int want = (int)(g_set.width * scale + 0.5);
-    int start = StartButtonLeft(tb, moved);
+    int start = g_startLeftA.load();
     if (start > g_geo.x) want = std::min(want, start - g_geo.x - (int)(12 * scale));   // stop short of Start / search
     if (want < (int)(160 * scale)) want = 0;                                          // too tight to be useful: slide away
     g_lastTaskbar = r;
@@ -988,15 +1059,14 @@ static LRESULT CALLBACK WndProc(HWND h, UINT msg, WPARAM wp, LPARAM lp) {
     }
     case WM_TIMER:
         if (wp == TIMER_POS) {
+            // Only cheap checks here. The Start button and fullscreen checks come from the probe thread.
             HWND tb = Taskbar();
+            if (tb != g_probeTarget.load()) { g_probeTarget = tb; g_refindA = true; }   // explorer restarted the taskbar
             RECT r{}; if (tb) GetWindowRect(tb, &r);
-            // Apps opening or closing move the Start button on a centered taskbar without the taskbar itself
-            // changing, so its position is checked every tick too.
-            int startWas = g_startLeft;
-            if (!EqualRect(&r, &g_lastTaskbar) || g_hiddenForFullscreen || (g_set.hideFullscreen && FullscreenAppRunning()) ||
-                (tb && TaskbarHidden(tb, r)) || !IsWindowVisible(h) || (tb && StartButtonLeft(tb, false) != startWas))
+            if (!EqualRect(&r, &g_lastTaskbar) || g_hiddenForFullscreen || (g_set.hideFullscreen && g_fullscreenA.load()) ||
+                (tb && TaskbarHidden(tb, r)) || !IsWindowVisible(h))
                 Place();
-            else SetWindowPos(h, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE);  // stay above the taskbar
+            else KeepOnTop(tb);
         } else if (wp == TIMER_ANIM) {
             if (g_animating) AnimStep(); else KillTimer(h, TIMER_ANIM);
         } else if (wp == TIMER_CLICK && g_expanded) {
@@ -1011,6 +1081,9 @@ static LRESULT CALLBACK WndProc(HWND h, UINT msg, WPARAM wp, LPARAM lp) {
             wasDown = down;
         }
         return 0;
+    case WM_APP_PROBE:   // Start moved or a fullscreen app came or went
+        Place();
+        return 0;
     case WM_APP_RELOAD:
         if (wp == 1) { DestroyWebView(); CreateWebView(); }
         else Navigate();
@@ -1023,12 +1096,17 @@ static LRESULT CALLBACK WndProc(HWND h, UINT msg, WPARAM wp, LPARAM lp) {
     case WM_CLOSE: DestroyWindow(h); return 0;
     case WM_DESTROY:
         KillTimer(h, TIMER_POS); KillTimer(h, TIMER_CLICK); KillTimer(h, TIMER_ANIM);
+        if (g_winEventHook) { UnhookWinEvent(g_winEventHook); g_winEventHook = nullptr; }
         DestroyWebView();
         g_hwnd = nullptr;
         PostQuitMessage(0);
         return 0;
     }
     return DefWindowProcW(h, msg, wp, lp);
+}
+
+static void CALLBACK OnForeground(HWINEVENTHOOK, DWORD, HWND, LONG, LONG, DWORD, DWORD) {
+    KeepOnTop(Taskbar());
 }
 
 static DWORD WINAPI WidgetThread(LPVOID) {
@@ -1051,18 +1129,25 @@ static DWORD WINAPI WidgetThread(LPVOID) {
     RegisterClassW(&wc);
     // No redirection bitmap: the window itself draws nothing, so the page's transparent parts show the taskbar.
     DWORD ex = WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE | (g_set.background == L"transparent" ? WS_EX_NOREDIRECTIONBITMAP : 0);
+    // Not owned by the taskbar. An owned window shares the taskbar's input queue, and so does the web view's
+    // browser process through it, so every time the page reloaded or the web view was busy, the whole taskbar
+    // froze until it finished. KeepOnTop keeps it above the taskbar instead.
     g_hwnd = CreateWindowExW(ex, wc.lpszClassName, L"SHUTOUT",
-                             WS_POPUP | WS_CLIPCHILDREN, 0, 0, 100, 48, tb /* owned by the taskbar: stays above it */, nullptr, wc.hInstance, nullptr);
+                             WS_POPUP | WS_CLIPCHILDREN, 0, 0, 100, 48, nullptr, nullptr, wc.hInstance, nullptr);
     if (!g_hwnd) { Wh_Log(L"CreateWindow failed: %lu", GetLastError()); CoUninitialize(); return 0; }
     ApplyBackdrop(g_hwnd);
+    StartProbe(tb);
     Place();
     CreateWebView();
     SetTimer(g_hwnd, TIMER_POS, POS_MS, nullptr);
+    // Clicking the taskbar brings it forward over the bar: put the bar back on top right away. Out-of-context
+    // events are queued to this thread, so explorer never waits for this.
+    g_winEventHook = SetWinEventHook(EVENT_SYSTEM_FOREGROUND, EVENT_SYSTEM_FOREGROUND, nullptr, OnForeground,
+                                     GetCurrentProcessId(), 0, WINEVENT_OUTOFCONTEXT | WINEVENT_SKIPOWNTHREAD);
 
     MSG m;
     while (GetMessageW(&m, nullptr, 0, 0) > 0) { TranslateMessage(&m); DispatchMessageW(&m); }
-    ReleaseStartEls();
-    if (g_uia) { g_uia->Release(); g_uia = nullptr; }
+    StopProbe();
     UnregisterClassW(wc.lpszClassName, wc.hInstance);
     CoUninitialize();
     return 0;
@@ -1082,7 +1167,7 @@ void Wh_ModUninit() {
     Wh_Log(L"SHUTOUT taskbar: uninit");
     if (g_hwnd) PostMessageW(g_hwnd, WM_CLOSE, 0, 0);
     else if (g_threadId) PostThreadMessageW(g_threadId, WM_QUIT, 0, 0);
-    if (g_thread) { WaitForSingleObject(g_thread, 5000); CloseHandle(g_thread); g_thread = nullptr; }
+    if (g_thread) { WaitForSingleObject(g_thread, 25000); CloseHandle(g_thread); g_thread = nullptr; }
     if (g_loader) { FreeLibrary(g_loader); g_loader = nullptr; }
 }
 
