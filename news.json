@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-12T17:20:32.000Z",
+ "updated": "2026-12-12T17:30:34.417Z",
  "articles": [
+  {
+   "title": "This Date In Transactions History: The 2015 Ken Giles Trade",
+   "link": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-2015-ken-giles-trade.html",
+   "date": "2026-12-12T17:22:23.000Z",
+   "teams": [
+    "HOU",
+    "PHI"
+   ],
+   "body": [
+    "On this day in 2015, the Astros and Phillies officially announced a trade sending flamethrowing reliever Ken Giles to Houston. Philadelphia parted with Giles and infielder Jonathan Arauz in exchange for five players. Those were right-hander Vince Velasquez, lefty Brett Oberholtzer, righty Thomas Eshelman, right-hander (and former No. 1 overall pick) Mark Appel, and righty Harold Arauz (no relation to Jonathan).",
+    "At the time, the Astros had just emerged from their years-long rebuild to post an 86-76 record and claim an AL Wild Card spot. They dispatched the Yankees in the Wild Card Game but lost their five-game Division Series matchup against the Royals (who as it turns out, were pretty good that year). Early playoff exit aside, Houston had put together an excellent young core of Jose Altuve, Carlos Correa, George Springer, and Dallas Keuchel. They were well-positioned to dominate the AL West for the better part of the next decade.",
+    "One thing the Astros didn’t have was velocity in the bullpen. In 2015, Houston’s relievers were actually a top 10 group by ERA (3.27), strikeout rate (24.8%), and fWAR (4.6). However, they were generally soft-tossers. Closer Luke Gregerson averaged 89.2 mph on his four-seam fastball. Will Harris, Tony Sipp, Pat Neshek (a submarine guy), and Chad Qualls weren’t lighting up the radar guns either. Only one qualified Astros reliever, Josh Fields, sat comfortably in the mid-90s. He was more of a middle reliever than a leverage option."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/ken-giles-astros-main-2017-1024x739.jpg",
+   "players": [
+    [
+     "Vince Velasquez",
+     592826
+    ],
+    [
+     "Jose Altuve",
+     514888
+    ],
+    [
+     "Carlos Correa",
+     621043
+    ],
+    [
+     "George Springer",
+     543807
+    ]
+   ]
+  },
   {
    "title": "How The MLB Minimum Salary Has Changed With Each New CBA",
    "link": "https://www.mlbtraderumors.com/2026/12/how-the-mlb-minimum-salary-has-changed-with-each-new-cba-2.html",
@@ -262,19 +295,6 @@
      571448
     ]
    ]
-  },
-  {
-   "title": "There’s No Offseason: Get A Free $650 Starter Pack With Rapsodo PRO 2.0 Or PRO 3.0 (Sponsored)",
-   "link": "https://www.mlbtraderumors.com/2026/12/theres-no-offseason-get-a-free-650-starter-pack-with-rapsodo-pro-2-0-or-pro-3-0-sponsored.html",
-   "date": "2026-12-11T14:49:15.000Z",
-   "teams": [],
-   "body": [
-    "Rapsodo has been the industry standard for advancing sports through data and technology for years. For the most serious competitors, there’s no such thing as an offseason, and Rapsodo is offering a limited-time deal to help you take your winter training to the next level.",
-    "The Rapsodo 2.0 and 3.0 are the best technology on the market for individuals or teams looking to take their game to the next level. Velocity, spin rate, spin efficiency, vertical and horizontal break, and many more data points can be measured from the mound for pitchers looking to make adjustments. The ability to log these results allows pitchers to track their adjustments over long periods. Establishing a baseline of measurements allows them to see what’s changed as on-field performance improves or declines.",
-    "For hitters, Rapsodo offers 3D ball flight visualization to show exactly where batted balls are headed on a full-sized field. Spray charts and launch grids log and track batted ball tendencies to map out where your best swing lives. Paired with measuring launch angles and exit velocities, the Rapsodo PRO has all of the tools you need to optimize your swing whether you’re in the cage or on a full-sized field."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/Rapsodo®-Sports-Performance-Analytics-Technology-12-11-2026_08_48_AM.png",
-   "players": []
   },
   {
    "title": "Red Sox Sign Nash Walters To Minor League Deal",
@@ -7729,29 +7749,6 @@
    ]
   },
   {
-   "title": "Astros, Blue Jays, Padres Interested In Randy Arozarena",
-   "link": "https://www.mlbtraderumors.com/2026/11/astros-blue-jays-padres-interested-in-randy-arozarena.html",
-   "date": "2026-11-23T05:02:32.000Z",
-   "teams": [
-    "HOU",
-    "SD",
-    "TOR"
-   ],
-   "body": [
-    "The Astros, Blue Jays, and Padres are among the teams “monitoring” Randy Arozarena’s market, according to reporter Francys Romero. This trio of clubs joins the Orioles, Phillies, and Yankees as teams linked to the free agent outfielder to date.",
-    "Arozarena hits the open market in advance of his age-32 season, and on the heels of a fantastic 2026 that saw the outfielder hit.281/.381/.484 with 26 homers over 670 plate appearance for the Mariners. The three slash category numbers and Arozrena’s 151 wRC+ were all career bests, and he also stole 26 bases in 34 attempts. This performance earned Arozarena an eighth-place finish in AL MVP voting, as well as a Silver Slugger Award and his third career All-Star nod.",
-    "As noted in our breakdown of Arozarena in MLBTR’s top 50 free agent rankings, his bat speed fell off sharply in 2026. Between that troubling number, the decent amount of swing-and-miss in his game, and his defensive limitations as a left field-only player, Arozarena has his share of flaws, beyond the fact that he has generally been more of a solid player than the superstar he appeared to be in 2026.",
-    "Still, this didn’t keep Arozarena from landing the fifth spot in our top 50, and he was projected to sign a four-year, $100MM contract. This is significantly lower than the six-year, $150MM deal Arozarena and agent Scott Boras are reportedly hoping to land, though aiming high is a natural part of the negotiation process."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/RandyArozarena-1024x683.jpg",
-   "players": [
-    [
-     "Randy Arozarena",
-     668227
-    ]
-   ]
-  },
-  {
    "title": "Rockies Hire Scott Servais For Front Office Role",
    "link": "https://www.mlbtraderumors.com/2026/11/rockies-hire-scott-servais-for-front-office-role.html",
    "date": "2026-11-22T21:45:52.000Z",
@@ -7815,9 +7812,9 @@
    "link": "https://www.mlbtraderumors.com/2026/11/padres-mariners-phillies-interested-in-jarren-duran.html",
    "date": "2026-11-22T15:54:01.000Z",
    "teams": [
+    "SEA",
     "PHI",
-    "SD",
-    "SEA"
+    "SD"
    ],
    "body": [
     "The Red Sox are known to be actively shopping outfielder Jarren Duran since the recent GM Meetings. Duran appears to be drawing interest from a few clubs, with Chris Cotillo and Sean McAdam of MassLive naming the Padres, Mariners, and Phillies as clubs who have done due diligence on him. That brings the number of confirmed suitors for Duran to four, including the Cubs, whose interest was previously reported. Cotillo and McAdam also list the Diamondbacks, Angels, and Astros as speculative fits.",
