@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-12T15:10:29.528Z",
+ "updated": "2026-12-12T15:20:32.856Z",
  "articles": [
+  {
+   "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
+   "link": "https://www.mlbtraderumors.com/2026/12/tigers-agree-to-minor-league-deals-with-dylan-moore-joey-estes.html",
+   "date": "2026-12-12T15:19:29.000Z",
+   "teams": [
+    "DET"
+   ],
+   "body": [
+    "The Tigers have brought in a pair of depth options, signing utility player Dylan Moore and right-hander Joey Estes to minor league deals. The Moore deal was reported by The Athletic’s Will Sammon. FanSided’s Robert Murray had the news of Estes’ contract. Both are presumably assigned to Triple-A Toledo.",
+    "The 34-year-old Moore is a veteran of eight big league seasons. He debuted with the Mariners in 2019 and spent his first six-plus seasons in Seattle. He found some success in a part-time capacity while hitting for low averages and decent pop. From 2022-24, Moore batted.209/.331/.384 in 861 plate appearances. He had 23 home runs in that span and a 112 wRC+ overall. He also had a 129 wRC+ against left-handers, indicating Moore was 29% better than the average hitter when he had the platoon advantage.",
+    "The Mariners signed Moore to a three-year, $8.875MM extension entering the 2023 season. The first two seasons of that deal were fine enough, as Moore accumulated 2.9 fWAR in 202 games, but his luck ran dry in 2025. He’d been an above-average hitter for three straight years but slipped to a 79 wRC+ in his first 213 plate appearances in’25 amidst a surge in strikeouts. Seattle released him that August.",
+    "The Rangers picked him up on a minor league deal, and Moore appeared in 18 big league games down the stretch. In contrast, he only played 15 games for the Phillies in 2026, going 0-for-15 with six strikeouts. Moore was better but not great with Triple-A Lehigh Valley, putting up an 84 wRC+ with a more manageable 26.3% strikeout rate."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/dylan-moore-phillies-2026-1024x707.jpg",
+   "players": [
+    [
+     "Dylan Moore",
+     664238
+    ],
+    [
+     "Joey Estes",
+     683155
+    ]
+   ]
+  },
   {
    "title": "The Opener: Angels, Refsnyder, Winter Festivities",
    "link": "https://www.mlbtraderumors.com/2026/12/the-opener-angels-refsnyder-winter-festivities.html",
@@ -249,19 +274,6 @@
     "For hitters, Rapsodo offers 3D ball flight visualization to show exactly where batted balls are headed on a full-sized field. Spray charts and launch grids log and track batted ball tendencies to map out where your best swing lives. Paired with measuring launch angles and exit velocities, the Rapsodo PRO has all of the tools you need to optimize your swing whether you’re in the cage or on a full-sized field."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/Rapsodo®-Sports-Performance-Analytics-Technology-12-11-2026_08_48_AM.png",
-   "players": []
-  },
-  {
-   "title": "MLBPA Rejects MLB Proposal For Shorter Season, Expanded Playoffs",
-   "link": "https://www.mlbtraderumors.com/2026/12/mlbpa-rejects-mlb-proposal-for-shorter-season-expanded-playoffs.html",
-   "date": "2026-12-11T03:59:02.000Z",
-   "teams": [],
-   "body": [
-    "MLB and the MLB Players Association had another negotiating session today as they attempt to work out a new collective bargaining agreement. According to Jesse Rogers of ESPN and Bob Nightengale of USA Today, the union rejected the league’s proposal for a shorter regular season and expanded playoffs. The sides apparently made some progress on minor issues related to discipline and investigations, though no details have been reported there.",
-    "Back in October, the league proposed reducing the regular season schedule from 162 games to 154. The season had previously been 154 games for much of the early 20th century. It was lengthened to 162 in 1962 and has been at that number since, apart from special circumstances such as a pandemic or labor dispute. MLB’s recent proposal to revert back to 154 would have been accompanied by the expansion of the Division Series playoff round from five games to seven. The proposal also would have seen higher-seeded teams pick their opponents in the Wild Card and Division Series rounds.",
-    "The league framed their pitch as a player safety measure, as a shorter schedule could lead to more days off, including in the playoffs. But the real appeal from ownership side would have been the extra revenue generated from adding playoff games."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/rob-manfred-commissioner-mlb-1024x683.jpg",
    "players": []
   },
   {
@@ -7422,27 +7434,6 @@
     [
      "Michael Busch",
      683737
-    ]
-   ]
-  },
-  {
-   "title": "Tigers Interested In Bryan Abreu",
-   "link": "https://www.mlbtraderumors.com/2026/11/tigers-interested-in-bryan-abreu.html",
-   "date": "2026-11-24T21:51:23.000Z",
-   "teams": [
-    "DET"
-   ],
-   "body": [
-    "The Tigers are interested in free agent reliever Bryan Abreu, reports Evan Petzold, though Petzold notes that the two sides are currently at an impasse because Abreu is looking for a multi-year deal while the club would prefer to keep an arrangement to one year.",
-    "Abreu, 30 in April, has a very strong track record but is coming off a down year. From 2022 to 2025, he tossed 281 2/3 innings for the Astros with a 2.30 earned run average. His 10.4% walk rate in that time was a bit high but he punched out 34.3% of batters faced. Among MLB pitchers who logged at least 240 innings in that four-year window, Abreu’s strikeout rate was the very best. He earned 15 saves and 95 holds in that time.",
-    "But as mentioned, 2026 was a challenge for him. His 3.73 ERA wasn’t disastrous but he danced around some serious control issues. He walked 41 of the 268 batters he faced, an awful 15.3% clip. He also hit five batters, meaning 17.1% of opponents got a free trip to first base. He uncorked seven wild pitches to boot.",
-    "He did rein things in a bit after an atrocious start. Through 11 1/3 innings, he had walked 26.2% of batters faced. By the time he was up to 20 1/3 innings on the year, his walk rate was still all the way up at 23.5% and he had a 7.52 ERA. He then had a strong 1.91 ERA the rest of the way while walking 10.2% of opponents in his final 42 1/3 innings. That walk rate was above average but in line with Abreu’s dominant seasons."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/BryanAbreu-2026-1024x683.jpg",
-   "players": [
-    [
-     "Bryan Abreu",
-     650556
     ]
    ]
   },
