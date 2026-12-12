@@ -17,11 +17,15 @@ https://polarable.github.io/XENEON_MLB/bar/.
 - Player names and **Open in SHUTOUT** open the page in the installed app, or in your browser. See **App command** in the Details tab to send them to the app.
 
 ## How it works
-The mod starts a thread inside explorer.exe. That thread creates a small window owned by the taskbar, so the
-window always stays above it, and hosts WebView2 inside it. The page tells the mod how tall to be: the
+The mod starts a thread inside explorer.exe. That thread creates a small always-on-top window and hosts
+WebView2 inside it. The window is deliberately not owned by the taskbar: an owned window shares the taskbar's
+input queue, so before 1.5.0 the whole taskbar froze whenever the page reloaded. The mod puts the window back
+above the taskbar whenever the taskbar comes forward instead. Anything that has to ask explorer something
+slow (where the Start button is, whether a fullscreen app is running) runs on a separate background thread
+that backs off when explorer is busy, so the window thread never waits on the taskbar either. The page tells the mod how tall to be: the
 taskbar's height while collapsed, or the open view's height. The window grows upward from the taskbar. A
 quarter-second timer keeps the window lined up with the taskbar, and hides it while the taskbar is
 auto-hidden or while a fullscreen app or game is running. On a centered taskbar the Start button moves left
-as apps open, so the timer also watches where Start is (through UI Automation) and slides the bar narrower
+as apps open, so the timer also watches where Start is (through UI Automation, on the background thread) and slides the bar narrower
 or wider to match, with a short ease-out. When there isn't room for at least 160 px it tucks away entirely
 and slides back once apps close.
