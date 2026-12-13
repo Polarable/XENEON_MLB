@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T23:40:30.681Z",
+ "updated": "2026-12-13T23:50:31.320Z",
  "articles": [
+  {
+   "title": "Braves Sign Jose Leclerc, Luke Williams To Minor League Deals",
+   "link": "https://www.mlbtraderumors.com/2026/12/braves-sign-jose-leclerc-luke-williams-to-minor-league-deals.html",
+   "date": "2026-12-13T23:47:53.000Z",
+   "teams": [
+    "ATL"
+   ],
+   "body": [
+    "The Braves signed right-hander Jose Leclerc and utilityman Luke Williams to minor league contracts prior to the lockout, according to both players’ official MLB.com profile pages. ESPN’s Enrique Rojas reported that Leclerc’s deal includes an invitation to Atlanta’s big league spring camp, and it can be assumed that Williams will be another non-roster invite.",
+    "Leclerc turns 33 later this week, and the former staple of the Rangers bullpen is looking to return to the majors after injuries ruined his last two seasons. The righty signed a one-year, $10MM free agent deal with the Athletics during the 2024-25 offseason, but Leclerc pitched in only 10 games before a lat strain sent him to the injured list, and he hasn’t pitched in a big league game since April 22, 2025.",
+    "The lat strain led to a shoulder surgery in July 2025, and Leclerc didn’t get back to action until a minor league rehab assignment with the Padres almost a full year later. Leclerc had a 7.77 ERA in 24 1/3 innings at four different Padres affiliates, and naturally this wasn’t enough for San Diego to call him up to the active roster. That minor league deal with the Padres has now been followed by this minors deal with the Braves, as Leclerc joins several other NRI pitchers in camp battling for roster spots."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/07/USATSI_25941101-1024x683.jpg",
+   "players": [
+    [
+     "Jose Leclerc",
+     600917
+    ],
+    [
+     "Luke Williams",
+     663897
+    ]
+   ]
+  },
   {
    "title": "Mariners Sign Korey Lee, Steward Berroa, Eiberson Castellano To Minors Deals",
    "link": "https://www.mlbtraderumors.com/2026/12/mariners-sign-korey-lee-steward-berroa-eiberson-castellano-to-minors-deals.html",
@@ -8591,12 +8615,12 @@
    "link": "https://www.mlbtraderumors.com/2026/11/mlbtr-podcast-jake-bauers-ryan-jeffers-dustin-may-reliever-deals-and-more.html",
    "date": "2026-11-19T15:35:25.000Z",
    "teams": [
+    "MIL",
     "ATL",
     "BOS",
     "CWS",
     "DET",
     "KC",
-    "MIL",
     "MIN",
     "NYY",
     "SEA"
