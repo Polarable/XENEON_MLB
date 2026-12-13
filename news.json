@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-13T05:00:36.092Z",
+ "updated": "2026-12-13T05:10:29.332Z",
  "articles": [
+  {
+   "title": "Nine Teams Combine For Record $502.9MM In Luxury Tax Bills",
+   "link": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
+   "date": "2026-12-13T04:59:57.000Z",
+   "teams": [
+    "ATL",
+    "BOS",
+    "CHC",
+    "LAD",
+    "NYM",
+    "NYY",
+    "PHI",
+    "SD",
+    "TOR"
+   ],
+   "body": [
+    "The nine teams who exceeded the $244MM luxury tax threshold in 2026 will combine for a total tax bill of $502.9MM, MLB Trade Rumors’ Tim Dierkes reports. This is far and away the largest amount of tax money ever collected in the Competitive Balance Tax era, easily surpassing the approximate $402.6MM bill amassed in 2025.",
+    "The Dodgers, Mets, Yankees, Phillies, Blue Jays, Padres, Red Sox, Cubs, and Braves were the nine teams who exceeded $244MM tax threshold in 2026. MLBTR’s Payroll Tracker had estimated total tax bill at roughly $496.1MM rather than $502.9MM, but it is worth remembering that the official league calculations are based on the full breadth of internal payroll data. It isn’t surprising, therefore, that Ethan Hullihen’s projections (or projections from such other outlets as Cot’s Baseball Contracts, Sportico, RosterResource, etc.) all slightly vary based on available information.",
+    "Teams are taxed at increasingly large surcharges based on how much they spend over the initial $244MM penalty threshold, and the next three thresholds ($264MM, $284MM, and $304MM). If a club’s CBT number is less than $264MM but more than $244MM, a 20% tax is assessed on every dollar spent in the overage. That tax rises to 32% for figures in the $264MM-$284MM range, 62.5% for figures in the $284MM-$304MM range, and 80% for any dollar beyond $304MM."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/09/ShoheiOhtani-1-1024x683.jpg",
+   "players": []
+  },
   {
    "title": "Rays To Sign Ryan Borucki To Minors Deal",
    "link": "https://www.mlbtraderumors.com/2026/12/rays-to-sign-ryan-borucki-to-minors-deal.html",
@@ -58,29 +81,6 @@
      621114
     ]
    ]
-  },
-  {
-   "title": "Nine Teams Combine For Record $502.9MM In Luxury Tax Bills",
-   "link": "https://www.mlbtraderumors.com/2026/12/nine-teams-combine-for-record-502-9mm-in-luxury-tax-bills.html",
-   "date": "2026-12-12T23:27:57.000Z",
-   "teams": [
-    "ATL",
-    "BOS",
-    "CHC",
-    "LAD",
-    "NYM",
-    "NYY",
-    "PHI",
-    "SD",
-    "TOR"
-   ],
-   "body": [
-    "The nine teams who exceeded the $244MM luxury tax threshold in 2026 will combine for a total tax bill of $502.9MM, MLB Trade Rumors’ Tim Dierkes reports. This is far and away the largest amount of tax money ever collected in the Competitive Balance Tax era, easily surpassing the approximate $402.6MM bill amassed in 2025.",
-    "The Dodgers, Mets, Yankees, Phillies, Blue Jays, Padres, Red Sox, Cubs, and Braves were the nine teams who exceeded $244MM tax threshold in 2026. MLBTR’s Payroll Tracker had estimated total tax bill at roughly $496.1MM rather than $502.9MM, but it is worth remembering that the official league calculations are based on the full breadth of internal payroll data. It isn’t surprising, therefore, that Ethan Hullihen’s projections (or projections from such other outlets as Cot’s Baseball Contracts, Sportico, RosterResource, etc.) all slightly vary based on available information.",
-    "Teams are taxed at increasingly large surcharges based on how much they spend over the initial $244MM penalty threshold, and the next three thresholds ($264MM, $284MM, and $304MM). If a club’s CBT number is less than $264MM but more than $244MM, a 20% tax is assessed on every dollar spent in the overage. That tax rises to 32% for figures in the $264MM-$284MM range, 62.5% for figures in the $284MM-$304MM range, and 80% for any dollar beyond $304MM."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/09/ShoheiOhtani-1-1024x683.jpg",
-   "players": []
   },
   {
    "title": "Tigers Agree To Minor League Deals With Dylan Moore, Joey Estes",
