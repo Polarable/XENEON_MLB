@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-14T04:20:30.885Z",
+ "updated": "2026-12-14T04:30:39.711Z",
  "articles": [
+  {
+   "title": "Braves To Hire Ramón Vázquez As Minor League Coach",
+   "link": "https://www.mlbtraderumors.com/2026/12/braves-to-hire-ramon-vazquez-as-minor-league-coach.html",
+   "date": "2026-12-14T04:20:36.000Z",
+   "teams": [
+    "ATL"
+   ],
+   "body": [
+    "The Braves are adding Ramón Vázquez to the coaching staff, per Chris Cotillo of MassLive.com. Vázquez will take on a minor league coaching position, as relayed by Jesus Cano of The Athletic.",
+    "Vázquez had spent the past eight years coaching for the Red Sox heading into this season. He first came aboard in 2018 in an analyst role. He served as first base coach beginning in 2021. Vázquez was promoted to bench coach in 2023. He operated as the right-hand man to Alex Cora until April of this year.",
+    "Boston fired Cora and several coaches about a month into the 2026 campaign. Vázquez was among those let go by the organization. The Red Sox also parted ways with hitting coaches Peter Fatse and Dillon Lawson, defensive coach Kyle Hudson, and hitting strategist Joe Cronin. Fatse and Cronin (Phillies), Lawson (Marlins), and Hudson (Tigers) have all found new teams this offseason. Vázquez now joins them in landing another gig.",
+    "The 50-year-old Vázquez played nine seasons in the big leagues. His nomadic career included stops with the Mariners, Padres, Red Sox, Guardians, Rangers, and Pirates. Vázquez appeared in 696 games while bouncing around the infield for a half-dozen clubs.",
+    "The Twins asked to interview Vázquez for their managerial vacancy last winter. He was one of the first names that emerged in the search to replace Rocco Baldelli. The job ultimately went to Derek Shelton, but Vázquez was at least somewhat in the mix. He’ll now take his expertise to Atlanta’s organization."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/BravesLogo-1024x683.jpg",
+   "players": []
+  },
   {
    "title": "Giants Acquire International Bonus Money From Yankees",
    "link": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
@@ -8223,10 +8240,10 @@
    "link": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
    "date": "2026-11-20T22:17:08.000Z",
    "teams": [
-    "ATL",
-    "ARI",
-    "CHC",
     "CIN",
+    "ARI",
+    "ATL",
+    "CHC",
     "COL",
     "LAD",
     "NYM",
