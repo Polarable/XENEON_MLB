@@ -1,13 +1,69 @@
 {
- "updated": "2026-12-14T22:10:35.527Z",
+ "updated": "2026-12-14T22:20:33.036Z",
  "articles": [
   {
-   "title": "Trade Rumors Front Office Subscriber Chat, Today 3pm CT",
+   "title": "Mets Notes: Iglesias, Vesia, Phillips",
+   "link": "https://www.mlbtraderumors.com/2026/12/mets-notes-iglesias-vesia-phillips.html",
+   "date": "2026-12-14T22:10:06.000Z",
+   "teams": [
+    "NYM"
+   ],
+   "body": [
+    "The Mets were busy in overhauling their bullpen before the lockout but the dominos might have fallen in a different way. A report from Will Sammon and Tim Britton of The Athletic notes that they also showed some interest in Evan Phillips and Jonathan Loáisiga, who signed with the Braves and Yankees, respectively. The interest in Loáisiga was previously reported. The report also notes that the club would have gone after Raisel Iglesias if they had failed to sign Alex Vesia. The Mets were connected to Iglesias just before the lockout was implemented.",
+    "Going into the offseason, the Mets had the bullpen as a priority, which makes plenty of sense. They went into last year’s deadline as sellers and sent Luke Weaver, A.J. Minter, Brooks Raley and Huascar Brazobán out of town. Kodai Senga got some chances in leverage situations late in the year but he will get a chance to retake a rotation spot next year. That left the Mets opening the offseason with an on-paper bullpen composed of guys who were either coming off challenging seasons or lacking in experience or both.",
+    "Understandably, the club was connected to most available relief arms in the pre-lockout portion of the offseason, though they reportedly didn’t go after Adrián Morejón because he was connected to a qualifying offer. As a club that paid the competitive balance tax in 2026, the Mets would have had to forfeit their second- and fifth-best draft picks as well as $1MM of international bonus pool space if they had signed Morejón."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/04/raisel-iglesias-braves-closer-1024x685.jpg",
+   "players": [
+    [
+     "Evan Phillips",
+     623465
+    ],
+    [
+     "Jonathan Loáisiga",
+     642528
+    ],
+    [
+     "Raisel Iglesias",
+     628452
+    ],
+    [
+     "Alex Vesia",
+     681911
+    ],
+    [
+     "Luke Weaver",
+     596133
+    ],
+    [
+     "A.J. Minter",
+     621345
+    ],
+    [
+     "Brooks Raley",
+     548384
+    ],
+    [
+     "Huascar Brazobán",
+     623211
+    ],
+    [
+     "Kodai Senga",
+     673540
+    ],
+    [
+     "Adrián Morejón",
+     670970
+    ]
+   ]
+  },
+  {
+   "title": "Trade Rumors Front Office Subscriber Chat Transcript",
    "link": "https://www.mlbtraderumors.com/2026/12/trade-rumors-front-office-subscriber-chat-today-3pm-ct-32.html",
    "date": "2026-12-14T20:00:56.000Z",
    "teams": [],
    "body": [
-    "MLBTR’s Steve Adams is hosting a live chat today at 3pm CT, exclusively for Trade Rumors Front Office subscribers.",
+    "MLBTR’s Steve Adams hosted a live chat today, exclusively for Trade Rumors Front Office subscribers.",
     "Finish This Article Subscribe to keep reading and unlock all Front Office benefits.",
     "UNLOCK FRONT OFFICE UNLOCK FRONT OFFICE 100% Money-Back Guarantee",
     "Explore All Front Office Benefits",
@@ -25,7 +81,7 @@
    "date": "2026-12-14T19:10:58.000Z",
    "teams": [],
    "body": [
-    "Do you support the introduction of a salary cap and floor in Major League Baseball? Yes No Vote Vote to see results No 51% (5,004) Yes 49% (4,882) Total votes: 9,886"
+    "Do you support the introduction of a salary cap and floor in Major League Baseball? Yes No Vote Vote to see results No 51% (5,133) Yes 49% (5,031) Total votes: 10,164"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
    "players": []
@@ -5505,8 +5561,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/mariners-claim-jack-anderson-waivers-mets.html",
    "date": "2026-11-30T18:22:28.000Z",
    "teams": [
-    "NYM",
-    "SEA"
+    "SEA",
+    "NYM"
    ],
    "body": [
     "The Mariners have claimed righty Jack Anderson off waivers from the Mets, reports Anthony DiComo of MLB.com. New York designated him for assignment last week. Seattle has multiple vacancies on the 40-man roster, so a corresponding move won’t be necessary.",
