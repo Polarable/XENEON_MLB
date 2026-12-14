@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-14T00:30:36.263Z",
+ "updated": "2026-12-14T00:40:31.473Z",
  "articles": [
+  {
+   "title": "Royals Sign Austin Slater To Minors Contract",
+   "link": "https://www.mlbtraderumors.com/2026/12/royals-sign-austin-slater-to-minors-contract.html",
+   "date": "2026-12-14T00:38:05.000Z",
+   "teams": [
+    "KC"
+   ],
+   "body": [
+    "The Royals have signed outfielder Austin Slater to a minor league deal, The Kansas City Star’s Jaylon Thompson reports. Slater’s contract includes an invitation to the Royals’ Major League spring camp."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/06/austin-slater-rays-1024x688.jpg",
+   "players": [
+    [
+     "Austin Slater",
+     596103
+    ]
+   ]
+  },
   {
    "title": "Braves Sign Jose Leclerc, Luke Williams To Minor League Deals",
    "link": "https://www.mlbtraderumors.com/2026/12/braves-sign-jose-leclerc-luke-williams-to-minor-league-deals.html",
@@ -327,25 +345,6 @@
     [
      "Rafael Montero",
      606160
-    ]
-   ]
-  },
-  {
-   "title": "NPB’s Yokohama BayStars Sign Carlos Hernandez",
-   "link": "https://www.mlbtraderumors.com/2026/12/npbs-yokohama-baystars-sign-carlos-hernandez.html",
-   "date": "2026-12-12T21:10:53.000Z",
-   "teams": [],
-   "body": [
-    "The Yokohama DeNA BayStars of Nippon Professional Baseball have signed right-hander Carlos Hernandez, according to a Sanspo report (Japanese language link). Hernandez elected minor league free agency in October after he was outrighted off the Guardians’ roster during the season without being returned to the 40-man roster.",
-    "2026 was a trying year for Hernandez, as he fractured both his right leg and left arm in a car accident last January. He was able to return to the field on a minor league rehab assignment with the Guards’ rookie league team in July, and logged two Major League appearances in the form of three innings of 6.00 ERA ball with Cleveland in September.",
-    "This two-game stint made it seven consecutive seasons of MLB action for Hernandez, who broke in as a rookie with the Royals in 2020. The right-hander has a 5.14 ERA over 302 2/3 career innings with the Royals, Phillies, Tigers, and Guardians, working primarily as a reliever after getting some looks in Kansas City’s rotation in 2021-22.",
-    "Hernandez has consistently thrown in the upper 90s, and his four-seamer averaged 96.5mph in the minors this season and 98.4mph in his two-game cup of coffee with the Guardians. This velocity hasn’t translated to many missed bats, however, as Hernandez has a modest 20.1% strikeout rate over his big league career. Control has also been a concern, as evidenced by the righty’s 11.1% walk rate."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/CarlosHernandez-Guardians2026-1024x683.jpg",
-   "players": [
-    [
-     "Carlos Hernandez",
-     672578
     ]
    ]
   },
@@ -8495,9 +8494,9 @@
    "link": "https://www.mlbtraderumors.com/2026/11/yankees-notes-garcia-bohm-hyde.html",
    "date": "2026-11-19T18:55:52.000Z",
    "teams": [
+    "SEA",
     "KC",
     "NYY",
-    "SEA",
     "TB"
    ],
    "body": [
