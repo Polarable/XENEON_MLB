@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-15T18:30:37.177Z",
+ "updated": "2026-12-15T18:40:36.727Z",
  "articles": [
+  {
+   "title": "MLBTR Demographic Poll: Age",
+   "link": "https://www.mlbtraderumors.com/2026/12/mlbtr-demographic-poll-age.html",
+   "date": "2026-12-15T18:36:47.000Z",
+   "teams": [],
+   "body": [
+    "Throughout the lockout, we’ll be running daily polls at MLBTR. Perhaps fittingly, we started yesterday with a straightforward question of whether readers are in favor of or against the implementation of a salary cap/floor system.",
+    "This wave of daily weekday polls at MLBTR will include primarily baseball-related topics — some serious, some more lighthearted — but will also include some polls seeking info about MLBTR usage, demographics, etc. Today, it’s the latter:",
+    "How old are you? Under 18 18-24 25-34 35-44 45-54 55-64 65-74 75 or older Vote Vote to see results 35-44 25% (40) 25-34 20% (31) 45-54 18% (28) 55-64 13% (21) 65-74 9% (15) 18-24 8% (13) 75 or older 4% (7) Under 18 2% (3) Total votes: 158"
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2015/06/MLBTR-image-325x325.png",
+   "players": []
+  },
   {
    "title": "Giants Acquire International Bonus Money From Yankees",
    "link": "https://www.mlbtraderumors.com/2026/12/giants-acquire-international-bonus-money-from-yankees.html",
@@ -88,7 +101,7 @@
    "date": "2026-12-15T03:59:58.000Z",
    "teams": [],
    "body": [
-    "Do you support the introduction of a salary cap and floor in Major League Baseball? Yes No Vote Vote to see results Yes 54% (14,618) No 46% (12,444) Total votes: 27,062"
+    "Do you support the introduction of a salary cap and floor in Major League Baseball? Yes No Vote Vote to see results Yes 54% (14,668) No 46% (12,477) Total votes: 27,145"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
    "players": []
