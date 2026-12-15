@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-15T16:50:34.016Z",
+ "updated": "2026-12-15T17:00:46.702Z",
  "articles": [
+  {
+   "title": "Live Chat With MLB Pitcher Robert Stock",
+   "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-mlb-pitcher-robert-stock.html",
+   "date": "2026-12-15T16:53:56.000Z",
+   "teams": [
+    "ATH",
+    "BOS",
+    "CHC",
+    "NYM",
+    "SD"
+   ],
+   "body": [
+    "The winding road of Robert Stock’s big league career has passed through many places. He was on the prospect radar from a young age, with Baseball America ranking him the best 13-year-old in the country in 2003. He played high school ball in Agoura Hills, California and then college ball with the University of Southern California, serving as both a pitcher and a catcher.",
+    "The Cardinals took him with a second round pick in 2009. He worked as a catcher through 2011 but then the Cards converted him to pitching in 2012. By the end of 2014, he hadn’t climbed higher than the High-A level. He was released by the Cardinals at that time and started bouncing around. He signed minor league deals with the Astros and Pirates. He spent 2016 with the independent New Jersey Jackals. He signed a minor league deal with the Reds for 2017.",
+    "He went into 2018 on another minor league deal, this time with the Padres. He finally got his first call up to the big leagues in June of that year, making his major league debut as a 28-year-old. He finished that year with a 2.50 earned run average in 39 2/3 innings for San Diego.",
+    "In 2019, Stock was limited to 10 big league appearances because he was oscillated between the majors and minors and then missed the final months of the season due to injury. In the offseason, he was put on waivers and claimed by the Phillies. The 2020 season was delayed by the COVID-19 pandemic. Stock was designated for assignment by Philadelphia on Opening Day. The Red Sox claimed him off waivers. He tossed 13 1/3 innings for Boston that year with a 4.73 ERA."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/RobertStock-Mets2026-1024x683.jpg",
+   "players": [
+    [
+     "Robert Stock",
+     476594
+    ]
+   ]
+  },
   {
    "title": "Nelson Velázquez Signs With NPB’s Yokohama DeNA BayStars",
    "link": "https://www.mlbtraderumors.com/2026/12/nelson-velazquez-signs-npb-japan-yokohama-bay-stars.html",
@@ -44,7 +69,7 @@
    "date": "2026-12-15T03:59:58.000Z",
    "teams": [],
    "body": [
-    "Do you support the introduction of a salary cap and floor in Major League Baseball? Yes No Vote Vote to see results Yes 54% (13,890) No 46% (11,953) Total votes: 25,843"
+    "Do you support the introduction of a salary cap and floor in Major League Baseball? Yes No Vote Vote to see results Yes 54% (13,959) No 46% (11,993) Total votes: 25,952"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
    "players": []
@@ -4785,39 +4810,6 @@
    ]
   },
   {
-   "title": "Red Sox Looking To Supplement Pitching Depth",
-   "link": "https://www.mlbtraderumors.com/2026/11/red-sox-looking-to-supplement-pitching-depth.html",
-   "date": "2026-12-01T04:10:09.000Z",
-   "teams": [
-    "BOS"
-   ],
-   "body": [
-    "The Red Sox made an early strike in free agency with the Jake Bauers signing. They’ve gone very quiet since then, sitting out the hectic past couple weeks on the free agent front. They haven’t added anyone since acquiring backup catcher Nick Fortes from Tampa Bay around the tender deadline.",
-    "While it doesn’t appear Boston is hunting any massive moves in the next 25 hours, they’re evidently poking around the pitching market. Jen McCaffrey of The Athletic and Chris Cotillo of MassLive each write that the Sox are looking for a rotation depth acquisition, preferably before the lockout. That’d help backfill after they traded Johan Oviedo to Arizona a couple weeks ago.",
-    "Cotillo writes that Northeastern product Aaron Civale is among the players on the Sox’ radar. The veteran righty opened this past season in the A’s rotation. He was knocked around for a 5.42 ERA over 16 appearances and was designated for assignment in June. Civale landed with the Cubs and pitched much better in a multi-inning relief capacity. He fired 36 2/3 frames of 1.73 ERA ball with a roughly average 22% strikeout rate and 8% walk percentage.",
-    "The 31-year-old Civale surely netted himself another major league deal with that finish. It’s likely to be a modest one-year guarantee, probably similar to the $6MM he commanded from the A’s last winter. Civale has spent the majority of his career as a starter but has been bounced to the bullpen midseason in each of the last two years. That versatility would be welcome for a Boston team that probably doesn’t want to invest too heavily in a pitcher who might be in a swing role."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-08-23T220932Z_469848147_MT1USATODAY29649152_RTRMADP_3_MLB-CHICAGO-CUBS-AT-SEATTLE-MARINERS-1024x683.jpg",
-   "players": [
-    [
-     "Jake Bauers",
-     641343
-    ],
-    [
-     "Nick Fortes",
-     663743
-    ],
-    [
-     "Johan Oviedo",
-     670912
-    ],
-    [
-     "Aaron Civale",
-     650644
-    ]
-   ]
-  },
-  {
    "title": "Royals To Sign Myles Straw",
    "link": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html",
    "date": "2026-12-01T03:42:35.000Z",
@@ -7711,30 +7703,6 @@
    ]
   },
   {
-   "title": "Cubs, Sam Moll Agree To Minor League Deal",
-   "link": "https://www.mlbtraderumors.com/2026/11/cubs-sign-sam-moll-reliever-lefty-reds.html",
-   "date": "2026-11-24T17:53:03.000Z",
-   "teams": [
-    "CHC"
-   ],
-   "body": [
-    "The Cubs and free agent reliever Sam Moll are in agreement on a minor league contract with a spring training invitation, reports Jon Heyman of the New York Post. The 34-year-old lefty (35 in January) has spent parts of the past four seasons with the division-rival Reds.",
-    "Moll joined the Reds at the 2023 trade deadline, coming over from the A’s in a trade that sent hard-throwing but command-challenged righty Joe Boyle to the Athletics. He’d go on to pitch 137 innings over the next three-plus seasons, recording a 3.88 ERA, 23.5% strikeout rate, 11.1% walk rate and 48.1% ground-ball rate as a Red. Moll collected a save and 22 holds in that time.",
-    "Most of Moll’s success in Cincinnati came in 2023-24, however. He missed time in 2025 due to a shoulder impingement and was roughed up for a 6.38 ERA — while sitting at a career-low 92.1 mph with his average four-seamer — in 18 1/3 innings when healthy."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/sam-moll-relief-pitcher-1024x683.jpg",
-   "players": [
-    [
-     "Sam Moll",
-     594580
-    ],
-    [
-     "Joe Boyle",
-     671212
-    ]
-   ]
-  },
-  {
    "title": "Astros To Add Aaron Bates, J.P. Martinez To Coaching Staff",
    "link": "https://www.mlbtraderumors.com/2026/11/astros-to-add-aaron-bates-j-p-martinez-to-coaching-staff.html",
    "date": "2026-11-24T00:46:49.000Z",
@@ -9189,31 +9157,6 @@
     [
      "Raudi Rodriguez",
      804558
-    ]
-   ]
-  },
-  {
-   "title": "Red Sox Trade Raymond Burgos To Athletics",
-   "link": "https://www.mlbtraderumors.com/2026/11/red-sox-working-on-raymond-burgos-trade.html",
-   "date": "2026-11-17T18:23:13.000Z",
-   "teams": [
-    "ATH",
-    "BOS"
-   ],
-   "body": [
-    "12:23pm: Burgos is going to the Athletics for minor league right-hander Kenya Huggins, according to Alex Speier of the Boston Globe.",
-    "12:09pm: The Red Sox are nearing a trade that would send left-hander Raymond Burgos to an unidentified team, Chris Cotillo of MassLive.com reports. Shipping out Burgos would clear a roster spot for newly signed first baseman Jake Bauers.",
-    "Cleveland took Burgos in the 18th round of the 2018 draft, but he never pitched in the majors with the organization. Burgos debuted in the bigs as a member of the Giants in 2024, though he made just one appearance and tossed a single inning with them. After spending 2025 in the minors with the Giants, Burgos began this past season in the Mexican League. He fared well enough with Guerreros de Oaxaca to land on Boston’s radar. The Red Sox brought Burgos in on a minor league pact in May and wound up summoning him to the majors in early August."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-25T195604Z_1344377258_MT1USATODAY29911221_RTRMADP_3_MLB-GAME-ONE-CHICAGO-CUBS-AT-BOSTON-RED-SOX-1024x683.jpg",
-   "players": [
-    [
-     "Raymond Burgos",
-     670103
-    ],
-    [
-     "Jake Bauers",
-     641343
     ]
    ]
   },
