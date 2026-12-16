@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-16T16:00:41.872Z",
+ "updated": "2026-12-16T16:10:36.825Z",
  "articles": [
+  {
+   "title": "Royals Announce Several Minor League Deals",
+   "link": "https://www.mlbtraderumors.com/2026/12/royals-announce-several-minor-league-deals.html",
+   "date": "2026-12-16T16:01:53.000Z",
+   "teams": [
+    "KC"
+   ],
+   "body": [
+    "The Royals announced a handful of minor league deals this week, including infielder Cam Devanney and right-handers Justin Topa, Christian Roa and Joan Adon. Kansas City also confirmed its previously reported deal with outfielder Austin Slater.",
+    "Topa, the most experienced of the bunch, finished out the season with Kansas City’s Triple-A club. The 35-year-old righty (36 in March) has more than five years of major league service time, though with much of that being spent on the injured list, he’s totaled a more modest 171 2/3 innings in the majors. Topa had a dominant 2023 season in Seattle (69 innings, 2.61 ERA, 21.9 K%, 6.5 BB%, 56.7 GB%) and an impressive 2025 showing in Minnesota (60 innings, 3.90 ERA, 18.3 K%, 6.7 BB%, 47.7 GB%), but those are the only two seasons of his career where he’s topped 22 innings.",
+    "Topa split the 2026 season between the Twins and Yankees, posting an ugly 6.95 ERA in 22 frames while dealing with diminished velocity; his sinker sat 95-96 mph early in his career but was checking in at 93.4 mph in 19 innings with Minnesota last year. Topa did pitch well in minor league stints with the Twins, Yankees and Royals, combining for 33 innings of 3.27 ERA ball with a 51.4% grounder rate."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/justin-topa-pitcher-1024x684.jpg",
+   "players": [
+    [
+     "Cam Devanney",
+     687478
+    ],
+    [
+     "Justin Topa",
+     623437
+    ],
+    [
+     "Christian Roa",
+     685005
+    ],
+    [
+     "Austin Slater",
+     596103
+    ]
+   ]
+  },
   {
    "title": "The Opener: Guerrero, Rockies Announcers, Player Chat",
    "link": "https://www.mlbtraderumors.com/2026/12/the-opener-guerrero-rockies-announcers-player-chat.html",
@@ -252,7 +284,7 @@
    "body": [
     "Throughout the lockout, we’ll be running daily polls at MLBTR. Perhaps fittingly, we started yesterday with a straightforward question of whether readers are in favor of or against the implementation of a salary cap/floor system.",
     "This wave of daily weekday polls at MLBTR will include primarily baseball-related topics — some serious, some more lighthearted — but will also include some polls seeking info about MLBTR usage, demographics, etc. Today, it’s the latter:",
-    "How old are you? Under 18 18-24 25-34 35-44 45-54 55-64 65-74 75 or older Vote Vote to see results 35-44 20% (1,667) 45-54 19% (1,548) 55-64 18% (1,457) 65-74 18% (1,456) 25-34 11% (932) 75 or older 9% (704) 18-24 3% (239) Under 18 2% (139) Total votes: 8,142"
+    "How old are you? Under 18 18-24 25-34 35-44 45-54 55-64 65-74 75 or older Vote Vote to see results 35-44 20% (1,670) 45-54 19% (1,550) 55-64 18% (1,460) 65-74 18% (1,457) 25-34 11% (932) 75 or older 9% (708) 18-24 3% (240) Under 18 2% (139) Total votes: 8,156"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2015/06/MLBTR-image-325x325.png",
    "players": []
@@ -348,26 +380,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/11/generic-mlb-1024x771.jpg",
    "players": []
-  },
-  {
-   "title": "Forrest Whitley To Sign With NPB’s Fukuoka SoftBank Hawks",
-   "link": "https://www.mlbtraderumors.com/2026/12/forrest-whitley-to-sign-with-npbs-fukuoka-softbank-hawks.html",
-   "date": "2026-12-15T03:42:25.000Z",
-   "teams": [],
-   "body": [
-    "The Fukuoka SoftBank Hawks are signing right-hander Forrest Whitley, per Yahoo Japan (h/t Yakyu Cosmopolitan). Whitley is coming off a solid but abbreviated season with the Yomiuri Giants. He was limited to 14 starts due to an injury.",
-    "Whitley delivered a 2.31 ERA across 81 2/3 innings in his first NPB campaign. He had a 29.8% strikeout rate, which led all pitchers who threw at least 80 innings in 2026. It did come with an 11.1% walk rate, though Whitley kept hits off the board at an elite clip (.170 opponent batting average), which helped him post a 1.03 WHIP.",
-    "Houston took Whitley with a first-round pick in 2016. He was one of the top arms in the system at times, but injuries consistently hampered him. Whitley dealt with oblique issues in 2018 and shoulder fatigue in 2019. He had Tommy John surgery in 2021.",
-    "Whitley debuted with the Astros at the end of the 2024 season. He recorded three scoreless outings out of the bullpen. Whitley battled multiple knee injuries the following year. He struggled when available and was designated for assignment in June. Houston sent him to Tampa Bay in a cash deal. Whitley was even worse with the Rays, who released him at the end of 2025.",
-    "The 29-year-old Whitley hasn’t had much success as a big leaguer, but his strikeout numbers in his first year in Japan are intriguing. He’ll likely need to show better health if he’s going to receive any more opportunities in the States."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/ForrestWhitley-1024x683.jpg",
-   "players": [
-    [
-     "Forrest Whitley",
-     666215
-    ]
-   ]
   },
   {
    "title": "Brewers To Sign Cody Laweryson",
@@ -8600,39 +8612,6 @@
     [
      "Braden Shewmake",
      669699
-    ]
-   ]
-  },
-  {
-   "title": "Royals, Randy Dobnak Avoid Arbitration",
-   "link": "https://www.mlbtraderumors.com/2026/11/royals-randy-dobnak-avoid-arbitration.html",
-   "date": "2026-11-19T21:15:13.000Z",
-   "teams": [
-    "KC"
-   ],
-   "body": [
-    "The Royals and right-hander Randy Dobnak have agreed to a $1.35MM salary for next year, thus avoiding arbitration, reports Jeff Passan of ESPN. Tomorrow is the deadline for teams to decide whether or not to tender contracts to their arbitration-eligible players.",
-    "Dobnak, 32 in January, took a circuitous route to his first arbitration deal. He made his debut for the Twins in 2019 and pitched for that club again in 2020. In March of 2021, before Dobnak had qualified for arbitration, he and the Twins agreed to a five-year, $9.25MM extension covering the 2021 through 2025 seasons.",
-    "The righty’s performance fell off in the first year of that pact, as he posted a 7.64 earned run average. He was stuck in the minors in 2022 and 2023 and then made very brief appearances in the majors in 2024 and 2025. He was traded to the Tigers at the 2025 deadline. Detroit kept him in the minors and then declined the 2026 club option on Dobnak’s deal.",
-    "That sent Dobnak to free agency. He secured a minor league deal with the Mariners for 2026. He triggered an upward mobility clause in that deal in June and got flipped to the Royals. Kansas City had Cole Ragans, Kris Bubic and Seth Lugo on the injured list at the time and multiple depth arms had undergone surgery, so the team needed innings."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Randy_Dobnak_Royals-1024x682.jpg",
-   "players": [
-    [
-     "Randy Dobnak",
-     677976
-    ],
-    [
-     "Cole Ragans",
-     666142
-    ],
-    [
-     "Kris Bubic",
-     663460
-    ],
-    [
-     "Seth Lugo",
-     607625
     ]
    ]
   },
