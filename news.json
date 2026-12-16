@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-16T01:00:40.553Z",
+ "updated": "2026-12-16T01:10:37.271Z",
  "articles": [
+  {
+   "title": "Brewers Sign René Pinto To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/brewers-sign-rene-pinto-to-minor-league-deal.html",
+   "date": "2026-12-16T01:05:49.000Z",
+   "teams": [
+    "MIL"
+   ],
+   "body": [
+    "The Brewers have signed catcher René Pinto to a minor league deal, reports Adam McCalvy of MLB.com. The MDR Sports Management client also receives an invite to big league camp in spring training, though the lockout might complicate that if it drags on.",
+    "Pinto, 30, spent three years as a part-time catcher for the Rays. He got into 83 games over the 2022, 2023 and 2024 seasons. He stepped to the plate 237 times and hit ten home runs, but his 3.4% walk rate and 36.7% strikeout rate were both poor figures. He had a combined line of.231/.263/.404 in that time, leading to a wRC+ of 87. That indicates he was 13% worse than the league average hitter, though catchers are usually about 10 to 12% below par. He clearly had a flawed approach but the power made him fairly serviceable as a backup.",
+    "Defensively, his reviews were mixed. Statcast pegged him as a solid framer but subpar when it came to blocking and controlling the running game. He threw out just five of 55 attempted base stealers in that span, a clip of 9%. Catchers who are adept at controlling the running game usually throw out about a quarter of attempted stealers or more."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/Rene_Pinto_Phillies-1024x683.jpg",
+   "players": []
+  },
   {
    "title": "Cubs Notes: Rotation, Ramírez, Shaw, Bullpen",
    "link": "https://www.mlbtraderumors.com/2026/12/cubs-notes-rotation-ramirez-shaw-bullpen.html",
@@ -176,7 +191,7 @@
    "body": [
     "Throughout the lockout, we’ll be running daily polls at MLBTR. Perhaps fittingly, we started yesterday with a straightforward question of whether readers are in favor of or against the implementation of a salary cap/floor system.",
     "This wave of daily weekday polls at MLBTR will include primarily baseball-related topics — some serious, some more lighthearted — but will also include some polls seeking info about MLBTR usage, demographics, etc. Today, it’s the latter:",
-    "How old are you? Under 18 18-24 25-34 35-44 45-54 55-64 65-74 75 or older Vote Vote to see results 35-44 21% (1,376) 45-54 20% (1,288) 55-64 17% (1,145) 65-74 17% (1,120) 25-34 12% (782) 75 or older 8% (518) 18-24 3% (212) Under 18 2% (121) Total votes: 6,562"
+    "How old are you? Under 18 18-24 25-34 35-44 45-54 55-64 65-74 75 or older Vote Vote to see results 35-44 21% (1,380) 45-54 20% (1,295) 55-64 17% (1,150) 65-74 17% (1,129) 25-34 12% (788) 75 or older 8% (525) 18-24 3% (213) Under 18 2% (121) Total votes: 6,601"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2015/06/MLBTR-image-325x325.png",
    "players": []
@@ -9055,39 +9070,6 @@
     [
      "Axiel Plaz",
      800208
-    ]
-   ]
-  },
-  {
-   "title": "Brewers To Select Jett Williams",
-   "link": "https://www.mlbtraderumors.com/2026/11/brewers-to-select-jett-williams.html",
-   "date": "2026-11-17T22:20:51.000Z",
-   "teams": [
-    "MIL"
-   ],
-   "body": [
-    "The Brewers are going to select infielder/outfielder Jett Williams to the 40-man roster, reports Pat Ragazzo of FanSided. Milwaukee has multiple 40-man vacancies and doesn’t need to make a corresponding move. This transaction prevents Williams from being selected in the Rule 5 draft, if it takes place this offseason.",
-    "Williams, now 23, was selected by the Mets with the 14th overall pick in the 2022 draft. In January of this year, he was traded to the Brewers alongside right-hander Brandon Sproat in the deal that sent righties Freddy Peralta and Tobias Myers to Queens.",
-    "In 2025, Williams had a strong season in 130 games in the minors. His 22.9% strikeout rate was right around par and his 13.3% walk rate was quite strong. He hit 17 home runs and slashed.261/.363/.465 for a 136 wRC+. He also stole 34 bases.",
-    "His production declined this year. He was on and off the injured list with wrist injury and only played 81 games. His walk and strikeout profile held steady but he slashed just.233/.340/.384 while the offensive environment in the International League surged, leading to a 96 wRC+. Despite the down year, Williams still has a strong prospect pedigree. Baseball America lists him as the #8 player in Milwaukee’s system and he was a Top 100 guy a couple of years ago."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Jett_Williams_Brewers-1024x683.jpg",
-   "players": [
-    [
-     "Jett Williams",
-     702518
-    ],
-    [
-     "Brandon Sproat",
-     687075
-    ],
-    [
-     "Freddy Peralta",
-     642547
-    ],
-    [
-     "Tobias Myers",
-     668964
     ]
    ]
   },
