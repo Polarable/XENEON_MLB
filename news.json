@@ -1,27 +1,16 @@
 {
- "updated": "2026-12-17T19:10:29.911Z",
+ "updated": "2026-12-17T19:20:40.404Z",
  "articles": [
   {
-   "title": "Live Chat With Outfielder Delino DeShields",
-   "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-outfielder-delino-deshields.html",
-   "date": "2026-12-17T18:55:17.000Z",
-   "teams": [
-    "CIN",
-    "CLE",
-    "TEX"
-   ],
+   "title": "Poll: Should MLB Drop Its Demand For A Cap If It Ensures A 162-Game Season In 2027?",
+   "link": "https://www.mlbtraderumors.com/2026/12/poll-should-mlb-drop-its-demand-for-a-cap-if-it-ensures-a-162-game-season-in-2027.html",
+   "date": "2026-12-17T19:15:53.000Z",
+   "teams": [],
    "body": [
-    "Delino DeShields has been to many different places as part of his baseball journey. His father, Delino DeShields, played in the majors from 1990 to 2002. The younger DeShields started his professional journey when the Astros drafted him eighth overall in 2010. He never made it to the majors with that club, as the Rangers nabbed him in the Rule 5 draft in December of 2014.",
-    "It was with Texas that DeShields had his longest run of stability with one club, as he was with the Rangers through 2019. He regularly received strong grades for his outfield defense and stole at least 20 bases in four of his five seasons with Texas. The Rangers made the playoffs in both 2015 and 2016, though they were felled by the Blue Jays both times. DeShields wasn’t on the roster in 2016 but he was there the year prior, meaning he was in the opposing dugout for one of the wildest playoff games in recent history: Game 5 of the ALDS.",
-    "After the 2019 campaign, a nomadic period began for DeShields. The Rangers traded him and Emmanuel Clase to Cleveland for right-hander Corey Kluber and cash considerations. The 2020 season was disrupted by the COVID-19 pandemic, with DeShields eventually playing 37 games for his new club in the 60-game season, plus two more in the playoffs. He was non-tendered after that campaign. He returned to the Rangers via minor league deal but was traded to the Red Sox and Reds. He got back to the majors with Cincinnati and got into 25 games with that club in 2021."
+    "Should MLB drop its demand for a salary cap if it ensures a full, 162-game season in 2027? Yes No Vote Vote to see results Yes 70% (272) No 30% (115) Total votes: 387"
    ],
-   "image": "https://cdn.mlbtraderumors.com/files/2017/11/USATSI_10315336-1024x697.jpg",
-   "players": [
-    [
-     "Emmanuel Clase",
-     661403
-    ]
-   ]
+   "image": "https://cdn.mlbtraderumors.com/files/2026/05/Rob_Manfred-copy-3-1024x683.jpg",
+   "players": []
   },
   {
    "title": "Support MLBTR With A Trade Rumors Front Office Subscription",
@@ -8425,11 +8414,11 @@
    "link": "https://www.mlbtraderumors.com/2026/11/players-avoiding-arbitration-prior-to-the-2026-non-tender-deadline.html",
    "date": "2026-11-20T22:17:02.000Z",
    "teams": [
-    "LAA",
+    "CLE",
     "BAL",
     "BOS",
-    "CLE",
     "HOU",
+    "LAA",
     "LAD",
     "MIA",
     "MIL",
@@ -8801,6 +8790,27 @@
     [
      "Ryan Weathers",
      677960
+    ]
+   ]
+  },
+  {
+   "title": "Reds Receiving Trade Interest In Nick Lodolo",
+   "link": "https://www.mlbtraderumors.com/2026/11/reds-trade-rumors-nick-lodolo.html",
+   "date": "2026-11-18T20:18:20.000Z",
+   "teams": [
+    "CIN"
+   ],
+   "body": [
+    "As clubs around the league scour the market for rotation help, the Reds have been receiving trade interest in left-hander Nick Lodolo, per Ken Rosenthal of The Athletic. There’s no indication any kind of deal is close at the moment.",
+    "Lodolo, 29 in February, is down to one final year of club control. He’s eligible for arbitration this winter and projected by MLBTR contributor Matt Swartz to earn $5.7MM for the upcoming 2027 campaign.",
+    "If the Reds were to trade Lodolo, they’d be selling low. The former No. 7 overall pick and top prospect broke out with a terrific 2025 season that saw him pitch 156 2/3 innings with a 3.33 ERA, 24.3% strikeout rate, 4.8% walk rate and 42.6% ground-ball rate. All of his numbers trended the wrong direction during an injury-marred 2026 campaign, however.",
+    "Recurring blister issues have been a problem for Lodolo over the years, and that was again the case in’26, when he started just 21 games and pitched 108 2/3 frames. Lodolo managed only a 4.97 earned run average in that time. His strikeout rate plummeted to 17.1%, while his walk rate nearly doubled to 9.5%. Lodolo posted a strong 12.4% swinging-strike rate and 32.7% opponents’ chase rate in’25 but saw those numbers drop to 9% and 28.4%, respectively. Both are below average."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/nick-lodolo-cincinnati-reds-1024x683.jpg",
+   "players": [
+    [
+     "Nick Lodolo",
+     666157
     ]
    ]
   },
