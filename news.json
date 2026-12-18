@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:30:56.680Z",
+ "updated": "2026-12-18T22:40:37.443Z",
  "articles": [
   {
    "title": "MLB Mailbag: Detmers, Orioles, Braves, Jax, McClanahan",
@@ -42,7 +42,7 @@
    "date": "2026-12-18T20:25:05.000Z",
    "teams": [],
    "body": [
-    "Approximately how long have you been reading MLB Trade Rumors? Less than one year 1-2 years 3-5 years 6-10 years 11-15 years 16-19 years 20+ years Vote Vote to see results 6-10 years 30% (1,177) 11-15 years 24% (925) 3-5 years 17% (678) 16-19 years 13% (509) 20+ years 11% (431) 1-2 years 4% (153) Less than one year 1% (28) Total votes: 3,901"
+    "Approximately how long have you been reading MLB Trade Rumors? Less than one year 1-2 years 3-5 years 6-10 years 11-15 years 16-19 years 20+ years Vote Vote to see results 6-10 years 30% (1,237) 11-15 years 24% (962) 3-5 years 17% (703) 16-19 years 13% (526) 20+ years 11% (452) 1-2 years 4% (156) Less than one year 1% (28) Total votes: 4,064"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2015/06/MLBTR-image-325x325.png",
    "players": []
@@ -441,7 +441,12 @@
     "Last year was Castro’s lone season overseas, and it didn’t go particularly well. He hit.215/.279/.365 with eight homers, a 6.3% walk rate and a 25.7% strikeout rate in 222 plate appearances for the Fighters. He also spent 20 games with the Fighters’ minor league club and unsurprisingly tore apart NPB minor leaguers (.341/.407/.549) in 91 turns at the plate. Since his time in NPB, Castro has suited up with las Estrellas Orientales in the Dominican Winter League, for whom he’s produced a.254/.333/.507 line in 76 plate appearances thus far."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2025/11/rodolfo-castro-1024x675.jpg",
-   "players": []
+   "players": [
+    [
+     "Rodolfo Castro",
+     666801
+    ]
+   ]
   },
   {
    "title": "Read The Transcript Of Our Live Chat With Former MLB Pitcher Luis Avilán",
