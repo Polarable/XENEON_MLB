@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:00:37.663Z",
+ "updated": "2026-12-18T01:11:07.379Z",
  "articles": [
   {
    "title": "KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel",
@@ -163,7 +163,7 @@
    "date": "2026-12-17T19:15:53.000Z",
    "teams": [],
    "body": [
-    "Should MLB drop its demand for a salary cap if it ensures a full, 162-game season in 2027? Yes No Vote Vote to see results Yes 66% (6,083) No 34% (3,174) Total votes: 9,257"
+    "Should MLB drop its demand for a salary cap if it ensures a full, 162-game season in 2027? Yes No Vote Vote to see results Yes 66% (6,136) No 34% (3,204) Total votes: 9,340"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/05/Rob_Manfred-copy-3-1024x683.jpg",
    "players": []
@@ -1069,8 +1069,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/angels-considering-josh-barfield-matt-forman-in-front-office-search.html",
    "date": "2026-12-12T20:12:24.000Z",
    "teams": [
-    "CLE",
     "CWS",
+    "CLE",
     "LAA"
    ],
    "body": [
@@ -2603,6 +2603,27 @@
    "players": []
   },
   {
+   "title": "White Sox, Jair Camargo Agree To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/white-sox-jair-camargo-agree-to-minor-league-deal.html",
+   "date": "2026-12-05T01:19:26.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "Veteran catcher Jair Camargo is joining the White Sox on a minor league deal, per his MLB.com transaction tracker. Camargo spent last season in Atlanta’s organization. He appeared in one game with the Braves.",
+    "Camargo slashed.240/.276/.363 with five homers and five steals in 59 games at Triple-A in 2026. He was briefly promoted to the big-league club in June. Atlanta had to finish a suspended game and then play another game against the Giants. The club was granted a 27th man on the roster for the quasi-doubleheader. Camargo went 1-for-2 in his lone appearance. It was his first MLB hit.",
+    "The 27-year-old Camargo has now spent parts of two MLB seasons in the majors. He debuted with the Twins in 2024. The backstop went 0-for-6 in limited opportunities with Minnesota. Camargo has been a middling hitter in the upper levels of the minors. He’s posted a.715 OPS across four seasons at Triple-A.",
+    "FanGraphs gave Camargo a 60 grade for raw power. He’s shown it off at times, including a 21-homer campaign in Triple-A with the Twins in 2023. The issue has been contact. Camargo has been a liability in the strikeout department since he got beyond Rookie ball. He’s punched out more than 35% of the time in the minors in each of the past two seasons."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/JairCamargo-1024x683.jpg",
+   "players": [
+    [
+     "Jair Camargo",
+     665856
+    ]
+   ]
+  },
+  {
    "title": "Orioles Sign Angel Perdomo To Minor League Deal",
    "link": "https://www.mlbtraderumors.com/2026/12/orioles-sign-angel-perdomo-to-minor-league-deal.html",
    "date": "2026-12-04T23:45:09.000Z",
@@ -3485,6 +3506,26 @@
     [
      "Zach Brzykcy",
      694350
+    ]
+   ]
+  },
+  {
+   "title": "White Sox, Chris Murphy Avoid Arbitration",
+   "link": "https://www.mlbtraderumors.com/2026/12/white-sox-chris-murphy-avoid-arbitration.html",
+   "date": "2026-12-02T03:10:37.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "The White Sox announced today that they have avoided arbitration with left-hander Chris Murphy. The specific salary hasn’t been pinned down but James Fegan of the Chicago Sun-Times reports it will be $45K greater than whatever next year’s minimum salary turns out to be.",
+    "Murphy, 29 in June, was acquired from the Red Sox in the last offseason. He gave Chicago 33 2/3 innings in the 2026 campaign with a 4.81 earned run average. His 23.3% strikeout rate was a hair better than average but his 10.7% walk rate was on the high side. He crossed three years of service time and therefore qualified for arbitration. MLBTR contributor Matt Swartz projected him for a salary of $900K next year.",
+    "The league minimum in 2026 was $780K but next year’s minimum hasn’t been set yet. That is something that has to be collectively bargained between the league and the MLB Players Association. The 2022-26 collective bargaining agreement expires tonight. A new CBA hasn’t yet been worked out. The league is going to lock out the players tonight until a new CBA is in place. Once the new minimum is set, Murphy’s salary will be positioned a bit above it."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/Chris_Murphy_White_Sox-1024x683.jpg",
+   "players": [
+    [
+     "Chris Murphy",
+     669684
     ]
    ]
   },
@@ -4514,8 +4555,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/rockies-to-acquire-rikuu-nishida.html",
    "date": "2026-12-01T21:32:42.000Z",
    "teams": [
-    "COL",
-    "CWS"
+    "CWS",
+    "COL"
    ],
    "body": [
     "The Rockies are acquiring utility player Rikuu Nishida from the White Sox, reports Mark Feinsand of MLB.com. Minor league left-hander Garrett Brewer is going to the White Sox in return, according to Thomas Harding of MLB.com. The Rockies’ 40-man roster is full, meaning they will have to make room for Nishida.",
@@ -5108,6 +5149,51 @@
    ]
   },
   {
+   "title": "White Sox Sign Nick Martinez",
+   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-sign-nick-martinez.html",
+   "date": "2026-12-01T04:23:38.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "November 30: The Sox have officially announced the Martinez signing, and the 40-man roster is now full. Jon Heyman reports that Martinez earns an even $22MM in each year of his contract, and there is some “limited” no-trade protection included.",
+    "November 28: The White Sox have signed Nick Martinez to a two-year deal worth $44MM, according to Jon Heyman of the New York Post. The contract is a straight two-year pact without any opt-outs, USA Today’s Bob Nightengale adds. Martinez is represented by the Boras Corporation, and the deal will become official once the Sox clear a spot on their 40-man roster.",
+    "It’s the third major rotation-related move for the Sox this offseason, following their three-year, $52MM deal with Dustin May and the trade that sent both Davis Martin and Luis Castillo to the Rockies. It isn’t yet known if Martinez’s deal breaks down as an even $22MM in both seasons, but at least in average annual value, the right-hander’s contract is almost an exact match for the $22.75MM that was owed to Castillo in the final year of his deal.",
+    "The Sox were known to still be looking for more starters, and Martinez (who is entering his age-36 season) has now joined May as the replacements for Martin and Castillo. Kaima Taira, Hiromi Itoh, and Freddy Peralta are a few of the now-signed names who had reportedly been of interest to the Pale Hose, but the White Sox will instead turn to Peralta’s teammate on the 2026 Rays."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/09/2026-08-05T195633Z_794960391_MT1USATODAY29521425_RTRMADP_3_MLB-TAMPA-BAY-RAYS-AT-COLORADO-ROCKIES-1024x682.jpg",
+   "players": [
+    [
+     "Nick Martinez",
+     607259
+    ],
+    [
+     "Dustin May",
+     669160
+    ],
+    [
+     "Davis Martin",
+     663436
+    ],
+    [
+     "Luis Castillo",
+     622491
+    ],
+    [
+     "Kaima Taira",
+     838343
+    ],
+    [
+     "Hiromi Itoh",
+     808955
+    ],
+    [
+     "Freddy Peralta",
+     642547
+    ]
+   ]
+  },
+  {
    "title": "Royals To Sign Myles Straw",
    "link": "https://www.mlbtraderumors.com/2026/11/royals-to-sign-myles-straw.html",
    "date": "2026-12-01T03:42:35.000Z",
@@ -5657,6 +5743,55 @@
     [
      "Luke Raley",
      670042
+    ]
+   ]
+  },
+  {
+   "title": "White Sox Designate Rikuu Nishida For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-designate-rikuu-nishida-for-assignment.html",
+   "date": "2026-11-30T20:25:59.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "The White Sox announced that they have designated outfielder Rikuu Nishida for assignment. With their signings of right-hander Nick Martinez and outfielder Tyrone Taylor becoming official today, they need to open one spot on the 40-man roster.",
+    "Nishida, 26 in May, is a speed-and-defense outfielder. He has a good approach at the plate but very minimal power. Over the past three years, he has stepped to the plate 1,628 times in the minors with just two home runs but his 15.7% walk rate and 13.9% strikeout rate are both much better than typical averages. That has led to an unusually hump-backed slash line of.288/.415/.333. That translates to a 123 wRC+, or 23% better than league average.",
+    "That performance was propped up by a.345 batting average on balls in play but it’s possible his speed helps him beat out more balls in play. A league average BABIP is usually in the.290 range. The speed also helps him swipe bags, naturally. He has 120 steals over that three-year span. The Sox added him to the big league roster in May but he was mostly kept on optional assignment. He got into 12 games and made 30 plate appearances with seven hits, all singles."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/05/RikuuNishida-spring-1024x751.jpg",
+   "players": [
+    [
+     "Rikuu Nishida",
+     807747
+    ],
+    [
+     "Nick Martinez",
+     607259
+    ],
+    [
+     "Tyrone Taylor",
+     621438
+    ]
+   ]
+  },
+  {
+   "title": "White Sox Sign Tyrone Taylor",
+   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-to-sign-tyrone-taylor.html",
+   "date": "2026-11-30T20:24:44.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "November 30: The Taylor signing has now been officially announced by the White Sox.",
+    "November 24: The White Sox and free agent outfielder Tyrone Taylor have reportedly agreed to a contract worth $17MM over two years. Taylor is represented by THE·TEAM. The Sox have an open 40-man spot at the moment and therefore won’t need a corresponding move to make this deal official.",
+    "Taylor, 33 in January, has a long track record as a strong defender. In over 4,000 innings on the grass, including time in all three slots, he has been credited with 42 Defensive Runs Saved, 22 Outs Above Average and a mark of 24 from Fielding Run Value. Isolating his work up the middle, it’s over 2,000 innings in center with 17 DRS, 10 OAA and 15 FRV.",
+    "Offensively, his résumé is more mixed. He had some good years with the Brewers early on. Through the end of the 2022 season, he had stepped to the plate 729 times and produced a.241/.303/.453 line. That led to a 106 wRC+, indicating he was 6% above league average at the plate overall. His performance dipped in 2023 and he got flipped to the Mets, which didn’t help. From 2023 to 2025, he hit a combined.235/.284/.384 for an 84 wRC+."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Tyrone_Taylor_Cubs-copy-1024x668.jpg",
+   "players": [
+    [
+     "Tyrone Taylor",
+     621438
     ]
    ]
   },
@@ -6985,6 +7120,43 @@
    ]
   },
   {
+   "title": "White Sox Have Yet To Discuss Extension With Miguel Vargas",
+   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-have-yet-to-discuss-extension-with-miguel-vargas.html",
+   "date": "2026-11-26T23:59:29.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "Miguel Vargas delivered an All-Star season just before becoming arbitration eligible, and MLBTR contributor Matt Swartz projected a healthy $5.4MM salary for the infielder’s first trip through the arb process. This lines Vargas up for even larger paydays in his following two years of arb-eligibility before he hits free agency following the 2029 season, though this situation could be overhauled entirely if the White Sox were to sign Vargas to a contract extension.",
+    "So far, a long-term commitment doesn’t appear to be on the team’s radar, as Vargas intimated to James Fegan of the Chicago Sun-Times. While negotiations have apparently yet to begin between the two sides, Vargas isn’t worried, and is more focused on the here and now.",
+    "“Contracts or anything like that, I don’t want it to be a distraction for me. I’m very excited for what is coming for me and my future on the South Side. Hopefully I can stay there for many more years,” Vargas said.",
+    "We’ve seen a few extensions signed around baseball in the last few weeks, with the likes of Troy Melton, Jacob Young, and A.J. Ewing all landing long-term commitments since the start of November (plus Gavin Sheets’ opt-out laden extension with the Padres). Clubs generally wait until the end of the offseason to start discussing and finalizing contract extensions, though the usual order of business is certainly different this particular winter due to the impending lockout."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/10/MiguelVargas-1024x683.jpg",
+   "players": [
+    [
+     "Miguel Vargas",
+     678246
+    ],
+    [
+     "Troy Melton",
+     675512
+    ],
+    [
+     "Jacob Young",
+     696285
+    ],
+    [
+     "A.J. Ewing",
+     805999
+    ],
+    [
+     "Gavin Sheets",
+     657757
+    ]
+   ]
+  },
+  {
    "title": "Mariners Sign Liover Peguero To Minor League Contract",
    "link": "https://www.mlbtraderumors.com/2026/11/mariners-sign-liover-peguero-to-minor-league-contract.html",
    "date": "2026-11-26T22:40:23.000Z",
@@ -7947,6 +8119,52 @@
    ]
   },
   {
+   "title": "Hiromi Itoh Reportedly Visited Chicago",
+   "link": "https://www.mlbtraderumors.com/2026/11/hiromi-itoh-reportedly-visited-chicago.html",
+   "date": "2026-11-22T02:31:18.000Z",
+   "teams": [
+    "CWS",
+    "CHC"
+   ],
+   "body": [
+    "Free agent right-hander Hiromi Itoh was in Chicago on Friday, reported Jesse Rogers and Jorge Castillo of ESPN. The report didn’t specify whether he visited the Cubs, White Sox, or both. The White Sox are known to be interested in Itoh. The Cubs haven’t been publicly connected to him, but they are in need of pitching.",
+    "The rumblings regarding Itoh haven’t been as prevalent as with his two NPB cohorts. Third baseman Teruaki Sato has been linked to more than a half dozen teams. Several clubs have been connected to right-hander Kaima Taira, including both the White Sox and Cubs. Outside of the White Sox and Giants, there haven’t been many clubs directly tied to Itoh. That doesn’t mean he isn’t generating the same level of buzz, though he is a bit older than Taira and doesn’t bring the same level of velocity.",
+    "The 29-year-old Itoh has been a reliable option for the Hokkaido Nippon-Ham Fighters since 2021. He’s put together a sub-3.00 ERA in four of his six NPB seasons. Itoh took home the Sawamura Award in 2025, which is Japan’s equivalent of the Cy Young Award. He ranked 36th on our Top 50 Free Agents list.",
+    "The White Sox have been one of the most active teams on the pitching front this offseason, both in terms of additions and subtractions. They landed Dustin May on a healthy three-year, $52.5MM deal. The club announced plans to move closer Grant Taylor into the rotation. The White Sox sent out Davis Martin and Luis Castillo in a trade with the Rockies."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/hiromi-itoh-npb-2026-1024x683.jpg",
+   "players": [
+    [
+     "Hiromi Itoh",
+     808955
+    ],
+    [
+     "Teruaki Sato",
+     831664
+    ],
+    [
+     "Kaima Taira",
+     838343
+    ],
+    [
+     "Dustin May",
+     669160
+    ],
+    [
+     "Grant Taylor",
+     691799
+    ],
+    [
+     "Davis Martin",
+     663436
+    ],
+    [
+     "Luis Castillo",
+     622491
+    ]
+   ]
+  },
+  {
    "title": "AL East Notes: Gray, Red Sox, Fortes, Orioles, Rays",
    "link": "https://www.mlbtraderumors.com/2026/11/al-east-notes-gray-red-sox-fortes-orioles-rays.html",
    "date": "2026-11-22T00:38:12.000Z",
@@ -8055,6 +8273,34 @@
     [
      "Trevor Story",
      596115
+    ]
+   ]
+  },
+  {
+   "title": "White Sox Getting Trade Interest In Sean Sullivan",
+   "link": "https://www.mlbtraderumors.com/2026/11/white-sox-getting-trade-interest-in-sean-sullivan.html",
+   "date": "2026-11-21T20:05:18.000Z",
+   "teams": [
+    "CWS"
+   ],
+   "body": [
+    "Sean Sullivan has only been a member of the White Sox for two days, yet the left-hander could conceivably find himself on the move again. The Athletic’s Ken Rosenthal and Will Sammon report that “multiple teams” stepped up with offers for Sullivan in the aftermath of the four-player trade that brought Sullivan and catching prospect Douglas Veliz to the Sox, with Luis Castillo and Davis Martin sent to the Rockies in return.",
+    "Moving Castillo’s $22.75MM salary was certainly Chicago’s chief goal in this trade, with Martin attached as a way of enticing the Rockies to pay full freight in absorbing Castillo’s contract. Acquiring a controllable arm like Martin and even a veteran like Castillo (who had a very solid career track record before his disastrous 2026 campaign) was a worthwhile investment for a Rockies team desperate to add pitching in any way possible, while for the White Sox, dealing Castillo perhaps clears payroll space for further moves this offseason.",
+    "Seen through this lens, Sullivan and a long-term type of prospect like Veliz could be viewed just as throw-ins for the trade, and the White Sox might well be open to flipping Sullivan in another deal. That said, Sullivan is also 24 years old, a former second-round draft pick (in 2023), and he just made his MLB debut this past season. While it’s fair to assume Sullivan is far from untouchable if the right offer came around, the White Sox might have interest in seeing what the left-hander can do away from the hitter-friendly environments of both Coors Field and the Rockies’ Triple-A affiliate in Albuquerque."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/SeanSullivan-Rockies-1024x682.jpg",
+   "players": [
+    [
+     "Sean Sullivan",
+     807743
+    ],
+    [
+     "Luis Castillo",
+     622491
+    ],
+    [
+     "Davis Martin",
+     663436
     ]
    ]
   },
