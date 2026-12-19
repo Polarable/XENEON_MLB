@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:00:42.146Z",
+ "updated": "2026-12-19T13:10:35.009Z",
  "articles": [
   {
    "title": "Poll: Approximately How Long Have You Been Reading MLB Trade Rumors?",
@@ -7,7 +7,7 @@
    "date": "2026-12-19T03:59:05.000Z",
    "teams": [],
    "body": [
-    "Approximately how long have you been reading MLB Trade Rumors? Less than one year 1-2 years 3-5 years 6-10 years 11-15 years 16-19 years 20+ years Vote Vote to see results 6-10 years 31% (2,814) 11-15 years 24% (2,243) 3-5 years 17% (1,547) 16-19 years 12% (1,117) 20+ years 12% (1,064) 1-2 years 3% (311) Less than one year 1% (66) Total votes: 9,162"
+    "Approximately how long have you been reading MLB Trade Rumors? Less than one year 1-2 years 3-5 years 6-10 years 11-15 years 16-19 years 20+ years Vote Vote to see results 6-10 years 31% (2,854) 11-15 years 24% (2,268) 3-5 years 17% (1,564) 16-19 years 12% (1,124) 20+ years 12% (1,073) 1-2 years 3% (314) Less than one year 1% (66) Total votes: 9,263"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2015/06/MLBTR-image-325x325.png",
    "players": []
@@ -50,6 +50,7 @@
    "link": "https://www.mlbtraderumors.com/2026/12/phillies-announce-personnel-moves.html",
    "date": "2026-12-19T01:27:08.000Z",
    "teams": [
+    "CIN",
     "PHI"
    ],
    "body": [
@@ -8480,15 +8481,15 @@
    "link": "https://www.mlbtraderumors.com/2026/11/2026-non-tenders-national-league.html",
    "date": "2026-11-20T22:17:08.000Z",
    "teams": [
-    "CIN",
+    "PIT",
     "ARI",
     "ATL",
     "CHC",
+    "CIN",
     "COL",
     "LAD",
     "NYM",
     "PHI",
-    "PIT",
     "SD",
     "SF",
     "STL",
