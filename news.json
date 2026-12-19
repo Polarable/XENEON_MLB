@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T22:20:34.004Z",
+ "updated": "2026-12-19T22:30:39.337Z",
  "articles": [
+  {
+   "title": "Mets To Hire Adreina Salas For Front Office Role",
+   "link": "https://www.mlbtraderumors.com/2026/12/mets-to-hire-adreina-salas-for-front-office-role.html",
+   "date": "2026-12-19T22:21:11.000Z",
+   "teams": [
+    "NYM"
+   ],
+   "body": [
+    "The Mets are bringing on Adreina Salas as assistant director of baseball operations, reports Daniel Alvarez Montes of El Extra Base. She previously worked in the Twins’ scouting department. Will Sammon of The Athletic adds that Salas will work under assistant GM Eduardo Brizuela and senior director of baseball operations Nick Spar.",
+    "Salas entered the baseball industry in 2022 as a baseball operations assistant in Minnesota. She moved to a role in the scouting department later that year. Salas was elevated to senior manager of amateur and international scouting heading into the 2025 campaign.",
+    "As Montes points out, Salas was also involved with Team Venezuela for the 2026 World Baseball Classic. She served as operations manager with the club. Venezuela knocked off Team Italy in the semifinals and then won a thriller against Team USA to capture the WBC title this year.",
+    "The Mets finished last in the NL East this past season for the first time since 2003. The club had a busy winter before the lockout. New York added the top free agent on the market in left-hander Tarik Skubal, who inked a massive nine-year, $450MM deal. Lefty relievers Alex Vesia and Darwinzon Hernandez came aboard on three-year pacts. Veteran first baseman Paul Goldschmidt also joined the team via free agency."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/MetsLogo-1024x683.jpg",
+   "players": [
+    [
+     "Tarik Skubal",
+     669373
+    ],
+    [
+     "Alex Vesia",
+     681911
+    ],
+    [
+     "Darwinzon Hernandez",
+     650382
+    ],
+    [
+     "Paul Goldschmidt",
+     502671
+    ]
+   ]
+  },
   {
    "title": "Rangers Sign Kazuto Taguchi To Minors Contract",
    "link": "https://www.mlbtraderumors.com/2026/12/rangers-sign-kazuto-taguchi-to-minors-contract.html",
@@ -319,21 +352,6 @@
      663886
     ]
    ]
-  },
-  {
-   "title": "How MLB Could Legally Impose A Salary Cap On The Players",
-   "link": "https://www.mlbtraderumors.com/2026/12/how-mlb-legally-impose-salary-cap.html",
-   "date": "2026-12-18T17:35:44.000Z",
-   "teams": [],
-   "body": [
-    "This is a guest post from Nathaniel Grow, who is a Professor of Business Law and Ethics and Blanche “Peg” Philpott Faculty Fellow at Indiana University’s Kelley School of Business. He is the author of Baseball on Trial: The Origin of Baseball’s Antitrust Exemption and Contested Collectibles: A Legal History of the Baseball Card.",
-    "Today marks the 17th day of Major League Baseball’s 2026 lockout, with no end in sight. Although the players and owners met on December 10 and 17, little progress appears to have been made during the meetings other than both sides expressing support for playoff re-seeding. Most importantly, MLB owners remain insistent that any new collective bargaining agreement include a salary cap, while the Major League Baseball Players Association continues to steadfastly oppose any such limit on players’ earnings.",
-    "As MLBTR readers settle in for what could be a very long winter, a number of possibilities remain on the table for how this labor dispute could play out. If the owners are truly intent on securing a hard limit on player payroll as part of the next CBA, though, then one path forward could prove particularly attractive: MLB declaring a bargaining impasse and implementing a salary cap unilaterally.",
-    "Collective Bargaining Under Federal Labor Law",
-    "Federal labor law requires both the owners and the players to bargain “in good faith.” In short, this means that each side must remain open to negotiation and consider one another’s bargaining proposals with an open mind."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/rob-manfred-commissioner-mlb-1024x683.jpg",
-   "players": []
   },
   {
    "title": "Skenes: “Nothing Is Off The Table” Regarding Possible Extension With Pirates",
@@ -4009,26 +4027,6 @@
     [
      "Brendan Cellucci",
      676454
-    ]
-   ]
-  },
-  {
-   "title": "Mets, Ethan Roberts Agree To Minor League Deal",
-   "link": "https://www.mlbtraderumors.com/2026/12/mets-ethan-roberts-agree-to-minor-league-deal.html",
-   "date": "2026-12-02T01:40:06.000Z",
-   "teams": [
-    "NYM"
-   ],
-   "body": [
-    "The Mets are in agreement with reliever Ethan Roberts on a minor league contract with an invite to MLB camp, reports Robert Murray of FanSided. The Frontline client receives a $100K signing bonus and would lock in a $2.35MM base salary if he makes New York’s big league roster. The deal contains an additional $500K in performance incentives.",
-    "That’s a nice deal for a non-roster invitee, especially since MLBTR projected Roberts for just an $800K salary in his first trip through the arbitration process. The Cubs still opted against tendering Roberts a contract even at the modest sum, coming off a year that saw the right-hander post a 4.21 ERA, 48.7% grounder rate, 15.5% strikeout rate, and 12.7% walk rate over 25 2/3 relief innings.",
-    "A fourth-round pick for Chicago in the 2018 draft, Roberts has a 4.70 ERA, 19K%, and 10.5BB% over 69 innings and 63 games with the Cubs since making his big league debut in 2022. He didn’t pitch at all in 2023 due to Tommy John surgery, which led to a previous non-tender from the Cubs at the conclusion of that season, though he rejoined the team on a minor league deal."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/EthanRoberts-2026-1024x683.jpg",
-   "players": [
-    [
-     "Ethan Roberts",
-     681799
     ]
    ]
   },
