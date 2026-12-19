@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T03:10:37.700Z",
+ "updated": "2026-12-19T03:20:35.059Z",
  "articles": [
+  {
+   "title": "Reds Sign Three Players To Minor League Deals",
+   "link": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html",
+   "date": "2026-12-19T03:13:07.000Z",
+   "teams": [
+    "CIN"
+   ],
+   "body": [
+    "The Reds have added right-handed Bryse Wilson, outfielder Will Brennan, and infielder Alejo Lopez on minor league deals, per the club’s transaction tracker on MLB.com. Lopez has previous experience in Cincinnati’s system. It’s the first time in the organization for Wilson and Brennan.",
+    "Wilson bounced around frequently last season. He spent time with the Phillies, Cubs, and Brewers. The majority of his big-league work came in Milwaukee, though he was not on the roster for the postseason. Wilson compiled a 4.33 ERA over 35 1/3 innings across his three stops.",
+    "After struggling as a starter for multiple clubs, Wilson joined the Brewers in 2023 and transitioned to a relief role. He delivered solid results for two seasons with Milwaukee. A subsequent stint as a reliever with the White Sox didn’t go nearly as well, and neither did his opportunities with the Phillies and Cubs in 2026. Yet again, it was a stretch with the Brewers that got him back on track, as he finished the year on a high note. The 28-year-old Wilson will be an option to fill out a Reds bullpen that has multiple long relief options (Brandon Williamson, Chase Petty) but could use more depth.",
+    "Brennan, 28, had spent his entire career in Cleveland until this past year. He hit free agency last winter and signed with the Giants. Brennan went 2-for-23 in 11 games with the big-league club. The majority of his action came at Triple-A Sacramento. Brennan hit.302 and finished with an.807 OPS in 95 games with the River Cats."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/BryseWilson-1024x683.jpg",
+   "players": [
+    [
+     "Bryse Wilson",
+     669060
+    ],
+    [
+     "Will Brennan",
+     686823
+    ],
+    [
+     "Brandon Williamson",
+     682227
+    ],
+    [
+     "Chase Petty",
+     695534
+    ]
+   ]
+  },
   {
    "title": "Phillies Announce Multiple Personnel Moves",
    "link": "https://www.mlbtraderumors.com/2026/12/phillies-announce-personnel-moves.html",
@@ -116,7 +149,7 @@
    "date": "2026-12-18T20:25:05.000Z",
    "teams": [],
    "body": [
-    "Approximately how long have you been reading MLB Trade Rumors? Less than one year 1-2 years 3-5 years 6-10 years 11-15 years 16-19 years 20+ years Vote Vote to see results 6-10 years 31% (1,877) 11-15 years 24% (1,497) 3-5 years 17% (1,054) 16-19 years 12% (759) 20+ years 11% (700) 1-2 years 4% (217) Less than one year 1% (45) Total votes: 6,149"
+    "Approximately how long have you been reading MLB Trade Rumors? Less than one year 1-2 years 3-5 years 6-10 years 11-15 years 16-19 years 20+ years Vote Vote to see results 6-10 years 31% (1,893) 11-15 years 24% (1,506) 3-5 years 17% (1,060) 16-19 years 12% (759) 20+ years 11% (708) 1-2 years 4% (218) Less than one year 1% (45) Total votes: 6,189"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2015/06/MLBTR-image-325x325.png",
    "players": []
@@ -8689,31 +8722,6 @@
     [
      "Mason Miller",
      695243
-    ]
-   ]
-  },
-  {
-   "title": "Reds To Sign Dominic Fletcher To Minors Deal",
-   "link": "https://www.mlbtraderumors.com/2026/11/reds-to-sign-dominic-fletcher-to-minors-deal.html",
-   "date": "2026-11-19T18:31:43.000Z",
-   "teams": [
-    "CIN"
-   ],
-   "body": [
-    "Veteran outfielder Dominic Fletcher is sticking with the Reds on a minor league deal, per Mark Sheldon of MLB.com. The agreement includes an invitation to MLB Spring Training. Fletcher spent the final month of last season at Triple-A Louisville.",
-    "The 29-year-old Fletcher began the year in the Pirates’ system. He had a strong year at Triple-A Indianapolis, slashing.301/.386/.485 across 63 games. Fletcher didn’t earn a big-league promotion and exercised an opt-out clause in his deal in July. He wound up back with Indianapolis later in the month.",
-    "Pittsburgh released Fletcher again in mid-August. He latched on with the Reds in early September. Fletcher struggled in 14 games with Louisville and returned to minor league free agency. He’s decided to stay in the organization and will have a shot to earn a roster spot in the spring.",
-    "Fletcher last played in the majors in 2025. He appeared in 12 games with the White Sox. He was a league-average bat in Chicago across a small sample, but has generally underwhelmed in the big leagues. Fletcher has a 67 wRC+ in 377 MLB plate appearances. He debuted with the Diamondbacks in 2023. The White Sox acquired him straight up for minor league pitcher Cristian Mena in February 2024."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/DominicFletcher-1024x683.jpg",
-   "players": [
-    [
-     "Dominic Fletcher",
-     666150
-    ],
-    [
-     "Cristian Mena",
-     691441
     ]
    ]
   },
