@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-20T19:50:36.896Z",
+ "updated": "2026-12-20T20:00:40.761Z",
  "articles": [
+  {
+   "title": "Poll: Which Of The Rockies’ Pitching Acquisitions Will Be The Most Valuable In 2027?",
+   "link": "https://www.mlbtraderumors.com/2026/12/poll-which-of-the-rockies-pitching-acquisitions-will-be-the-most-valuable-in-2027.html",
+   "date": "2026-12-20T19:56:19.000Z",
+   "teams": [
+    "COL"
+   ],
+   "body": [
+    "You have to give them credit. The Rockies were quite active in trying to upgrade their starting rotation before the lockout. On November 19, they acquired Davis Martin from the White Sox, along with Luis Castillo and his $22.75MM salary. Six days later, they agreed to terms with left-handers David Peterson (two years, $32MM) and Patrick Sandoval (three years, $42MM). The Peterson and Sandoval deals were the Rockies’ first multi-year free agent pitching signings in over two decades, not counting their re-signing of Jorge De La Rosa in 2010.",
+    "It’s a different approach than the Rockies took in the previous offseason. Knowing the difficulties of luring pitchers to Coors Field long-term, they opted for cheap one-year deals with Michael Lorenzen, Tomoyuki Sugano, and Jose Quintana. None of those deals worked out well. The Rockies’ rotation had a 6.28 earned run average and 16.1% strikeout rate — both easily the worst marks in the Majors.",
+    "The club opted for the trade market and multi-year deals this time around. They’re not perfect moves — the Sandoval deal in particular is an overpay — but at least they’re all veteran arms with something of a track record, as opposed to fringe starters. If the group can be a middle-of-the-pack, or even a No. 20-23 rotation in the league, that would count as a win for the Rockies. In short, the 2026 rotation was the worst in the league, so there’s nowhere to go but up."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/davis-martin-whitesox-2026-1024x683.jpg",
+   "players": [
+    [
+     "Davis Martin",
+     663436
+    ],
+    [
+     "Luis Castillo",
+     622491
+    ],
+    [
+     "David Peterson",
+     656849
+    ],
+    [
+     "Patrick Sandoval",
+     663776
+    ],
+    [
+     "Michael Lorenzen",
+     547179
+    ],
+    [
+     "Tomoyuki Sugano",
+     608372
+    ],
+    [
+     "Jose Quintana",
+     500779
+    ]
+   ]
+  },
   {
    "title": "Tigers, Pablo Reyes Agree To Minor League Deal",
    "link": "https://www.mlbtraderumors.com/2026/12/tigers-pablo-reyes-agree-to-minor-league-deal.html",
@@ -6662,42 +6706,6 @@
     [
      "Zack Kelly",
      677161
-    ]
-   ]
-  },
-  {
-   "title": "Rockies Sign Patrick Sandoval",
-   "link": "https://www.mlbtraderumors.com/2026/11/rockies-patrick-sandoval-agree-to-three-year-deal.html",
-   "date": "2026-11-29T20:16:42.000Z",
-   "teams": [
-    "COL"
-   ],
-   "body": [
-    "November 29: The Rockies officially announced Sandoval’s signing today. To clear 40-man roster space, the team designated right-hander Jeff Criswell for assignment. Criswell threw four innings of two-run ball for the Rockies this year but mostly pitched at Triple-A Albuquerque with poor results. He also missed time for a right shoulder strain. If Criswell clears waivers, he’ll need to accept an outright assignment to Albuquerque, as he does not have three years of service time and has not been outrighted in the past. The team’s roster is now at an even 40 players.",
-    "November 25: The Rockies are in agreement with free agent starter Patrick Sandoval on a three-year, $42MM contract, reports Jeff Passan of ESPN. The veteran left-hander joins David Peterson, Davis Martin and Luis Castillo in a rotation that has been completely overhauled within the last week. Sandoval is represented by THE TEAM. Colorado will need to make two cuts to open space on the 40-man roster for tonight’s signings.",
-    "It’s a stunning deal, both because of Sandoval’s recent track record and Colorado’s history of being unable to lure free agent arms to Coors Field. Those factors are surely related, as the term and $14MM average annual value were seemingly the cost of doing business to get Sandoval to sign up for pitching at altitude."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-09-27T233932Z_2064337651_MT1USATODAY29937080_RTRMADP_3_MLB-CHICAGO-CUBS-AT-BOSTON-RED-SOX-1024x683.jpg",
-   "players": [
-    [
-     "Patrick Sandoval",
-     663776
-    ],
-    [
-     "Jeff Criswell",
-     676105
-    ],
-    [
-     "David Peterson",
-     656849
-    ],
-    [
-     "Davis Martin",
-     663436
-    ],
-    [
-     "Luis Castillo",
-     622491
     ]
    ]
   },
