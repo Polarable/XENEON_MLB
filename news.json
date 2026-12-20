@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-20T18:00:41.702Z",
+ "updated": "2026-12-20T18:10:37.345Z",
  "articles": [
+  {
+   "title": "Tigers, Pablo Reyes Agree To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/tigers-pablo-reyes-agree-to-minor-league-deal.html",
+   "date": "2026-12-20T18:07:40.000Z",
+   "teams": [
+    "DET"
+   ],
+   "body": [
+    "The Tigers have agreed to a minor league deal with utility player Pablo Reyes, per Mike Rodriguez of Rompiendo Sports. Reyes was most recently in the Angels organization and elected minor league free agency in November. He receives an invite to the Tigers’ Spring Training.",
+    "The 33-year-old Reyes last appeared in the big leagues in 2025. He went 6-for-31 with ten strikeouts in 25 games for the Yankees. He went across town to the Mets that June, following a DFA and outright by the Yankees. He signed a minors deal with the Padres after the season and opened 2026 with their Triple-A affiliate in El Paso. Reyes was released in July, which led him to join the Angels.",
+    "Reyes has hit pretty well at Triple-A recently. For three straight years, he’s put up wRC+ values around 128-129 while walking a healthy amount and avoiding strikeouts. In essence, he’s a typical Quad-A bat and depth piece. Of course, those minor league results have not translated against big league pitching.",
+    "Reyes has a 76 wRC+ in 606 plate appearances in the Majors. Aside from a decent, 18-game cameo in 2018, the closest he came to average hitting was in 2023. In that year, Reyes took 185 trips to the plate for the Red Sox and slashed.287/.339/.377 — good for a 95 wRC+, or 5% lower than the average hitter. Throughout his career, the righty-swinging Reyes has been around average against southpaws (98 wRC+) but near-unplayable when he doesn’t have the platoon advantage (62 wRC+)."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/pablo-reyes-padres-2026-1024x683.jpg",
+   "players": [
+    [
+     "Pablo Reyes",
+     622569
+    ]
+   ]
+  },
   {
    "title": "This Day In Transactions History: The Evan Longoria Trade",
    "link": "https://www.mlbtraderumors.com/2026/12/this-day-in-transactions-history-the-evan-longoria-trade.html",
@@ -309,35 +330,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2025/06/zach-penrod-red-sox-1024x683.jpg",
    "players": []
-  },
-  {
-   "title": "The Opener: Moore, Reds, Astros",
-   "link": "https://www.mlbtraderumors.com/2026/12/the-opener-moore-reds-astros.html",
-   "date": "2026-12-19T14:28:10.000Z",
-   "teams": [],
-   "body": [
-    "One year ago today, the Pirates, Astros, and Rays swung one of the most impactful trades of the 2025-26 offseason. Pittsburgh’s end of the deal saw the Buccos acquire Brandon Lowe, Mason Montgomery, and Jake Mangum while giving up only right-hander Mike Burrows, who went to Houston. As MLBTR’s Charlie Wright observed a couple of months ago, the trade is already looking like a huge win for the Pirates, and since Lowe remains a free agent, the deal could continue paying dividends if Lowe re-signs with his still-interested former club.",
-    "Longtime Athletics broadcaster Monte Moore passed away earlier this week at age 96. Moore’s time with the A’s dates back to their time in Kansas City, as Moore started calling A’s games on the radio in 1962 and stayed in the role even after the team moved to Oakland prior to the start of the 1968 season. Moore was the Athletics’ primary radio voice through the 1977 campaign, and he then returned as a TV broadcaster on a part-time basis in 1985, and then on a full-time basis for the 1988-92 seasons. Even if you never heard Moore call a game, you’ve likely used one of his chief catchphrases without even realizing it — Moore popularized the “dinger” nickname for home runs, as recently noted by The Athletic’s Melissa Lockard. We at MLB Trade Rumors send our condolences to Moore’s family, friends, and loved ones."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-02-24T213826Z_1012901665_MT1USATODAY28329118_RTRMADP_3_MLB-SPRING-TRAINING-SAN-FRANCISCO-GIANTS-AT-LOS-ANGELES-ANGELS-1024x683.jpg",
-   "players": [
-    [
-     "Brandon Lowe",
-     664040
-    ],
-    [
-     "Mason Montgomery",
-     682254
-    ],
-    [
-     "Jake Mangum",
-     663968
-    ],
-    [
-     "Mike Burrows",
-     681347
-    ]
-   ]
   },
   {
    "title": "Reds Sign Three Players To Minor League Deals",
@@ -7178,27 +7170,6 @@
      "Luis Gil",
      661563
     ],
-    [
-     "Ha-Seong Kim",
-     673490
-    ]
-   ]
-  },
-  {
-   "title": "Tigers Sign Ha-Seong Kim",
-   "link": "https://www.mlbtraderumors.com/2026/11/tigers-to-sign-ha-seong-kim.html",
-   "date": "2026-11-27T22:06:41.000Z",
-   "teams": [
-    "DET"
-   ],
-   "body": [
-    "November 27: The Tigers officially announced Kim’s deal today. Jason Beck of MLB.com provides specifics on the incentives. Kim gets $250K for getting to 400 plate appearances and the same bonus at 450, 500 and 550 plate appearances.",
-    "November 24: The Tigers and infielder Ha-Seong Kim have agreed to a one-year, $5MM deal, reports Jeff Passan of ESPN. The Boras Corporation client can earn an extra $1MM via incentives, per Jon Heyman of The New York Post. Detroit has a full 40-man roster and will need to make a corresponding move once this becomes official.",
-    "It’s a buy-low move for the Tigers, as Kim has battled injuries and underperformed for the past two years but was quite good before that. Kim started his career in the KBO League in South Korea then signed with the Padres ahead of the 2021 season. His first campaign in San Diego was fairly unremarkable but he got into a good groove after that.",
-    "From 2022 to 2024, he got into 423 games and stepped to the plate 1,678 times. His 11% walk rate and 17.9% strikeout rate were both a few ticks better than average. He slashed a combined.250/.336/.385 for a 106 wRC+ over that span. He also stole 72 bases and got good grades for his glovework at shortstop, second base and third base. FanGraphs considered the whole package to be worth 10.5 wins above replacement over those three years."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/07/Ha_Seong_Kim_Braves-1024x683.jpg",
-   "players": [
     [
      "Ha-Seong Kim",
      673490
