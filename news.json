@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:10:36.869Z",
+ "updated": "2026-12-21T18:20:54.284Z",
  "articles": [
   {
    "title": "Poll: Does MLB Have A Competitive Balance Problem?",
@@ -7,7 +7,7 @@
    "date": "2026-12-21T17:53:33.000Z",
    "teams": [],
    "body": [
-    "Does MLB have a competitive balance problem? Yes No Vote Vote to see results Yes 55% (492) No 45% (400) Total votes: 892"
+    "Does MLB have a competitive balance problem? Yes No Vote Vote to see results Yes 56% (768) No 44% (601) Total votes: 1,369"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/brewers-world-series-trophy-1024x819.jpg",
    "players": []
@@ -514,6 +514,21 @@
    ]
   },
   {
+   "title": "Orioles Sign Zach Penrod To Minor League Contract",
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-sign-zach-penrod-to-minor-league-contract.html",
+   "date": "2026-12-19T14:54:45.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles have signed left-hander Zach Penrod to a minor league deal, The Athletic’s Will Sammon reports. The 29-year-old Penrod will earn $900K if he makes Baltimore’s active roster.",
+    "Sammon writes that the O’s intend to use Penrod as a starter, which isn’t an entirely new role since the southpaw primarily worked as a starter in his indy ball days and through most of the 2024 minor league season. Since that time, however, Penrod has worked out of the pen, with his “starts” over the last two years coming in an opener role. The Orioles could always move Penrod back into a pure relief role if the experiment doesn’t work out, but having Penrod available even as a swingman would be helpful to the depth chart.",
+    "No matter his role, Penrod’s primary concern will be fixing his control. After posting an ugly 20.7% walk rate over 33 1/3 minor league frames for the Red Sox and Dodgers in 2025, Penrod improved but only to a 16BB% in 46 1/3 innings with the Nationals’ Triple-A affiliate this year. Penrod’s 4.27 ERA for Rochester was pretty respectable given all the free passes, but he’ll obviously need to get his walk rate in much better shape to get another look in the majors."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/06/zach-penrod-red-sox-1024x683.jpg",
+   "players": []
+  },
+  {
    "title": "Reds Sign Three Players To Minor League Deals",
    "link": "https://www.mlbtraderumors.com/2026/12/reds-sign-three-players-to-minor-league-deals.html",
    "date": "2026-12-19T03:13:07.000Z",
@@ -934,8 +949,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/beyond-baseball-chris-ray-craft-brewer.html",
    "date": "2026-12-16T03:59:33.000Z",
    "teams": [
-    "SF",
     "BAL",
+    "SF",
     "SEA",
     "TEX"
    ],
@@ -1124,6 +1139,27 @@
     [
      "Jake Bauers",
      641343
+    ]
+   ]
+  },
+  {
+   "title": "Chris Bassitt Plans To Continue Playing",
+   "link": "https://www.mlbtraderumors.com/2026/12/chris-bassitt-plans-to-continue-playing.html",
+   "date": "2026-12-15T21:30:08.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "Veteran right-hander Chris Bassitt mulled retirement following the 2026 season, but the right-hander now has his sights set on a 13th season in the majors. Bassitt tells Matt Weyrich and Josh Tolentino of the Baltimore Sun that he plans to pitch next year in what would be his age-38 campaign. (Bassitt turns 38 in February.)",
+    "Late in the 2026 season, Bassitt spoke somewhat nebulously when asked whether he planned to continue his career. He acknowledged that with a young family — he and his wife have a seven-year-old and three-year-old — there were more considerations than whether he feels he’s physically capable of pitching into next year (and possibly beyond).",
+    "There was surely a physical component to consider as well. Bassitt required midseason surgery to remove a bone spur from his lower back that had hobbled him throughout the season’s first few months. Bassitt acknowledged that he realized he was physically “compromised” not long into the 2026 season and that he “just could not move in the correct way” in the 12 outings he made before landing on the injured list.",
+    "The results back that up. Through his first dozen appearances as an Oriole, Bassitt was roughed up for a 5.27 ERA with strikeout and walk rates (14.2% and 8.4%, respectively) well off from his typical levels (22.8% and 7.2% from 2019-25). His four-seamer averaged 91.5 mph, while his sinker sat 91.9 mph."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/08/chris-bassitt-1024x683.jpg",
+   "players": [
+    [
+     "Chris Bassitt",
+     605135
     ]
    ]
   },
@@ -2079,8 +2115,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/clay-dalrymple-passes-away.html",
    "date": "2026-12-09T16:55:16.000Z",
    "teams": [
-    "PHI",
-    "BAL"
+    "BAL",
+    "PHI"
    ],
    "body": [
     "Longtime big leaguer Clay Dalrymple passed away last week, according to multiple sources. He was 89 years old.",
@@ -2096,8 +2132,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-catcher-terry-kennedy.html",
    "date": "2026-12-09T03:59:48.000Z",
    "teams": [
-    "SD",
     "BAL",
+    "SD",
     "SF",
     "STL"
    ],
@@ -3025,6 +3061,30 @@
    ]
   },
   {
+   "title": "Orioles Notes: Rogers, Westburg, Coaching Staff",
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-notes-rogers-westburg-coaching-staff.html",
+   "date": "2026-12-05T17:32:29.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles recently saw left-hander Trevor Rogers depart for the Cubs on a five-year, $120MM contract. It seems that while Baltimore had some interest in bringing Rogers back, that was outweighed by their preference for Freddy Peralta, who signed a five-year, $125MM deal. The O’s reportedly made no formal offer to Rogers, according to Roch Kubatko of MASN Sports.",
+    "With the deals that the two players ended up getting, there’s logic to the Orioles replacing Rogers with Peralta. The latter required only $5MM in additional money over the same term. Signing Peralta also spares the club from losing a draft pick, since his mid-season trade from the Mets to the Rays rendered him ineligible to receive a qualifying offer. The O’s issued the $23.15MM QO to Rogers. Since Baltimore is a revenue-sharing recipient and Rogers signed for far more than $50MM with the Cubs, the Orioles will get a compensatory pick after the first round of the 2027 draft.",
+    "The team’s preference for Peralta may also be a matter of track record. From 2021-25 with the Brewers, Peralta was one of the better starters in the game. He posted a 3.27 earned run average over 139 starts along with a 29.5% strikeout rate. The latter was fourth-highest among starters with at least 600 innings pitched in that span. Peralta’s 14.8 fWAR in that span was tied for 18th out of 167 qualified starters."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/jordan-westburg-orioles-2025-1024x682.jpg",
+   "players": [
+    [
+     "Trevor Rogers",
+     669432
+    ],
+    [
+     "Freddy Peralta",
+     642547
+    ]
+   ]
+  },
+  {
    "title": "This Date In Transactions History: The Blue Jays/Padres 1990 Blockbuster",
    "link": "https://www.mlbtraderumors.com/2026/12/this-date-in-transactions-history-the-blue-jays-padres-1990-blockbuster.html",
    "date": "2026-12-05T16:21:24.000Z",
@@ -3100,6 +3160,26 @@
     [
      "Jair Camargo",
      665856
+    ]
+   ]
+  },
+  {
+   "title": "Orioles Sign Angel Perdomo To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-sign-angel-perdomo-to-minor-league-deal.html",
+   "date": "2026-12-04T23:45:09.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles announced that they have agreed to terms on a minor league deal with left-hander Angel Perdomo. The southpaw will presumably be invited to big league camp in spring training, if the lockout is resolved in time for that to occur as scheduled.",
+    "Perdomo, 33 in May, has generally had big strikeout numbers in his career while also giving out too many walks. He throws a four-seamer, slider and changeup. His fastball has sat around 94 miles per hour in his career but his 6’8″ frame helps him drive down the mound and perhaps make it seem faster to hitters. Conversely, it’s also possible that his long levers make it harder for him to find the plate.",
+    "In 52 big league innings, Perdomo has faced 231 batters and racked up 79 strikeouts, an amazing 34.2% clip. But he has also given out 37 walks, an awful 16% pace. He’s also hit seven batters, so it’s actually been 19% of opponents getting a free trip to first base. That has surely played a role in his 5.54 earned run average. It’s been a similar story in the minors, though with more success. From 2021 to 2023, he logged 70 2/3 frames on the farm with a 2.17 ERA, 40.3% strikeout rate and 13.2% walk rate."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/04/AngelPerdomo-Athletics-1024x683.jpg",
+   "players": [
+    [
+     "Angel Perdomo",
+     622780
     ]
    ]
   },
@@ -5074,8 +5154,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/multiple-teams-interested-in-sean-newcomb.html",
    "date": "2026-12-01T21:15:44.000Z",
    "teams": [
-    "CLE",
     "BAL",
+    "CLE",
     "LAD",
     "MIA",
     "MIN",
@@ -7000,6 +7080,64 @@
    ]
   },
   {
+   "title": "Orioles Designate Braden Nett For Assignment",
+   "link": "https://www.mlbtraderumors.com/2026/11/orioles-designate-braden-nett-for-assignment.html",
+   "date": "2026-11-28T18:54:10.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "The Orioles announced that right-hander Braden Nett has been designated for assignment. The move opens up a 40-man roster spot for Luis Robert Jr., whose one-year contract is now official.",
+    "It’s the second DFA for Nett in less than two weeks, as Baltimore only just claimed the righty off the Athletics’ waiver wire on November 19. He has never been outrighted off a 40-man roster, so if he clears waivers, the Orioles would be able to outright the 24-year-old to the minors and keep him in the organization.",
+    "Another waiver claim wouldn’t be a surprise, as another club could look past Nett’s rough 2026 season just as Baltimore did only days ago. It was just over a year ago that the A’s thought enough of Nett to put him on their 40-man roster in advance of the Rule 5 Draft, since Nett posted some intriguing results in Double-A ball and was part of the four-prospect package the Athletics received from the Padres for Mason Miller and JP Sears.",
+    "Injuries sidelined Nett for most of the first two months of the 2026 campaign, and he struggled both at Double-A and in his first taste of Triple-A ball. Over 41 2/3 combined innings for the Athletics’ top two affiliates and their rookie ball club while on injury rehab, Nett posted a 7.99 ERA and a garish 21.7% walk rate. Control had frequently been an issue in Nett’s previous four seasons, but the 2026 campaign took things to an unwelcome new low point."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-02-20T180710Z_1964284397_MT1USATODAY28292909_RTRMADP_3_MLB-ATHLETICS-MEDIA-DAY-scaled-e1794943322311-1024x684.jpg",
+   "players": [
+    [
+     "Luis Robert Jr.",
+     673357
+    ],
+    [
+     "Mason Miller",
+     695243
+    ],
+    [
+     "JP Sears",
+     676664
+    ]
+   ]
+  },
+  {
+   "title": "Orioles Re-Sign Luis Robert Jr.",
+   "link": "https://www.mlbtraderumors.com/2026/11/orioles-luis-robert-jr-reportedly-finalizing-contract.html",
+   "date": "2026-11-28T18:50:41.000Z",
+   "teams": [
+    "BAL"
+   ],
+   "body": [
+    "TODAY: The Orioles have officially announced the Robert signing, and designated right-hander Braden Nett for assignment in the 40-man roster move. (Nett’s DFA is covered in greater detail in this post.)",
+    "NOVEMBER 25: The Orioles are reportedly in agreement to bring back center fielder Luis Robert Jr. on a one-year deal. It’ll be a $12MM guarantee for the Boras Corporation client, who is expected to be the team’s everyday center fielder. Baltimore’s 40-man roster is at capacity, so they’ll need to designate someone for assignment to finalize the contract.",
+    "Playing Robert up the middle pushes Colton Cowser to a corner, likely opposite Dylan Beavers. Cowser has improved defensively and handled himself well in center this year, so he should be a plus in either left or right field. He’ll maintain the ability to move back to center field if Robert misses any time with injury.",
+    "There’s a good chance that’ll be necessary. Robert’s injury history is well known. He has yet to make it through a 162-game season without at least one stint on the injured list. Robert has only once exceeded 110 games played, when he logged 145 contests and tallied just shy of 600 plate appearances for the 2023 White Sox. He hit 38 homers with plus center field defense that year, showing a down-ballot MVP ceiling if he put everything together."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/09/2026-09-04T022021Z_1565601483_MT1USATODAY29730878_RTRMADP_3_MLB-BOSTON-RED-SOX-AT-BALTIMORE-ORIOLES-1024x683.jpg",
+   "players": [
+    [
+     "Luis Robert Jr.",
+     673357
+    ],
+    [
+     "Colton Cowser",
+     681297
+    ],
+    [
+     "Dylan Beavers",
+     687637
+    ]
+   ]
+  },
+  {
    "title": "Cardinals Open To Trading Victor Scott II, Looking For Short-Term Pitching Adds",
    "link": "https://www.mlbtraderumors.com/2026/11/cardinals-open-to-trading-victor-scott-ii-looking-for-short-term-pitching-adds.html",
    "date": "2026-11-28T15:17:48.000Z",
@@ -7036,6 +7174,31 @@
     [
      "Christian Montes De Oca",
      801216
+    ]
+   ]
+  },
+  {
+   "title": "Cubs Sign Trevor Rogers",
+   "link": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html",
+   "date": "2026-11-28T04:30:34.000Z",
+   "teams": [
+    "BAL",
+    "CHC"
+   ],
+   "body": [
+    "Nov. 27: The Cubs have officially announced the signing of Rogers. Per Jon Heyman of The New York Post, Rogers will make a salary of $17MM next year, followed by $23MM in the next three years, and then $24MM in the final season. $2.5MM is deferred annually in the final four years. There’s a 2032 mutual option worth $25MM, with a $10MM buyout. $5MM of the buyout will be deferred.",
+    "Nov. 23: The Cubs have made their first big move on the pitching front. Chicago is reportedly in agreement with starter Trevor Rogers on a five-year, $120MM contract. The deal, which is pending a physical, includes an escalator package and some deferrals that’ll bring down the net present value. Rogers is represented by PSI Sports Management. Chicago has three openings on the 40-man roster and can finalize the signing without any corresponding moves.",
+    "Rogers comes off the board one day after the Mets landed Tarik Skubal. Chicago seemingly never had interest in spending at the level to add Skubal, making Rogers a logical target. President of baseball operations Jed Hoyer opened the offseason by noting that starting pitching would be the priority."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-06-21T204158Z_395678364_MT1USATODAY29242574_RTRMADP_3_MLB-BALTIMORE-ORIOLES-AT-LOS-ANGELES-DODGERS-1024x683.jpg",
+   "players": [
+    [
+     "Trevor Rogers",
+     669432
+    ],
+    [
+     "Tarik Skubal",
+     669373
     ]
    ]
   },
@@ -7292,8 +7455,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/marlins-blue-jays-reportedly-showed-interest-in-luis-robert-jr.html",
    "date": "2026-11-26T20:45:05.000Z",
    "teams": [
-    "MIA",
     "BAL",
+    "MIA",
     "TOR"
    ],
    "body": [
