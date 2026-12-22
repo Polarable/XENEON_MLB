@@ -1,6 +1,27 @@
 {
- "updated": "2026-12-22T23:20:35.807Z",
+ "updated": "2026-12-22T23:30:38.341Z",
  "articles": [
+  {
+   "title": "Cubs Sign Cody Bolton To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/cubs-sign-cody-bolton-to-minor-league-deal.html",
+   "date": "2026-12-22T23:28:14.000Z",
+   "teams": [
+    "CHC"
+   ],
+   "body": [
+    "Right-hander Cody Bolton has signed a minor league deal with the Cubs, according to his transactions tracker at MLB.com. He will presumably receive an invite to big league camp in spring training, though if the lockout really drags on, Bolton might already be pitching in minor league games by the time spring training begins for the players who are currently locked out.",
+    "Bolton, 29 in June, has seen action in each of the past four big league seasons. That has come in journeyman fashion, as he appeared for a different club in each of those campaigns. It was the Pirates in 2023, the Mariners the season after, the Guardians last year and the Astros this year.",
+    "Between those four clubs, Bolton has racked up 62 innings, allowing 5.66 earned runs per nine. His 21% strikeout rate, 12.9% walk rate and 38.1% ground ball rate are all a bit worse than league average.",
+    "He continues to get chances because he has a six-pitch mix with his fastball velocity sitting in the mid-90s. He has been able to use those offerings to post strong minor league results. Over the past five years, he threw 184 innings on the farm with a 3.42 ERA. His 10.4% walk rate was still a tad high but pretty close to average, while his 24.5% strikeout rate was a bit better than par."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/05/cody-bolton-astros-1024x683.jpg",
+   "players": [
+    [
+     "Cody Bolton",
+     675989
+    ]
+   ]
+  },
   {
    "title": "Phillies Hire Joey Wendle For Player Development Role",
    "link": "https://www.mlbtraderumors.com/2026/12/phillies-hire-joey-wendle-for-player-development-role.html",
@@ -32,7 +53,7 @@
    "date": "2026-12-22T19:42:07.000Z",
    "teams": [],
    "body": [
-    "Do you use the Trade Rumors app? Yes No Vote Vote to see results No 61% (2,100) Yes 39% (1,319) Total votes: 3,419"
+    "Do you use the Trade Rumors app? Yes No Vote Vote to see results No 62% (2,146) Yes 38% (1,343) Total votes: 3,489"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/08/TradeRumors-AppStore-featuredimage-0526-v2-1.png",
    "players": []
@@ -264,28 +285,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/Dennis_Sarfate_Orioles-1024x683.jpg",
    "players": []
-  },
-  {
-   "title": "KBO’s NC Dinos Sign Edouard Julien, Jason Alexander",
-   "link": "https://www.mlbtraderumors.com/2026/12/edouard-julien-jason-alexander-sign-korea-kbo-nc-dinos.html",
-   "date": "2026-12-21T16:45:05.000Z",
-   "teams": [],
-   "body": [
-    "The NC Dinos of the Korea Baseball Organization have signed infielder Edouard Julien and right-hander Jason Alexander, the team announced (link via Jee-ho Yoo of South Korea’s Yonhap News Agency). Julien, a client of ISE Baseball, is guaranteed $1MM on his one-year deal. Alexander, represented by Apex Baseball, is guaranteed $700K and can tack another $200K on via incentives.",
-    "Julien, 27, took home an overslot bonus of nearly $500K as an 18th-rounder of the Twins and ranked among the game’s top 100 prospects heading into the 2023 season. At the time, Julien was coming off a massive.300/.441/.490 batting line as a 23-year-old at the Double-A level, where he’d popped 17 homers, swiped 19 bags and walked at a gargantuan 19.3% clip. Julien’s defense has never been considered strong, but he carried a substantial offensive pedigree into his big league debut in 2023.",
-    "That debut could scarcely have gone better. Julien appeared in 109 games and took 408 plate appearances as a rookie. He batted.263/.381/.459 with 16 homers while walking in just shy of 16% of his plate appearances. A 31.4% strikeout rate was an obvious blemish, but Julien had only fanned in about 24% of his minor league plate appearances the prior two seasons. The stage seemed set for him to be an integral part of Minnesota’s lineup moving forward."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2023/05/USATSI_20742859-1024x683.jpg",
-   "players": [
-    [
-     "Edouard Julien",
-     666397
-    ],
-    [
-     "Jason Alexander",
-     669920
-    ]
-   ]
   },
   {
    "title": "Angels Interested In Dodgers AGM Billy Gasparino For Front Office Vacancy",
@@ -6816,8 +6815,8 @@
    "link": "https://www.mlbtraderumors.com/2026/11/cubs-white-sox-interested-in-logan-webb.html",
    "date": "2026-11-30T02:01:26.000Z",
    "teams": [
-    "CHC",
     "CWS",
+    "CHC",
     "SF"
    ],
    "body": [
