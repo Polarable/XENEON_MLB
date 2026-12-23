@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-23T16:50:37.070Z",
+ "updated": "2026-12-23T17:00:47.503Z",
  "articles": [
+  {
+   "title": "Orioles Make Multiple Player Development Hires",
+   "link": "https://www.mlbtraderumors.com/2026/12/orioles-hire-devin-rose-red-sox-steven-pollakov-cubs.html",
+   "date": "2026-12-23T16:52:04.000Z",
+   "teams": [
+    "BAL",
+    "BOS",
+    "CHC"
+   ],
+   "body": [
+    "The Orioles are hiring Devin Rose away from the division-rival Red Sox, reports Chris Cotillo of MassLive.com. He’d held the title of “pitching strategist” in Boston. The O’s are also hiring former Cubs coach Steven Pollakov as their assistant director of hitting, per Andy Kostka of the Baltimore Banner. He’d been a minor league hitting coach and hitting coordinator in the Cubs’ system.",
+    "Rose will take on the title “director of pitching initiatives” in Baltimore, per Kostka. Baltimore is also promoting minor league pitching coordinator Adam Schuck to the organization’s overall director of pitching, Kostka further reports.",
+    "Rose is the second loss from Boston’s pitching factory this week; the White Sox hired now-former Red Sox pitching coordinator Nick Otte as their new director of pitching as well. In recent seasons, the Red Sox’ system has churned out several talented young hurlers.",
+    "Payton Tolle has quickly emerged as a high-end option in the Boston rotation. Jake Bennett, acquired from the Nats last offseason, debuted and cemented himself in the Boston rotation with a nice rookie year. Fellow left-hander Connelly Early looked to be on his way to a similar outcome before injuries intervened; he was traded to Washington this past summer in a swap for Curtis Mead but has posted strong numbers to this point in his young career. The Red Sox helped former third-round pick Anthony Eyanson — now with the Orioles after headlining this summer’s Adley Rutschman trade — into one of the sport’s top pitching prospects."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/devin-rose-red-sox-scaled-e1798044625998-1024x675.jpg",
+   "players": [
+    [
+     "Payton Tolle",
+     801139
+    ],
+    [
+     "Jake Bennett",
+     687562
+    ],
+    [
+     "Connelly Early",
+     813349
+    ],
+    [
+     "Curtis Mead",
+     678554
+    ],
+    [
+     "Adley Rutschman",
+     668939
+    ]
+   ]
+  },
   {
    "title": "The Opener: Foreign Deals, Player Chat, Walker",
    "link": "https://www.mlbtraderumors.com/2026/12/the-opener-foreign-deals-player-chat-walker.html",
@@ -150,7 +189,7 @@
    "date": "2026-12-22T19:42:07.000Z",
    "teams": [],
    "body": [
-    "Do you use the Trade Rumors app? Yes No Vote Vote to see results No 64% (3,416) Yes 36% (1,927) Total votes: 5,343"
+    "Do you use the Trade Rumors app? Yes No Vote Vote to see results No 64% (3,427) Yes 36% (1,932) Total votes: 5,359"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/08/TradeRumors-AppStore-featuredimage-0526-v2-1.png",
    "players": []
@@ -178,7 +217,7 @@
     "MIN"
    ],
    "body": [
-    "The Hanshin Tigers of Japan’s Nippon Professional Baseball announced this week that they’ve signed outfielder Matt Wallner for the 2027 season. The former Twins slugger, a client of Excel Sports Management, was non-tendered by Minnesota last month.",
+    "The Hanshin Tigers of Japan’s Nippon Professional Baseball announced this week that they’ve signed outfielder Matt Wallner for the 2027 season. The former Twins slugger, a client of agent Matt Laird, was non-tendered by Minnesota last month.",
     "Wallner, 29, is a Twin Cities native who spent two-plus seasons as the primary right fielder for the Twins. He possesses off-the-charts raw power and elite bat speed but has been far too strikeout-prone to this point in his pro career.",
     "Selected with the No. 39 overall pick out of the University of Southern Mississippi back in 2019, Wallner debuted for his hometown club in 2022 and posted modest numbers in 18 games. He posted huge power numbers and strikeout totals alike in both 2023 and 2024. Both were partial seasons, as Wallner wound up with good numbers in the aggregate but only after starting poorly and being optioned. Wallner tallied 515 plate appearances between those two seasons and batted.254/.371/.515 with 27 homers, a 10.1% walk rate and a 34% strikeout rate.",
     "In 2025, Wallner appeared in a career-high 104 games and tallied 392 plate appearances with a.202/.311/.464 batting line and 22 homers. He actually cut his strikeout rate to a career-low 29.1% and upped his walk rate to a career-best 11.7%, but a paltry.228 average on balls in play weighed down his overall rate stats."
@@ -287,24 +326,6 @@
     [
      "Tyler Zuber",
      676604
-    ]
-   ]
-  },
-  {
-   "title": "Chris Bassitt On Pace Of MLB/MLBPA Negotiations",
-   "link": "https://www.mlbtraderumors.com/2026/12/chris-bassitt-mlbpa-negotiate-daily-spring-training.html",
-   "date": "2026-12-21T22:15:04.000Z",
-   "teams": [],
-   "body": [
-    "We’re about three weeks into the lockout that MLB implemented upon the expiration of the 2022-26 collective bargaining agreement. The league and the MLBPA met last Thursday in what’s expected to be their final sitdown of the calendar year. Reportedly, that meeting focused primarily on non-core issues, meaning the league’s push for the implementation of a salary cap/floor system was not discussed at great length. (Every proposal from MLB thus far has been contingent on that change going into place; union proposals have been contingent on no cap being in place.)",
-    "It’s not clear when the two parties will next sit down, but to this point, negotiations haven’t progressed in any meaningful way. Veteran pitcher Chris Bassitt joined Matt Weyrich and Josh Tolentino on the Early Birds podcast recently to discuss a wide range of topics, but his status as one of the eight players on the MLBPA’s executive subcommittee naturally led to plenty of labor talk.",
-    "One topic addressed by Bassitt — and one that has been repeatedly brought up by fans — is the lack of any real consistency when it comes to the two parties meeting. To this point, the league and union have only had a handful of actual negotiation sessions. Bassitt contended that the infrequency with which the two parties meet is due to the league’s negotiating practices. The 37-year-old righty plainly stated that if it were up to him, the two parties would be meeting daily. Doing so, he opined, could produce a new agreement before missing games in 2027 was even a consideration."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/08/chris-bassitt-1024x683.jpg",
-   "players": [
-    [
-     "Chris Bassitt",
-     605135
     ]
    ]
   },
@@ -4049,8 +4070,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
    "date": "2026-12-02T04:59:01.000Z",
    "teams": [
-    "BOS",
-    "SD"
+    "SD",
+    "BOS"
    ],
    "body": [
     "The Padres have acquired outfielder Jarren Duran from the Red Sox, according to announcements from both clubs. The Red Sox receive three prospects in return. They are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp. Infielder Gage Workman has been designated for assignment by the Padres to open a 40-man spot for Duran.",
@@ -6132,44 +6153,6 @@
    ]
   },
   {
-   "title": "Cubs Sign Teruaki Sato",
-   "link": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-teruaki-sato.html",
-   "date": "2026-11-30T23:46:59.000Z",
-   "teams": [
-    "CHC"
-   ],
-   "body": [
-    "TODAY: Sato’s deal includes a full no-trade clause for the first two seasons and then an eight-team no-trade list thereafter, according to The Associated Press’ Jay Cohen. Sato will earn $8MM in 2027, $18MM in 2028, $23MM in both 2029 and 2030, and $24MM in both 2031 and 2032.",
-    "Nov. 27: The Cubs have officially announced the signing of Sato.",
-    "Nov. 24: The Cubs have agreed to a six-year, $120MM deal with slugger Teruaki Sato. He’s expected to play a corner outfield spot in Chicago. Sato is represented by VC Sports Group.",
-    "Chicago has dropped $240MM in the span of 12 hours on two massive additions. The club signed left-hander Trevor Rogers last night, and now locks up one of the top bats in the free agent market. Sato won the Triple Crown in NPB last season, slashing.306/.383/.609 with 39 home runs.",
-    "The 27-year-old Sato has mostly played third base with the Hanshin Tigers, but he does have experience in the outfield. He’s made 44 starts in right field over the past two seasons. The Cubs entered the offseason with multiple voids to fill alongside Pete Crow-Armstrong with longtime outfielders Seiya Suzuki and Ian Happ hitting free agency."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/TeruakiSato-1-1024x683.jpg",
-   "players": [
-    [
-     "Teruaki Sato",
-     831664
-    ],
-    [
-     "Trevor Rogers",
-     669432
-    ],
-    [
-     "Pete Crow-Armstrong",
-     691718
-    ],
-    [
-     "Seiya Suzuki",
-     673548
-    ],
-    [
-     "Ian Happ",
-     664023
-    ]
-   ]
-  },
-  {
    "title": "Blue Jays Outright Shawn Ross",
    "link": "https://www.mlbtraderumors.com/2026/11/blue-jays-designate-shawn-ross-for-assignment.html",
    "date": "2026-11-30T23:17:56.000Z",
@@ -7299,31 +7282,6 @@
     [
      "Christian Montes De Oca",
      801216
-    ]
-   ]
-  },
-  {
-   "title": "Cubs Sign Trevor Rogers",
-   "link": "https://www.mlbtraderumors.com/2026/11/cubs-to-sign-trevor-rogers.html",
-   "date": "2026-11-28T04:30:34.000Z",
-   "teams": [
-    "BAL",
-    "CHC"
-   ],
-   "body": [
-    "Nov. 27: The Cubs have officially announced the signing of Rogers. Per Jon Heyman of The New York Post, Rogers will make a salary of $17MM next year, followed by $23MM in the next three years, and then $24MM in the final season. $2.5MM is deferred annually in the final four years. There’s a 2032 mutual option worth $25MM, with a $10MM buyout. $5MM of the buyout will be deferred.",
-    "Nov. 23: The Cubs have made their first big move on the pitching front. Chicago is reportedly in agreement with starter Trevor Rogers on a five-year, $120MM contract. The deal, which is pending a physical, includes an escalator package and some deferrals that’ll bring down the net present value. Rogers is represented by PSI Sports Management. Chicago has three openings on the 40-man roster and can finalize the signing without any corresponding moves.",
-    "Rogers comes off the board one day after the Mets landed Tarik Skubal. Chicago seemingly never had interest in spending at the level to add Skubal, making Rogers a logical target. President of baseball operations Jed Hoyer opened the offseason by noting that starting pitching would be the priority."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/2026-06-21T204158Z_395678364_MT1USATODAY29242574_RTRMADP_3_MLB-BALTIMORE-ORIOLES-AT-LOS-ANGELES-DODGERS-1024x683.jpg",
-   "players": [
-    [
-     "Trevor Rogers",
-     669432
-    ],
-    [
-     "Tarik Skubal",
-     669373
     ]
    ]
   },
