@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:40:39.725Z",
+ "updated": "2026-12-23T02:50:46.469Z",
  "articles": [
   {
    "title": "Austin Cox Signs With NPB’s Yokohama DeNA BayStars",
@@ -71,7 +71,7 @@
    "date": "2026-12-22T19:42:07.000Z",
    "teams": [],
    "body": [
-    "Do you use the Trade Rumors app? Yes No Vote Vote to see results No 62% (2,654) Yes 38% (1,608) Total votes: 4,262"
+    "Do you use the Trade Rumors app? Yes No Vote Vote to see results No 62% (2,682) Yes 38% (1,616) Total votes: 4,298"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/08/TradeRumors-AppStore-featuredimage-0526-v2-1.png",
    "players": []
@@ -320,6 +320,23 @@
     "Stan Kroenke’s purchase of the Angels isn’t expected to be approved by the other owners until early January, though as per the Gonzalez/Passan report, a decision on the team’s next general manager or president of baseball operations is expected to be made before 2026 is over. The new front office boss would then be officially announced as the hire once Kroenke takes over."
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/Angels-generichat-2026-1024x650.jpg",
+   "players": []
+  },
+  {
+   "title": "Red Sox Add Andy Schatzley To Coaching Staff",
+   "link": "https://www.mlbtraderumors.com/2026/12/red-sox-to-add-andy-schatzley-to-coaching-staff.html",
+   "date": "2026-12-21T03:57:31.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "TODAY: Schatzley will coach first base and Duncan will coach third base, WEEI.com’s Rob Bradford reports. Bell will be the field coordinator, according to president of baseball operations Craig Breslow (as per the Boston Globe’s Alex Speier.)",
+    "DECEMBER 17: The Red Sox are going to add Andy Schatzley to their coaching staff, per a report from Chris Cotillo and Sean McAdam of MassLive. Schatzley’s exact title hasn’t been determined but he will be working with the club’s infielders.",
+    "Schatzley spent most of the past seven years in the Angels’ system. He was managing in the minor leagues from 2021 to 2025 then joined the big league staff as major league infield instructor in 2026.",
+    "As noted by Cotillo and McAdam, that tenure with the Angels saw him overlap with Chad Tracy, who is now the manager of the Red Sox. Tracy worked in the Angels’ minor league system from 2015 to 2021, before jumping to a job with Worcester, the Triple-A affiliate of the Red Sox.",
+    "The Red Sox don’t currently have anyone assigned as third base coach or first base coach. During the 2026 coaching shakeup, Chad Epperson became interim third base coach and Pablo Cabrera interim first base coach. Both have been reassigned to minor league jobs for next year."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/Andy_Schatzley_Angels-scaled-e1797547050724-1024x667.jpg",
    "players": []
   },
   {
@@ -1483,8 +1500,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-mlb-pitcher-daniel-bard.html",
    "date": "2026-12-14T17:55:23.000Z",
    "teams": [
-    "COL",
-    "BOS"
+    "BOS",
+    "COL"
    ],
    "body": [
     "The story of Daniel Bard’s career had many different chapters. He was already on the radar of big league clubs as a teenager, as the Yankees drafted him with a 20th round pick out of high school in 2003. He didn’t sign and attended the University of North Carolina instead. His stock kept rising during his college days to the point that he was taken with a first round pick in 2006, with the Red Sox taking him 28th overall.",
@@ -1513,6 +1530,27 @@
     [
      "Trei Cruz",
      669360
+    ]
+   ]
+  },
+  {
+   "title": "Red Sox Sign Alexis Diaz To Minor League Contract",
+   "link": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-alexis-diaz-to-minor-league-contract.html",
+   "date": "2026-12-14T04:59:05.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox have agreed to a minor league deal with right-hander Alexis Diaz, MLB.com’s Mark Feinsand reports. The contract includes an invitation to Boston’s big league Spring Training camp.",
+    "Diaz burst onto the scene in 2022 with a tremendous debut season (1.84 ERA in 63 2/3 innings for the Reds) that saw him finish fifth in NL Rookie of the Year voting. He started closing games in the back end of that season and became Cincinnati’s full-time closer in 2023, converting 37 of 40 save chances while posting a 3.07 ERA in 67 1/3 frames.",
+    "This All-Star season ended up as the high point of Diaz’s career, as a big dropoff in his strikeout rate led to shakier results in 2024. He had a 3.99 ERA and still recorded 28 saves in 32 chances, but batters were learning to stay away from Diaz’s once-dominant slider. Between the lack of whiffs, a drop in fastball velocity, and the continuation of Diaz’s severe control problems, the warning signs were there in advance of Diaz’s disastrous 2025 season.",
+    "Beginning the year on the IL due to a hamstring injury, Diaz struggled badly enough upon his return that Cincinnati sent him down to Triple-A for a tune-up. The Reds then dealt Diaz to the Dodgers in May, but the righty didn’t see much time on the active roster before L.A. designated Diaz for assignment in September, and the Braves claimed him away on waivers. For the 2025 season as a whole, Diaz posted an 8.15 ERA, 20K%, and 14.1BB% in 17 2/3 total innings and 18 games with the three teams."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/09/Alexis_Diaz_Dodgers-1024x683.jpg",
+   "players": [
+    [
+     "Alexis Diaz",
+     664747
     ]
    ]
   },
@@ -1890,8 +1928,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/rob-refsnyder-retires-joins-cardinals-in-baseball-ops-role.html",
    "date": "2026-12-11T21:28:52.000Z",
    "teams": [
-    "NYY",
     "BOS",
+    "NYY",
     "STL"
    ],
    "body": [
@@ -1947,6 +1985,27 @@
     [
      "Luis García Jr.",
      671277
+    ]
+   ]
+  },
+  {
+   "title": "Red Sox Sign Nash Walters To Minor League Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/red-sox-sign-nash-walters-to-minor-league-deal.html",
+   "date": "2026-12-11T02:21:31.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox have inked righty Nash Walters to a minor league deal, per his MLB.com transactions tracker. Walters has pitched in Japan for the past two seasons. He was assigned to Triple-A Worcester.",
+    "Walters pitched in a swingman role for the Yakult Swallows in 2026. He made five starts and 19 relief appearances, which included some high-leverage work. Walters picked up five saves out of the Yakult bullpen.",
+    "The Brewers selected Walters with a third-round pick in 2015. He reached Triple-A with the organization in 2022, but didn’t ascend to the majors. Milwaukee sent him to the Angels for cash near the end of that season. He was promoted for the last week of the year. Walters appeared in the season finale, relieving starter Shohei Ohtani. He recorded one out and permitted a hit and a walk in his lone MLB appearance.",
+    "After a brief stint with the White Sox, Walters found his way to the Nationals midway through the 2023 campaign. His first full year in Washington’s system was a productive one. Walters compiled a 2.43 ERA over 26 games between three levels in 2024. He topped out at Triple-A and made the move to Japan at the end of the season."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/NashWalters.jpg",
+   "players": [
+    [
+     "Shohei Ohtani",
+     660271
     ]
    ]
   },
@@ -2022,8 +2081,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-big-leaguer-danny-sheaffer.html",
    "date": "2026-12-10T16:55:55.000Z",
    "teams": [
-    "CLE",
     "BOS",
+    "CLE",
     "COL",
     "STL"
    ],
@@ -2130,8 +2189,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/mets-red-sox-white-sox-were-in-on-michael-king.html",
    "date": "2026-12-09T22:07:59.000Z",
    "teams": [
-    "CWS",
     "BOS",
+    "CWS",
     "NYM"
    ],
    "body": [
@@ -2672,8 +2731,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/al-east-notes-red-sox-yankees-taira-blue-jays-grichuk.html",
    "date": "2026-12-07T03:33:40.000Z",
    "teams": [
-    "NYY",
     "BOS",
+    "NYY",
     "TOR"
    ],
    "body": [
@@ -3019,6 +3078,58 @@
     [
      "Ricky Vanasco",
      676568
+    ]
+   ]
+  },
+  {
+   "title": "Aaron Civale To Compete For Rotation Spot With Red Sox",
+   "link": "https://www.mlbtraderumors.com/2026/12/aaron-civale-to-compete-for-rotation-spot-with-red-sox.html",
+   "date": "2026-12-05T22:33:48.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox added veteran righty Aaron Civale on a one-year pact earlier this week. It’s a homecoming of sorts for Civale, who grew up in Connecticut and attended Northeastern University in Boston. The local ties are enough to justify the landing spot, but there was reportedly other motivation. Civale will get the chance to compete for a rotation spot with his new team, per Peter Abraham of the Boston Globe.",
+    "Civale struggled as a starter with the A’s last season, but had a strong run out of the bullpen with the Cubs. His campaign played out similarly in 2025. He was largely ineffective during stops with the Brewers and White Sox, then emerged as a reliable reliever for the Cubs.",
+    "Boston has one rotation spot up for grabs. Garrett Crochet, Payton Tolle, Ranger Suarez, and Jake Bennett are locked in. After that foursome, it’s Brayan Bello, Tanner Houck, Kutter Crawford, and Civale battling for the No. 5 gig. Johan Oviedo was set to be part of the group, but he was dealt to the Diamondbacks. The arms that come up short for the last spot will likely end up in the bullpen. Crawford also has minor league options left, so he could begin the year at Triple-A. Bello does as well, but it’d be surprising to see him demoted after his big second half."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/AaronCivale-1-1024x683.jpg",
+   "players": [
+    [
+     "Aaron Civale",
+     650644
+    ],
+    [
+     "Garrett Crochet",
+     676979
+    ],
+    [
+     "Payton Tolle",
+     801139
+    ],
+    [
+     "Ranger Suarez",
+     624133
+    ],
+    [
+     "Jake Bennett",
+     687562
+    ],
+    [
+     "Brayan Bello",
+     678394
+    ],
+    [
+     "Tanner Houck",
+     656557
+    ],
+    [
+     "Kutter Crawford",
+     676710
+    ],
+    [
+     "Johan Oviedo",
+     670912
     ]
    ]
   },
@@ -3895,8 +4006,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/padres-to-acquire-jarren-duran.html",
    "date": "2026-12-02T04:59:01.000Z",
    "teams": [
-    "SD",
-    "BOS"
+    "BOS",
+    "SD"
    ],
    "body": [
     "The Padres have acquired outfielder Jarren Duran from the Red Sox, according to announcements from both clubs. The Red Sox receive three prospects in return. They are outfielder Alex Conover, right-hander Ryan Lynch and right-hander Kannon Kemp. Infielder Gage Workman has been designated for assignment by the Padres to open a 40-man spot for Duran.",
