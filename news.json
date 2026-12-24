@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-24T16:50:37.360Z",
+ "updated": "2026-12-24T17:00:39.759Z",
  "articles": [
+  {
+   "title": "Cardinals Sign James Outman To Minors Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/cardinals-sign-james-outman-to-minors-deal.html",
+   "date": "2026-12-24T16:55:22.000Z",
+   "teams": [
+    "STL"
+   ],
+   "body": [
+    "Outfielder James Outman has inked a minor league deal with the Cardinals, per a team announcement. He’ll also receive an invitation to MLB Spring Training. Outman split last season between the Twins and Tigers.",
+    "The Dodgers sent Outman to Minnesota at the 2025 trade deadline for right-hander Brock Stewart. He struggled to close the year with the club, but made the Opening Day roster this season. Outman edged out Alan Roden for the final outfield spot. He opened the year in a platoon in left field with righty-swinging Austin Martin. Outman hit.156 in 49 games with the Twins. He was designated for assignment in June.",
+    "The Tigers scooped up Outman off waivers. He was better in Detroit, but the bar was pretty low. Outman put up a.606 OPS in 100 plate appearances. He popped five homers and stole a couple of bases. Outman went down with a concussion in mid-August. He was DFAed later that month. Outman passed through waivers and finished out the year at Triple-A Toledo.",
+    "Outman, 29, has never managed to replicate his huge rookie year in L.A. He slashed.248/.353/.437 with 23 homers and 16 steals in 2023. Outman finished third in NL Rookie of the Year voting. Corbin Carroll was the unanimous winner, but Outman was right there as one of the more promising young outfielders in the NL West at the time. He faded out of the mix in L.A. after 2023. His high strikeout rate reached untenable levels, and that hasn’t changed. Outman has punched out more than 41% of the time in each of the past two campaigns."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/JamesOutman-1024x683.jpg",
+   "players": [
+    [
+     "James Outman",
+     681546
+    ],
+    [
+     "Brock Stewart",
+     592779
+    ],
+    [
+     "Alan Roden",
+     702176
+    ],
+    [
+     "Austin Martin",
+     668885
+    ],
+    [
+     "Corbin Carroll",
+     682998
+    ]
+   ]
+  },
   {
    "title": "How Players Signing Overseas Can Sidestep The Arbitration Process",
    "link": "https://www.mlbtraderumors.com/2026/12/how-players-signing-overseas-can-sidestep-the-arbitration-process.html",
@@ -39,7 +76,7 @@
    "body": [
     "We are currently working on a project for a mock expansion draft this winter. Loyal readers might remember a similar exercise during the 2020 pandemic shutdown. We’re currently in the process of building out the draft board and narrowing down the protected lists for the 30 teams.",
     "There’s one important step before we can draft these hypothetical teams, and we’re asking for your help. We need to pick two locations for the expansion clubs. The two highest vote-getters will be awarded franchises in MLBTR’s mock expansion draft.",
-    "Which cities should MLB expand to next? Austin Charlotte Montreal Nashville Orlando Portland Raleigh Sacramento Salt Lake City San Antonio Vancouver Vote Vote to see results Nashville 27% (4,779) Montreal 24% (4,154) Salt Lake City 9% (1,639) Raleigh 9% (1,507) Portland 8% (1,384) Charlotte 8% (1,377) Vancouver 6% (1,082) San Antonio 3% (473) Orlando 2% (391) Sacramento 2% (343) Austin 2% (325) Total votes: 17,454"
+    "Which cities should MLB expand to next? Austin Charlotte Montreal Nashville Orlando Portland Raleigh Sacramento Salt Lake City San Antonio Vancouver Vote Vote to see results Nashville 27% (4,803) Montreal 24% (4,180) Salt Lake City 9% (1,651) Raleigh 9% (1,515) Portland 8% (1,394) Charlotte 8% (1,386) Vancouver 6% (1,087) San Antonio 3% (477) Orlando 2% (392) Sacramento 2% (345) Austin 2% (327) Total votes: 17,557"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/Expos-1024x714.jpg",
    "players": []
@@ -7458,26 +7495,6 @@
     [
      "Kenedy Corona",
      685744
-    ]
-   ]
-  },
-  {
-   "title": "Cardinals Re-Sign Max Rajcic",
-   "link": "https://www.mlbtraderumors.com/2026/11/cardinals-re-sign-max-rajcic.html",
-   "date": "2026-11-27T04:17:30.000Z",
-   "teams": [
-    "STL"
-   ],
-   "body": [
-    "The Cardinals signed right-hander Max Rajcic to a minor league contract, as initially reported by Jon Heyman of the New York Post. The deal contains an invitation to the Cards’ big league Spring Training camp.",
-    "Rajcic is back in the organization a week after being designated for assignment, and then released at the non-tender deadline. While Rajcic only just made his Major League debut this season and isn’t arbitration eligible, the series of transactions was intended as a way to clear a 40-man roster spot while then quickly bringing Rajcic back on a minors contract. As Derrick Goold of the St. Louis Post-Dispatch notes, Rajcic can now continue his Tommy John rehab under the care of the Cardinals’ training staff without being impacted by the forthcoming lockout, as he is in the organization but not on the 40-man roster.",
-    "A sixth-round pick for the Cards in the 2022 draft, Rajcic started to struggle once reaching the Double-A and Triple-A levels, but a move to full-time bullpen work in 2026 seemed to get the 25-year-old on track. Rajcic posted a 2.88 ERA, 8.6% walk rate, and an impressive 28.6% strikeout rate over 40 2/3 innings for Triple-A Memphis this season, working out of the pen in all 26 appearances apart from one two-inning “start” as an opener."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/07/USATSI_29310968-1024x683.jpg",
-   "players": [
-    [
-     "Max Rajcic",
-     691008
     ]
    ]
   },
