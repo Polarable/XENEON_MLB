@@ -1,13 +1,314 @@
 {
- "updated": "2026-12-25T17:00:45.301Z",
+ "updated": "2026-12-25T17:10:44.464Z",
  "articles": [
+  {
+   "title": "2026-27 MLB Free Agents",
+   "link": "https://www.mlbtraderumors.com/2026/12/2026-27-mlb-free-agents.html",
+   "date": "2026-12-25T16:00:32.000Z",
+   "teams": [],
+   "body": [
+    "The following players are currently free agents. The player’s 2027 age is in parentheses.",
+    "Travis d’Arnaud (38) Elias Diaz (36) Eric Haase (34) Austin Hedges (34) Jonah Heim (32) Kyle Higashioka (37) Carson Kelly (32) Luke Maile (36) James McCann (37) Reese McGuire (32) Jake Rogers (32) Garrett Stubbs (34) Christian Vazquez (36)",
+    "Rhys Hoskins (34) Nathaniel Lowe (31) Christopher Morel (28) Ryan Mountcastle (30) Dominic Smith (32)",
+    "Kyle Farmer (35) Adam Frazier (35) Jonathan India (30) Brandon Lowe (32) – rejected qualifying offer Nicky Lopez (32) Nick Madrigal (30) Jeff McNeil (35) Dylan Moore (34) Amed Rosario (31) Lenyn Sosa (27) Luis Urias (30)",
+    "Gabriel Arias (27) J.P. Crawford (32) Paul DeJong (33) Jorge Mateo (32) Kevin Newman (33)",
+    "Jeimer Candelario (33) Santiago Espinal (32) Nolan Gorman (27) Kiké Hernandez (35) Jonathan India (30) Anthony Rendon (37) Josh Rojas (33) Ramon Urias (33)",
+    "Miguel Andujar (32) Randy Arozarena (32) – rejected qualifying offer Dylan Carlson (28) Michael Conforto (34) David Fry (31) Lourdes Gurriel Jr. (33) Sam Haggerty (33) Ian Happ (32) Austin Hays (31) Jonathan India (30) Trevor Larnach (30) MJ Melendez (28) Tommy Pham (39) Taylor Ward (33)",
+    "Trent Grisham (30) Kyle Isbel (30) Alek Thomas (27) Lane Thomas (31) Matt Vierling (30)",
+    "Nick Castellanos (35) Bryan De La Cruz (30) Jake Fraley (32) Adolis Garcia (34) Max Kepler (34) Jorge Soler (35) George Springer (37) Mike Tauchman (36)",
+    "Josh Bell (34) Starling Marte (38) Andrew McCutchen (40) MJ Melendez (28) Marcell Ozuna (36) Joc Pederson (35) Jorge Soler (35) George Springer (37) Eugenio Suarez (35)"
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/09/2026-09-04T035818Z_1416611846_MT1USATODAY29732053_RTRMADP_3_MLB-ATHLETICS-AT-SEATTLE-MARINERS-1024x683.jpg",
+   "players": [
+    [
+     "Elias Diaz",
+     553869
+    ],
+    [
+     "Eric Haase",
+     606992
+    ],
+    [
+     "Austin Hedges",
+     595978
+    ],
+    [
+     "Jonah Heim",
+     641680
+    ],
+    [
+     "Kyle Higashioka",
+     543309
+    ],
+    [
+     "Carson Kelly",
+     608348
+    ],
+    [
+     "Luke Maile",
+     571912
+    ],
+    [
+     "James McCann",
+     543510
+    ],
+    [
+     "Reese McGuire",
+     624512
+    ],
+    [
+     "Jake Rogers",
+     668670
+    ],
+    [
+     "Garrett Stubbs",
+     596117
+    ],
+    [
+     "Christian Vazquez",
+     543877
+    ],
+    [
+     "Rhys Hoskins",
+     656555
+    ],
+    [
+     "Nathaniel Lowe",
+     663993
+    ],
+    [
+     "Christopher Morel",
+     666624
+    ],
+    [
+     "Ryan Mountcastle",
+     663624
+    ],
+    [
+     "Dominic Smith",
+     642086
+    ],
+    [
+     "Kyle Farmer",
+     571657
+    ],
+    [
+     "Adam Frazier",
+     624428
+    ],
+    [
+     "Jonathan India",
+     663697
+    ],
+    [
+     "Brandon Lowe",
+     664040
+    ],
+    [
+     "Nicky Lopez",
+     670032
+    ],
+    [
+     "Nick Madrigal",
+     663611
+    ],
+    [
+     "Jeff McNeil",
+     643446
+    ],
+    [
+     "Dylan Moore",
+     664238
+    ],
+    [
+     "Amed Rosario",
+     642708
+    ],
+    [
+     "Lenyn Sosa",
+     672820
+    ],
+    [
+     "Luis Urias",
+     649966
+    ],
+    [
+     "Gabriel Arias",
+     672356
+    ],
+    [
+     "J.P. Crawford",
+     641487
+    ],
+    [
+     "Paul DeJong",
+     657557
+    ],
+    [
+     "Jorge Mateo",
+     622761
+    ],
+    [
+     "Kevin Newman",
+     621028
+    ],
+    [
+     "Jeimer Candelario",
+     600869
+    ],
+    [
+     "Santiago Espinal",
+     669289
+    ],
+    [
+     "Nolan Gorman",
+     669357
+    ],
+    [
+     "Josh Rojas",
+     668942
+    ],
+    [
+     "Ramon Urias",
+     602104
+    ],
+    [
+     "Miguel Andujar",
+     609280
+    ],
+    [
+     "Randy Arozarena",
+     668227
+    ],
+    [
+     "Dylan Carlson",
+     666185
+    ],
+    [
+     "Michael Conforto",
+     624424
+    ],
+    [
+     "David Fry",
+     681807
+    ],
+    [
+     "Lourdes Gurriel Jr.",
+     666971
+    ],
+    [
+     "Sam Haggerty",
+     664059
+    ],
+    [
+     "Ian Happ",
+     664023
+    ],
+    [
+     "Austin Hays",
+     669720
+    ],
+    [
+     "Trevor Larnach",
+     663616
+    ],
+    [
+     "MJ Melendez",
+     669004
+    ],
+    [
+     "Tommy Pham",
+     502054
+    ],
+    [
+     "Taylor Ward",
+     621493
+    ],
+    [
+     "Trent Grisham",
+     663757
+    ],
+    [
+     "Kyle Isbel",
+     664728
+    ],
+    [
+     "Alek Thomas",
+     677950
+    ],
+    [
+     "Lane Thomas",
+     657041
+    ],
+    [
+     "Matt Vierling",
+     663837
+    ],
+    [
+     "Nick Castellanos",
+     592206
+    ],
+    [
+     "Bryan De La Cruz",
+     650559
+    ],
+    [
+     "Jake Fraley",
+     641584
+    ],
+    [
+     "Adolis Garcia",
+     666969
+    ],
+    [
+     "Max Kepler",
+     596146
+    ],
+    [
+     "Jorge Soler",
+     624585
+    ],
+    [
+     "George Springer",
+     543807
+    ],
+    [
+     "Mike Tauchman",
+     643565
+    ],
+    [
+     "Josh Bell",
+     605137
+    ],
+    [
+     "Starling Marte",
+     516782
+    ],
+    [
+     "Andrew McCutchen",
+     457705
+    ],
+    [
+     "Marcell Ozuna",
+     542303
+    ],
+    [
+     "Joc Pederson",
+     592626
+    ],
+    [
+     "Eugenio Suarez",
+     553993
+    ]
+   ]
+  },
   {
    "title": "Poll: What’s Your Favorite Baseball Movie?",
    "link": "https://www.mlbtraderumors.com/2026/12/poll-whats-your-favorite-baseball-movie.html",
    "date": "2026-12-25T14:00:25.000Z",
    "teams": [],
    "body": [
-    "What's Your Favorite Baseball Movie? 42 61* A League Of Their Own Angels In The Outfield (1994) The Babe The Bad News Bears (1976) Bang The Drum Slowly The Benchwarmers Bull Durham Cobb Eephus Eight Men Out The Fan Fever Pitch (2005) Field of Dreams For Love Of The Game Hardball Little Big League Major League Major League II Million Dollar Arm Moneyball Mr. Baseball The Natural The Pride Of The Yankees The Rookie Rookie Of The Year The Sandlot The Scout Sugar Trouble With The Curve Other Vote Vote to see results Field of Dreams 17% (729) Major League 15% (637) The Sandlot 11% (463) Bull Durham 10% (439) Moneyball 8% (355) The Natural 8% (341) A League Of Their Own 3% (144) For Love Of The Game 3% (138) The Bad News Bears (1976) 3% (129) Eight Men Out 3% (117) The Pride Of The Yankees 2% (103) Other 2% (93) Trouble With The Curve 2% (71) 42 1% (54) Rookie Of The Year 1% (53) Bang The Drum Slowly 1% (46) The Rookie 1% (46) Angels In The Outfield (1994) 1% (44) 61* 1% (40) Fever Pitch (2005) 1% (37) Mr. Baseball 1% (36) The Benchwarmers 1% (24) Little Big League 1% (22) Cobb 0% (19) Major League II 0% (17) Sugar 0% (15) The Babe 0% (11) Hardball 0% (9) Eephus 0% (7) The Fan 0% (7) The Scout 0% (4) Million Dollar Arm 0% (2) Total votes: 4,252"
+    "What's Your Favorite Baseball Movie? 42 61* A League Of Their Own Angels In The Outfield (1994) The Babe The Bad News Bears (1976) Bang The Drum Slowly The Benchwarmers Bull Durham Cobb Eephus Eight Men Out The Fan Fever Pitch (2005) Field of Dreams For Love Of The Game Hardball Little Big League Major League Major League II Million Dollar Arm Moneyball Mr. Baseball The Natural The Pride Of The Yankees The Rookie Rookie Of The Year The Sandlot The Scout Sugar Trouble With The Curve Other Vote Vote to see results Field of Dreams 17% (754) Major League 15% (662) The Sandlot 11% (484) Bull Durham 10% (465) Moneyball 8% (371) The Natural 8% (358) A League Of Their Own 3% (155) For Love Of The Game 3% (140) The Bad News Bears (1976) 3% (134) Eight Men Out 3% (123) The Pride Of The Yankees 2% (109) Other 2% (96) Trouble With The Curve 2% (74) 42 1% (56) Rookie Of The Year 1% (53) The Rookie 1% (52) Bang The Drum Slowly 1% (50) Angels In The Outfield (1994) 1% (45) 61* 1% (42) Fever Pitch (2005) 1% (41) Mr. Baseball 1% (36) The Benchwarmers 1% (25) Little Big League 1% (23) Cobb 0% (19) Major League II 0% (19) Sugar 0% (15) Hardball 0% (12) The Babe 0% (11) Eephus 0% (7) The Fan 0% (7) The Scout 0% (5) Million Dollar Arm 0% (2) Total votes: 4,445"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2015/06/MLBTR-image-325x325.png",
    "players": []
@@ -117,7 +418,7 @@
    "date": "2026-12-24T19:45:06.000Z",
    "teams": [],
    "body": [
-    "Do you enjoy watching position players pitch? Yes No Vote Vote to see results No 60% (4,346) Yes 40% (2,876) Total votes: 7,222"
+    "Do you enjoy watching position players pitch? Yes No Vote Vote to see results No 60% (4,358) Yes 40% (2,883) Total votes: 7,241"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/CarlosCortes-1024x683.jpg",
    "players": []
