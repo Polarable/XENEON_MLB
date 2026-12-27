@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-27T15:30:40.078Z",
+ "updated": "2026-12-27T15:40:36.120Z",
  "articles": [
+  {
+   "title": "Lockout Spotlight: Boston Red Sox",
+   "link": "https://www.mlbtraderumors.com/2026/12/lockout-spotlight-boston-red-sox.html",
+   "date": "2026-12-27T15:30:42.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox signed the first marquee bat of the offseason, shuffled their back-end rotation depth, and traded a surplus outfielder before the lockout. Once it ends, they should add a mid-rotation starter and an affordable fourth outfielder to cover the downside risk of several players returning from injury.",
+    "Jake Bauers, 1B/DH: free agent: Four years, $58MM Aaron Civale, SP/RP, free agent: One year, $4MM (includes club option for 2028) Nick Fortes, C: acquired from Rays for Angel Roa Notable Departures",
+    "Patrick Sandoval, SP: signed three-year, $42MM deal with Rockies Isiah Kiner-Falefa, INF: signed one-year, $6MM deal with Athletics Jarren Duran, OF: traded to Padres for Alex Conover, Ryan Lynch, and Kannon Kemp Johan Oviedo, SP: traded to Diamondbacks for Luke Dotson and player to be named later (Danny Serretti) Last offseason, the Red Sox made a pair of notable moves to fortify their rotation. They signed Ranger Suarez to a five-year deal and traded for right-hander Sonny Gray. Those two and Garrett Crochet formed a strong top three on paper, though Crochet missed most of the year with shoulder and lat injuries. He returned for the Wild Card Series and made one subpar relief appearance."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2025/06/Craig_Breslow_Red_Sox-1024x683.jpg",
+   "players": [
+    [
+     "Jake Bauers",
+     641343
+    ],
+    [
+     "Aaron Civale",
+     650644
+    ],
+    [
+     "Nick Fortes",
+     663743
+    ],
+    [
+     "Patrick Sandoval",
+     663776
+    ],
+    [
+     "Isiah Kiner-Falefa",
+     643396
+    ],
+    [
+     "Jarren Duran",
+     680776
+    ],
+    [
+     "Johan Oviedo",
+     670912
+    ],
+    [
+     "Ranger Suarez",
+     624133
+    ],
+    [
+     "Sonny Gray",
+     543243
+    ],
+    [
+     "Garrett Crochet",
+     676979
+    ]
+   ]
+  },
   {
    "title": "How AL Teams Have Addressed Their Weakest Positions Of 2026",
    "link": "https://www.mlbtraderumors.com/2026/12/how-al-teams-have-addressed-their-weakest-positions-of-2026.html",
@@ -446,307 +502,6 @@
     [
      "Giancarlo Stanton",
      519317
-    ]
-   ]
-  },
-  {
-   "title": "2026-27 MLB Free Agents",
-   "link": "https://www.mlbtraderumors.com/2026/12/2026-27-mlb-free-agents.html",
-   "date": "2026-12-25T16:00:32.000Z",
-   "teams": [],
-   "body": [
-    "The following players are currently free agents. The player’s 2027 age is in parentheses.",
-    "Travis d’Arnaud (38) Elias Diaz (36) Eric Haase (34) Austin Hedges (34) Jonah Heim (32) Kyle Higashioka (37) Carson Kelly (32) Luke Maile (36) James McCann (37) Reese McGuire (32) Jake Rogers (32) Garrett Stubbs (34) Christian Vazquez (36)",
-    "Rhys Hoskins (34) Nathaniel Lowe (31) Christopher Morel (28) Ryan Mountcastle (30) Dominic Smith (32)",
-    "Kyle Farmer (35) Adam Frazier (35) Jonathan India (30) Brandon Lowe (32) – rejected qualifying offer Nicky Lopez (32) Nick Madrigal (30) Jeff McNeil (35) Dylan Moore (34) Amed Rosario (31) Lenyn Sosa (27) Luis Urias (30)",
-    "Gabriel Arias (27) J.P. Crawford (32) Paul DeJong (33) Jorge Mateo (32) Kevin Newman (33)",
-    "Jeimer Candelario (33) Santiago Espinal (32) Nolan Gorman (27) Kiké Hernandez (35) Jonathan India (30) Anthony Rendon (37) Josh Rojas (33) Ramon Urias (33)",
-    "Miguel Andujar (32) Randy Arozarena (32) – rejected qualifying offer Dylan Carlson (28) Michael Conforto (34) David Fry (31) Lourdes Gurriel Jr. (33) Sam Haggerty (33) Ian Happ (32) Austin Hays (31) Jonathan India (30) Trevor Larnach (30) MJ Melendez (28) Tommy Pham (39) Taylor Ward (33)",
-    "Trent Grisham (30) Kyle Isbel (30) Alek Thomas (27) Lane Thomas (31) Matt Vierling (30)",
-    "Nick Castellanos (35) Bryan De La Cruz (30) Jake Fraley (32) Adolis Garcia (34) Max Kepler (34) Jorge Soler (35) George Springer (37) Mike Tauchman (36)",
-    "Josh Bell (34) Starling Marte (38) Andrew McCutchen (40) MJ Melendez (28) Marcell Ozuna (36) Joc Pederson (35) Jorge Soler (35) George Springer (37) Eugenio Suarez (35)"
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/09/2026-09-04T035818Z_1416611846_MT1USATODAY29732053_RTRMADP_3_MLB-ATHLETICS-AT-SEATTLE-MARINERS-1024x683.jpg",
-   "players": [
-    [
-     "Elias Diaz",
-     553869
-    ],
-    [
-     "Eric Haase",
-     606992
-    ],
-    [
-     "Austin Hedges",
-     595978
-    ],
-    [
-     "Jonah Heim",
-     641680
-    ],
-    [
-     "Kyle Higashioka",
-     543309
-    ],
-    [
-     "Carson Kelly",
-     608348
-    ],
-    [
-     "Luke Maile",
-     571912
-    ],
-    [
-     "James McCann",
-     543510
-    ],
-    [
-     "Reese McGuire",
-     624512
-    ],
-    [
-     "Jake Rogers",
-     668670
-    ],
-    [
-     "Garrett Stubbs",
-     596117
-    ],
-    [
-     "Christian Vazquez",
-     543877
-    ],
-    [
-     "Rhys Hoskins",
-     656555
-    ],
-    [
-     "Nathaniel Lowe",
-     663993
-    ],
-    [
-     "Christopher Morel",
-     666624
-    ],
-    [
-     "Ryan Mountcastle",
-     663624
-    ],
-    [
-     "Dominic Smith",
-     642086
-    ],
-    [
-     "Kyle Farmer",
-     571657
-    ],
-    [
-     "Adam Frazier",
-     624428
-    ],
-    [
-     "Jonathan India",
-     663697
-    ],
-    [
-     "Brandon Lowe",
-     664040
-    ],
-    [
-     "Nicky Lopez",
-     670032
-    ],
-    [
-     "Nick Madrigal",
-     663611
-    ],
-    [
-     "Jeff McNeil",
-     643446
-    ],
-    [
-     "Dylan Moore",
-     664238
-    ],
-    [
-     "Amed Rosario",
-     642708
-    ],
-    [
-     "Lenyn Sosa",
-     672820
-    ],
-    [
-     "Luis Urias",
-     649966
-    ],
-    [
-     "Gabriel Arias",
-     672356
-    ],
-    [
-     "J.P. Crawford",
-     641487
-    ],
-    [
-     "Paul DeJong",
-     657557
-    ],
-    [
-     "Jorge Mateo",
-     622761
-    ],
-    [
-     "Kevin Newman",
-     621028
-    ],
-    [
-     "Jeimer Candelario",
-     600869
-    ],
-    [
-     "Santiago Espinal",
-     669289
-    ],
-    [
-     "Nolan Gorman",
-     669357
-    ],
-    [
-     "Josh Rojas",
-     668942
-    ],
-    [
-     "Ramon Urias",
-     602104
-    ],
-    [
-     "Miguel Andujar",
-     609280
-    ],
-    [
-     "Randy Arozarena",
-     668227
-    ],
-    [
-     "Dylan Carlson",
-     666185
-    ],
-    [
-     "Michael Conforto",
-     624424
-    ],
-    [
-     "David Fry",
-     681807
-    ],
-    [
-     "Lourdes Gurriel Jr.",
-     666971
-    ],
-    [
-     "Sam Haggerty",
-     664059
-    ],
-    [
-     "Ian Happ",
-     664023
-    ],
-    [
-     "Austin Hays",
-     669720
-    ],
-    [
-     "Trevor Larnach",
-     663616
-    ],
-    [
-     "MJ Melendez",
-     669004
-    ],
-    [
-     "Tommy Pham",
-     502054
-    ],
-    [
-     "Taylor Ward",
-     621493
-    ],
-    [
-     "Trent Grisham",
-     663757
-    ],
-    [
-     "Kyle Isbel",
-     664728
-    ],
-    [
-     "Alek Thomas",
-     677950
-    ],
-    [
-     "Lane Thomas",
-     657041
-    ],
-    [
-     "Matt Vierling",
-     663837
-    ],
-    [
-     "Nick Castellanos",
-     592206
-    ],
-    [
-     "Bryan De La Cruz",
-     650559
-    ],
-    [
-     "Jake Fraley",
-     641584
-    ],
-    [
-     "Adolis Garcia",
-     666969
-    ],
-    [
-     "Max Kepler",
-     596146
-    ],
-    [
-     "Jorge Soler",
-     624585
-    ],
-    [
-     "George Springer",
-     543807
-    ],
-    [
-     "Mike Tauchman",
-     643565
-    ],
-    [
-     "Josh Bell",
-     605137
-    ],
-    [
-     "Starling Marte",
-     516782
-    ],
-    [
-     "Andrew McCutchen",
-     457705
-    ],
-    [
-     "Marcell Ozuna",
-     542303
-    ],
-    [
-     "Joc Pederson",
-     592626
-    ],
-    [
-     "Eugenio Suarez",
-     553993
     ]
    ]
   },
@@ -3604,8 +3359,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/al-east-notes-red-sox-yankees-taira-blue-jays-grichuk.html",
    "date": "2026-12-07T03:33:40.000Z",
    "teams": [
-    "BOS",
     "NYY",
+    "BOS",
     "TOR"
    ],
    "body": [
