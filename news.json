@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-27T18:50:37.441Z",
+ "updated": "2026-12-27T19:00:41.411Z",
  "articles": [
+  {
+   "title": "Reds Sign Andrew Chafin, Kolby Allard To Minor League Deals",
+   "link": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html",
+   "date": "2026-12-27T18:51:27.000Z",
+   "teams": [
+    "CIN"
+   ],
+   "body": [
+    "The Reds have agreed to minor league contracts with left-handers Andrew Chafin and Kolby Allard, Jon Heyman of the New York Post reports (links here). The deals include invitations to big league camp, according to Mark Sheldon of MLB.com.",
+    "Chafin, an Ohio native, is returning to the Reds seven months after he opted out of a minor league pact with them last May. The 36-year-old sat out the rest of 2026, ending a streak of 12 straight seasons of pitching in the majors. A veteran of eight teams, Chafin has ridden a sinker-slider-fastball mix to a sturdy 3.35 ERA with similar peripherals over 542 innings. He has also racked up 153 holds.",
+    "Chafin averaged upward of 93 mph on his fastball and sinker earlier in his career, but he fell a bit below 90 mph for the first time during his most recent major league action in 2025. He nonetheless put up an impressive 2.41 ERA (with ERA estimators ranging from 3.44 to 4.11) in 33 2/3 innings between the Nationals and Angels. Chafin’s 25.2% strikeout rate and 44.8% ground-ball rate were in line with his typical averages. However, his 13.3% walk rate tied a career worst and checked in 3.1% higher than his lifetime mark."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/05/andrew-chafin-reliever-1024x683.jpg",
+   "players": [
+    [
+     "Andrew Chafin",
+     605177
+    ],
+    [
+     "Kolby Allard",
+     663465
+    ]
+   ]
+  },
   {
    "title": "Lockout Spotlight: Boston Red Sox",
    "link": "https://www.mlbtraderumors.com/2026/12/lockout-spotlight-boston-red-sox.html",
@@ -427,83 +451,6 @@
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2023/12/USATSI_24569153-1-1024x685.jpg",
    "players": []
-  },
-  {
-   "title": "The Largest Contracts In MLB History",
-   "link": "https://www.mlbtraderumors.com/2026/12/mlb-largest-contracts-2.html",
-   "date": "2026-12-25T18:30:51.000Z",
-   "teams": [],
-   "body": [
-    "Below is our list of the 27 largest contracts in MLB history. Please note that if a player was already under contract and signed an extension, only the new money counts.",
-    "1. Juan Soto, Mets: 15 years, $765MM. Free agent contract signed December 2024",
-    "2. Shohei Ohtani, Dodgers: 10 years, $700MM. Free agent contract signed December 2023. 97.1% of the total is deferred and will be paid from 2034-43. For luxury tax purposes, MLB calculated the value of the contract to be $460,767,685. The MLBPA’s calculation is $437,830,563.",
-    "3. Vladimir Guerrero Jr., Blue Jays: 14 years, $500MM. Extension signed April 2025",
-    "4. Tarik Skubal, Mets: 9 years, $450MM. Free agent contract signed November 2026. Present-day value due to deferrals: $432,548,795 per Ethan Hullihen",
-    "5. Mookie Betts, Dodgers: 12 years, $365MM. Extension signed July 2020. Present-day value due to deferrals: $306,657,882",
-    "t-6. Mike Trout, Angels: 10 years, $360MM. Extension signed March 2019",
-    "t-6. Aaron Judge, Yankees: 9 years, $360MM. Free agent contract signed December 2022",
-    "8. Francisco Lindor, Mets: 10 years, $341MM. Extension signed March 2021. Present-day value due to deferrals: $332,394,479",
-    "9. Fernando Tatis Jr., Padres: 14 years, $340MM. Extension signed February 2021",
-    "10. Bryce Harper, Phillies: 13 years, $330MM. Free agent contract signed March 2019",
-    "t-11. Yoshinobu Yamamoto, Dodgers: 12 years, $325MM. Free agent contract signed December 2023",
-    "t-11. Corey Seager, Rangers: 10 years, $325MM. Free agent contract signed November 2021",
-    "t-11. Giancarlo Stanton, Marlins: 13 years, $325MM. Extension signed November 2014"
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2024/12/USATSI_24970932-1-1024x683.jpg",
-   "players": [
-    [
-     "Juan Soto",
-     665742
-    ],
-    [
-     "Shohei Ohtani",
-     660271
-    ],
-    [
-     "Vladimir Guerrero Jr.",
-     665489
-    ],
-    [
-     "Tarik Skubal",
-     669373
-    ],
-    [
-     "Mookie Betts",
-     605141
-    ],
-    [
-     "Mike Trout",
-     545361
-    ],
-    [
-     "Aaron Judge",
-     592450
-    ],
-    [
-     "Francisco Lindor",
-     596019
-    ],
-    [
-     "Fernando Tatis Jr.",
-     665487
-    ],
-    [
-     "Bryce Harper",
-     547180
-    ],
-    [
-     "Yoshinobu Yamamoto",
-     808967
-    ],
-    [
-     "Corey Seager",
-     608369
-    ],
-    [
-     "Giancarlo Stanton",
-     519317
-    ]
-   ]
   },
   {
    "title": "Shohei Ohtani Discusses 2026 Season, Plans To Remain As Two-Way Player",
@@ -7392,34 +7339,6 @@
     [
      "Jimmy Herget",
      623474
-    ],
-    [
-     "Frankie Montas",
-     593423
-    ]
-   ]
-  },
-  {
-   "title": "Reds, Jimmy Herget Agree To Major League Deal",
-   "link": "https://www.mlbtraderumors.com/2026/11/reds-jimmy-herget-agree-to-major-league-deal.html",
-   "date": "2026-11-29T17:33:16.000Z",
-   "teams": [
-    "CIN"
-   ],
-   "body": [
-    "The Reds have made another bullpen addition after adding Enyel De Los Santos earlier this morning. Right-hander Jimmy Herget is in agreement with the club on a major league contract, per FanSided’s Robert Murray. MLB.com’s Mark Feinsand reports that Herget will earn $1.5MM. Herget, a Paragon Sports International client, was recently non-tendered by the Rockies. The Reds will need to open a 40-man spot once their deals with De Los Santos, Herget and Frankie Montas are official.",
-    "Herget, 33, is known for his herky-jerky sidearm delivery. The unusual motion led to his nickname as The Human Glitch. His four-seamer usually sits about 92-93 miles per hour but he throws his 91-92 mph sinker more often. He also mixes in a cutter, slider and changeup this year.",
-    "It’s not an overpowering arsenal but the diverse mix and low angle have occasionally allowed him to be effective in the big leagues. He’s only a year removed from tossing 83 1/3 innings with a 2.48 earned run average. That would be impressive in a vacuum but he did it for the Rockies, who have the infamous hitter-friendly home setting. His 23.3% strikeout rate and 7.5% walk rate were both better than league average. He did a decent job avoiding damage. His hard hit rate, barrel rate and average exit velocity were all in the 62nd to 66th percentile of qualified pitchers."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/jimmy-herget-rockies-2026-1024x683.jpg",
-   "players": [
-    [
-     "Jimmy Herget",
-     623474
-    ],
-    [
-     "Enyel De Los Santos",
-     660853
     ],
     [
      "Frankie Montas",
