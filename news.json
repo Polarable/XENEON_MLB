@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-27T05:00:44.790Z",
+ "updated": "2026-12-27T05:10:36.033Z",
  "articles": [
+  {
+   "title": "How AL Teams Have Addressed Their Weakest Positions Of 2026",
+   "link": "https://www.mlbtraderumors.com/2026/12/how-al-teams-have-addressed-their-weakest-positions-of-2026.html",
+   "date": "2026-12-27T05:01:02.000Z",
+   "teams": [],
+   "body": [
+    "The looming lockout inspired many teams to get a lot of offseason business completed prior to the start of the transactions freeze at 12:01 ET on December 2. However, pretty much every club still has some significant items on their to-do lists once the lockout ends, and in some cases, those roster issues can’t really be fixed by an outside addition. Using Baseball Reference’s position-by-position bWAR ranking as a guide, let’s look at what the 15 American League clubs have thus far done to address their least-productive starting positions from the previous season…",
+    "Angels (Catcher, -1.4 bWAR): We begin with a team that hasn’t done much of anything, as the Halos have pretty much been in limbo due to their impending sale to Stan Kroenke (which could be finalized within a couple of weeks) and their ongoing search for a new head of baseball operations. The next front office boss will have plenty on their plate, so the catching position might be a relatively lower priority just based on the personnel on hand, even though this group struggled last season. Moises Ballesteros, Tyler Heineman, Logan Porter, and outfielder/catcher Gustavo Campero are all on Los Angeles’ 40-man roster, and Ballesteros is the priority after the former top prospect was acquired from the Cubs at the trade deadline. The Angels might just add a minor league signing to the mix as part of the Spring Training competition."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/MaikelGarcia-1-1024x683.jpg",
+   "players": [
+    [
+     "Moises Ballesteros",
+     694208
+    ],
+    [
+     "Tyler Heineman",
+     623168
+    ],
+    [
+     "Logan Porter",
+     682515
+    ],
+    [
+     "Gustavo Campero",
+     672569
+    ]
+   ]
+  },
   {
    "title": "Angels To Sign Kenny Rosenberg To Minor League Deal",
    "link": "https://www.mlbtraderumors.com/2026/12/angels-to-sign-kenny-rosenberg-to-minor-league-deal.html",
@@ -169,35 +198,6 @@
     [
      "Hunter Greene",
      668881
-    ]
-   ]
-  },
-  {
-   "title": "How AL Teams Have Addressed Their Weakest Positions Of 2026",
-   "link": "https://www.mlbtraderumors.com/2026/12/how-al-teams-have-addressed-their-weakest-positions-of-2026.html",
-   "date": "2026-12-26T19:13:02.000Z",
-   "teams": [],
-   "body": [
-    "The looming lockout inspired many teams to get a lot of offseason business completed prior to the start of the transactions freeze at 12:01 ET on December 2. However, pretty much every club still has some significant items on their to-do lists once the lockout ends, and in some cases, those roster issues can’t really be fixed by an outside addition. Using Baseball Reference’s position-by-position bWAR ranking as a guide, let’s look at what the 15 American League clubs have thus far done to address their least-productive starting positions from the previous season…",
-    "Angels (Catcher, -1.4 bWAR): We begin with a team that hasn’t done much of anything, as the Halos have pretty much been in limbo due to their impending sale to Stan Kroenke (which could be finalized within a couple of weeks) and their ongoing search for a new head of baseball operations. The next front office boss will have plenty on their plate, so the catching position might be a relatively lower priority just based on the personnel on hand, even though this group struggled last season. Moises Ballesteros, Tyler Heineman, Logan Porter, and outfielder/catcher Gustavo Campero are all on Los Angeles’ 40-man roster, and Ballesteros is the priority after the former top prospect was acquired from the Cubs at the trade deadline. The Angels might just add a minor league signing to the mix as part of the Spring Training competition."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/MaikelGarcia-1-1024x683.jpg",
-   "players": [
-    [
-     "Moises Ballesteros",
-     694208
-    ],
-    [
-     "Tyler Heineman",
-     623168
-    ],
-    [
-     "Logan Porter",
-     682515
-    ],
-    [
-     "Gustavo Campero",
-     672569
     ]
    ]
   },
@@ -9133,31 +9133,6 @@
     [
      "Drew Rasmussen",
      656876
-    ]
-   ]
-  },
-  {
-   "title": "Angels Acquire Jace Jung",
-   "link": "https://www.mlbtraderumors.com/2026/11/tigers-trade-jace-jung-angels.html",
-   "date": "2026-11-18T19:34:28.000Z",
-   "teams": [
-    "LAA",
-    "DET"
-   ],
-   "body": [
-    "The Angels announced Wednesday that they’ve acquired infielder Jace Jung from the Tigers in exchange for cash. Detroit designated Jung, a former No. 12 overall pick (2022) and top prospect, for assignment yesterday.",
-    "The younger brother of Rangers third baseman Josh Jung, Jace has appeared in parts of three major league seasons. He’s totaled only 160 big league plate appearances and carries an ugly.193/.319/.230 batting line. Jung has walked in a stout 15% of his plate appearances but has also fanned at an untenable 30%.",
-    "Jung’s time in Detroit’s minor league system has had its ups and downs but has generally been productive. He’s posted an.801 OPS or better at each individual minor league level, including a career.244/.362/.439 slash in 1478 Triple-A plate appearances across the past three seasons. That said, Jung’s production in Triple-A has dipped with each repeat of the level; this year, he produced only a.227/.344/.421 slash in 133 games. By measure of wRC+, he was still seven percent better than average (thanks to that big OBP), but Jung didn’t make particularly strong levels of contact (88.6 mph average exit velocity, 36.5% hard-hit rate)."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/11/jace-jung-tigers-1024x683.jpg",
-   "players": [
-    [
-     "Jace Jung",
-     690291
-    ],
-    [
-     "Josh Jung",
-     673962
     ]
    ]
   }
