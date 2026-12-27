@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-27T20:20:35.147Z",
+ "updated": "2026-12-27T20:30:38.370Z",
  "articles": [
+  {
+   "title": "Yankees Rumors: García, Warren, Weathers, Volpe",
+   "link": "https://www.mlbtraderumors.com/2026/12/yankees-rumors-garcia-warren-weathers-volpe.html",
+   "date": "2026-12-27T20:25:39.000Z",
+   "teams": [
+    "NYY"
+   ],
+   "body": [
+    "The Yankees only made one notable trade before the lockout began on Dec. 2, but a few of their players drew interest. Along with the previously reported Jasson Dominguez, the list includes right-hander Will Warren, lefty Ryan Weathers and infielder Anthony Volpe, according to Jon Heyman of the New York Post. Additionally, the Yankees are “willing to listen” if teams inquire about infielder Luis García Jr., per Heyman.",
+    "The Yankees got “mega hits” on Weathers and Warren leading up to the work stoppage, Heyman relays. Considering both hurlers are cheap, controllable and effective, that isn’t a surprise. Warren, who has one more pre-arbitration season left and is not scheduled to reach free agency until 2031, combined for a useful 4.18 ERA over 318 1/3 innings from 2025-26. Along the way, he tied for the majors’ 12th-most starts (62) and posted a matching 4.00 SIERA and FIP.",
+    "After the lockout ends, Weathers will make his second of three potential trips through arbitration. MLBTR contributor Matt Swartz projects a $3.1MM salary for Weathers, who will be well worth it if he comes anywhere near the production he posted last season. After the Yankees acquired Weathers from the Marlins last winter, he went on to deliver 137 1/3 innings of 3.60 ERA ball with quality strikeout, walk and ground-ball rates of 25.2%, 6.7% and 48.7%, respectively."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/Luis_Garcia_Jr_Yankees-1024x684.jpg",
+   "players": [
+    [
+     "Jasson Dominguez",
+     691176
+    ],
+    [
+     "Will Warren",
+     701542
+    ],
+    [
+     "Ryan Weathers",
+     677960
+    ],
+    [
+     "Anthony Volpe",
+     683011
+    ],
+    [
+     "Luis García Jr.",
+     671277
+    ]
+   ]
+  },
   {
    "title": "Reds Sign Andrew Chafin, Kolby Allard To Minor League Deals",
    "link": "https://www.mlbtraderumors.com/2026/12/reds-sign-andrew-chafin-kolby-allard-to-minor-league-deals.html",
@@ -440,17 +476,6 @@
      664285
     ]
    ]
-  },
-  {
-   "title": "Largest Contract In Franchise History For Each MLB Team",
-   "link": "https://www.mlbtraderumors.com/2026/12/largest-contract-in-franchise-history-for-each-mlb-team-2.html",
-   "date": "2026-12-25T20:00:52.000Z",
-   "teams": [],
-   "body": [
-    "Here’s our list of the largest contract each of the 30 MLB teams has ever signed. Each contract is linked to its MLBTR post. The amounts denote the amount of new money guaranteed to the player, which is why they might differ from what you’ve seen in public reports."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2023/12/USATSI_24569153-1-1024x685.jpg",
-   "players": []
   },
   {
    "title": "Shohei Ohtani Discusses 2026 Season, Plans To Remain As Two-Way Player",
@@ -5301,8 +5326,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/yankees-to-sign-luis-arraez.html",
    "date": "2026-12-01T23:50:11.000Z",
    "teams": [
-    "NYY",
     "PHI",
+    "NYY",
     "TEX"
    ],
    "body": [
