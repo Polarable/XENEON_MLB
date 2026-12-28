@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-28T21:00:43.112Z",
+ "updated": "2026-12-28T21:03:30.059Z",
  "articles": [
+  {
+   "title": "Mariners Re-Sign Scott Effross To Minors Deal",
+   "link": "https://www.mlbtraderumors.com/2026/12/mariners-re-sign-scott-effross-to-minors-deal.html",
+   "date": "2026-12-28T21:01:40.000Z",
+   "teams": [
+    "SEA"
+   ],
+   "body": [
+    "The Mariners have re-signed right-hander Scott Effross to a minor league deal, per his transactions page at MLB.com. Effross initially signed a minors deal with Seattle in August, then elected minor league free agency at the end of the season. He’ll head to Triple-A Tacoma and try to force his way into the bullpen picture come Spring Training.",
+    "Effross, who turns 33 today, did not pitch in the Majors this year. He split the season between the Tigers and Mariners’ top affiliates, tossing 51 2/3 frames and allowing 4.53 earned runs per nine innings. Control was a strong suit, as he only walked 6.1% of opponents in the upper minors. On the flip side, the strikeouts trickled in only 14.3% of the time — a well-below-average rate. Estimators like xERA and FIP put Effross’ true output around a run higher than the 4.53 ERA.",
+    "The overall performance is a far cry from where Effross stood a few years ago. In 2022, he delivered a 2.54 ERA in 60 appearances for the Cubs and Yankees. The soft-tossing sidewinder was better than average by all three of strikeout minus walk rate (20.5%), home runs allowed per nine innings (0.48), and ground-ball rate (44.6%). The Yankees, intrigued by Effross’ breakout, acquired him from the Cubs at that year’s trade deadline as a long-term bullpen reinforcement."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/effross-2026-tigers-1024x683.jpg",
+   "players": [
+    [
+     "Scott Effross",
+     664123
+    ]
+   ]
+  },
   {
    "title": "Padres Sign Cole Irvin To Minor League Deal",
    "link": "https://www.mlbtraderumors.com/2026/12/padres-sign-cole-irvin-to-minor-league-deal.html",
@@ -32,7 +52,7 @@
    "date": "2026-12-28T18:17:52.000Z",
    "teams": [],
    "body": [
-    "Do you support a limit on the percentage of a player’s contract that can be deferred? Yes No Vote Vote to see results Yes 80% (4,033) No 20% (1,012) Total votes: 5,045"
+    "Do you support a limit on the percentage of a player’s contract that can be deferred? Yes No Vote Vote to see results Yes 80% (4,086) No 20% (1,024) Total votes: 5,110"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/ShoheiOhtani-1024x688.jpg",
    "players": []
@@ -401,68 +421,6 @@
     [
      "Riley Thompson",
      663929
-    ]
-   ]
-  },
-  {
-   "title": "Is A.J. Minter The Top Lefty Reliever Remaining?",
-   "link": "https://www.mlbtraderumors.com/2026/12/is-a-j-minter-the-top-lefty-reliever-remaining.html",
-   "date": "2026-12-27T03:16:22.000Z",
-   "teams": [],
-   "body": [
-    "The free agent market for left-handed relievers has thinned out since the beginning of the offseason. Big names like Adrian Morejon and Alex Vesia are off the board. Reliable veterans like Brent Suter and Tim Hill found new homes. Darwinzon Hernandez came out of nowhere and grabbed a three-year deal after four seasons in Japan.",
-    "Morejon (No. 8), Vesia (No. 27), Steven Okert (No. 42), and JoJo Romero (No. 46) were the four lefty relievers to appear on our Top 50 Free Agents list. Okert joined the Twins on a one-year deal. Romero landed in San Diego on a three-year pact. Several more showed up on the Honorable Mentions list: José Alvarado, Brock Burke, A.J. Minter, Sean Newcomb, and Gregory Soto. All five pitchers remain unsigned.",
-    "It’s an intriguing group, but not a flawless one. Alvarado and Soto have had inconsistent careers. Newcomb is coming off back-to-back solid campaigns, though he’s more of a flexible piece than a high-leverage fixture. Burke had a stellar season driven by home run and BABIP luck. That leaves Minter. He’s certainly not a sure thing, but he might have a robust market coming out of the lockout."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/12/A.J.Minter-1024x683.jpg",
-   "players": [
-    [
-     "A.J. Minter",
-     621345
-    ],
-    [
-     "Adrian Morejon",
-     670970
-    ],
-    [
-     "Alex Vesia",
-     681911
-    ],
-    [
-     "Brent Suter",
-     608718
-    ],
-    [
-     "Tim Hill",
-     657612
-    ],
-    [
-     "Darwinzon Hernandez",
-     650382
-    ],
-    [
-     "Steven Okert",
-     595345
-    ],
-    [
-     "JoJo Romero",
-     668941
-    ],
-    [
-     "José Alvarado",
-     621237
-    ],
-    [
-     "Brock Burke",
-     656271
-    ],
-    [
-     "Sean Newcomb",
-     656794
-    ],
-    [
-     "Gregory Soto",
-     642397
     ]
    ]
   },
