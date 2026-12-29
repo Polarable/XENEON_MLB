@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-29T04:10:39.395Z",
+ "updated": "2026-12-29T04:20:37.178Z",
  "articles": [
+  {
+   "title": "What Might A Wilyer Abreu Extension Look Like?",
+   "link": "https://www.mlbtraderumors.com/2026/12/what-might-a-wilyer-abreu-extension-look-like.html",
+   "date": "2026-12-29T04:10:04.000Z",
+   "teams": [
+    "BOS"
+   ],
+   "body": [
+    "The Red Sox are coming off an 87-win season and are clearly looking to contend in 2027. They’ll be helped in that effort by a trio of talented young outfielders. Left fielder Roman Anthony and center fielder Ceddanne Rafaela are already locked up on long-term deals. The third, right fielder Wilyer Abreu, is entering his first year of arbitration but is a target for an extension himself. MassLive’s Chris Cotillo writes that the Red Sox showed interest in a long-term deal with Abreu before the lockout. The discussions were purely exploratory and no deal was ever close.",
+    "An Abreu extension makes sense from Boston’s perspective. The 27-year-old has been a productive big leaguer for three years now. After a brief cameo in 2023, Abreu broke out in 2024 with a.253/.322/.459 slash line in 132 games. His 28.0% strikeout rate was high, but he compensated with solid on-base ability and power, as evidenced by his.206 isolated slugging percentage (league average is around.150-.155). Abreu’s output amounted to a 117 wRC+ — or 17% better than the league average hitter.",
+    "Abreu also established himself as an exceptional defender. He led all qualified right fielders with +17 Defensive Runs Saved, well above Jo Adell’s second-place mark of +6 DRS. Statcast put Abreu in the 89th percentile or better in range, arm strength, and overall Fielding Run Value (+9). He followed that up with +15 DRS in 2025 and a staggering +28 DRS in’26. From a defense perspective, Abreu is far and away the Red Sox’ best right fielder since Mookie Betts in the late 2010s."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/12/wilyer-abreu-redsox-1024x683.jpg",
+   "players": [
+    [
+     "Wilyer Abreu",
+     677800
+    ],
+    [
+     "Roman Anthony",
+     701350
+    ],
+    [
+     "Ceddanne Rafaela",
+     678882
+    ],
+    [
+     "Jo Adell",
+     666176
+    ],
+    [
+     "Mookie Betts",
+     605141
+    ]
+   ]
+  },
   {
    "title": "This Day In Transactions History: Diamondbacks Acquire Luis Gonzalez",
    "link": "https://www.mlbtraderumors.com/2026/12/this-day-in-transactions-history-diamondbacks-acquire-luis-gonzalez.html",
@@ -104,7 +140,7 @@
    "date": "2026-12-28T18:17:52.000Z",
    "teams": [],
    "body": [
-    "Do you support a limit on the percentage of a player’s contract that can be deferred? Yes No Vote Vote to see results Yes 81% (7,298) No 19% (1,739) Total votes: 9,037"
+    "Do you support a limit on the percentage of a player’s contract that can be deferred? Yes No Vote Vote to see results Yes 81% (7,317) No 19% (1,746) Total votes: 9,063"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2026/12/ShoheiOhtani-1024x688.jpg",
    "players": []
@@ -2748,8 +2784,8 @@
    "link": "https://www.mlbtraderumors.com/2026/12/live-chat-with-former-big-leaguer-danny-sheaffer.html",
    "date": "2026-12-10T16:55:55.000Z",
    "teams": [
-    "BOS",
     "CLE",
+    "BOS",
     "COL",
     "STL"
    ],
