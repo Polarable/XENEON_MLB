@@ -1,6 +1,29 @@
 {
- "updated": "2027-01-02T18:00:36.417Z",
+ "updated": "2027-01-02T18:10:31.710Z",
  "articles": [
+  {
+   "title": "Blue Jays Notes: Valenzuela, Pitching Prospects",
+   "link": "https://www.mlbtraderumors.com/2027/01/blue-jays-notes-valenzuela-pitching-prospects.html",
+   "date": "2027-01-02T18:05:56.000Z",
+   "teams": [
+    "TOR"
+   ],
+   "body": [
+    "Reports surfaced back in November that Blue Jays catcher Brandon Valenzuela was drawing trade buzz, though the level of that interest might’ve been understated. The Toronto Star’s Gregor Chisholm writes that “just about every team at least checked in on” Valenzuela’s availability during the GM Meetings, to see if the Jays would be interested in trading from what is technically a position of depth. Alejandro Kirk is just one season into a five-year, $58MM extension, making Valenzuela into something of an overqualified backup.",
+    "A broken thumb cost Kirk over two months of the 2026 season, opening the door for Valenzuela to both make his Major League debut and turn some heads with his performance. Valenzuela hit.241/.321/.422 with eight homers over his first 188 plate appearances in the Show, though he slumped to a.537 OPS and one homer over his final 83 PA. The dropoff could be attributed to a reduction in playing time once Kirk returned, or Valenzuela was perhaps just unable to adjust back after rival pitchers and pitching coaches got a book on him."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/11/Brandon_Valenzuela_Blue_Jays-1024x683.jpg",
+   "players": [
+    [
+     "Brandon Valenzuela",
+     678218
+    ],
+    [
+     "Alejandro Kirk",
+     672386
+    ]
+   ]
+  },
   {
    "title": "KBO League’s LG Twins Re-Sign Anders Tolhurst",
    "link": "https://www.mlbtraderumors.com/2027/01/kbo-leagues-lg-twins-re-sign-anders-tolhurst.html",
@@ -134,7 +157,7 @@
    "date": "2027-01-01T19:31:58.000Z",
    "teams": [],
    "body": [
-    "Do you like the use of walk-up music for MLB hitters? Yes No Vote Vote to see results Yes 69% (5,890) No 31% (2,614) Total votes: 8,504"
+    "Do you like the use of walk-up music for MLB hitters? Yes No Vote Vote to see results Yes 69% (5,907) No 31% (2,621) Total votes: 8,528"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2027/01/JordanDavis-1024x725.jpg",
    "players": []
