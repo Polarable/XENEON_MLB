@@ -1,6 +1,19 @@
 {
- "updated": "2027-01-02T04:00:37.913Z",
+ "updated": "2027-01-02T04:10:48.443Z",
  "articles": [
+  {
+   "title": "Introducing MLBTR’s 2027 Mock Expansion Draft",
+   "link": "https://www.mlbtraderumors.com/2027/01/introducing-mlbtrs-2027-mock-expansion-draft.html",
+   "date": "2027-01-02T04:02:57.000Z",
+   "teams": [],
+   "body": [
+    "Back in 2020, we put together a mock expansion draft project using the rules from the 1997 MLB expansion draft. The draft pitted Tim Dierkes’ Portland Lumberjacks against Connor Byrne’s Las Vegas Vipers. It was an entertaining exercise that produced some fun conversations during a slow time in the MLB calendar.",
+    "We’re running back the mock expansion draft this offseason. This time, we’re expanding the draft pool to include minor leaguers, which will result in a more realistic simulation. We’ve enlisted the help of 30 dedicated team representatives to compile the protected lists for each club. Those reps were kind enough to share their thought processes on which players they protected and those they left exposed. We’ll share those insights for each team ahead of the draft.",
+    "The rules for our draft are similar to the 1997 version used to create the Diamondbacks and Rays. Each existing MLB squad can protect 15 players from a pool that includes every player on the 40-man roster and Rule 5-eligible players that were not protected at the most recent November deadline. Players with 10-and-5 rights or no-trade clauses are automatically on the protected list. For the first round of the draft, one player will be taken from each of the 30 teams, giving the expansion clubs 15 players apiece. After the first round, the current clubs can protect three more players."
+   ],
+   "image": "https://cdn.mlbtraderumors.com/files/2026/01/TR.logo_.1600x400-1024x576.png",
+   "players": []
+  },
   {
    "title": "Astros Hire Roman Ocumarez As International Scouting Director",
    "link": "https://www.mlbtraderumors.com/2027/01/astros-hire-roman-ocumarez-as-international-scouting-director.html",
@@ -85,25 +98,12 @@
    "players": []
   },
   {
-   "title": "Introducing MLBTR’s 2027 Mock Expansion Draft",
-   "link": "https://www.mlbtraderumors.com/2027/01/introducing-mlbtrs-2027-mock-expansion-draft.html",
-   "date": "2027-01-01T20:57:57.000Z",
-   "teams": [],
-   "body": [
-    "Back in 2020, we put together a mock expansion draft project using the rules from the 1997 MLB expansion draft. The draft pitted Tim Dierkes’ Portland Lumberjacks against Connor Byrne’s Las Vegas Vipers. It was an entertaining exercise that produced some fun conversations during a slow time in the MLB calendar.",
-    "We’re running back the mock expansion draft this offseason. This time, we’re expanding the draft pool to include minor leaguers, which will result in a more realistic simulation. We’ve enlisted the help of 30 dedicated team representatives to compile the protected lists for each club. Those reps were kind enough to share their thought processes on which players they protected and those they left exposed. We’ll share those insights for each team ahead of the draft.",
-    "The rules for our draft are similar to the 1997 version used to create the Diamondbacks and Rays. Each existing MLB squad can protect 15 players from a pool that includes every player on the 40-man roster and Rule 5-eligible players that were not protected at the most recent November deadline. Players with 10-and-5 rights or no-trade clauses are automatically on the protected list. For the first round of the draft, one player will be taken from each of the 30 teams, giving the expansion clubs 15 players apiece. After the first round, the current clubs can protect three more players."
-   ],
-   "image": "https://cdn.mlbtraderumors.com/files/2026/01/TR.logo_.1600x400-1024x576.png",
-   "players": []
-  },
-  {
    "title": "Poll: Do You Like The Use Of Walk-Up Music For MLB Hitters?",
    "link": "https://www.mlbtraderumors.com/2027/01/poll-do-you-like-the-use-of-walk-up-music-for-mlb-hitters.html",
    "date": "2027-01-01T19:31:58.000Z",
    "teams": [],
    "body": [
-    "Do you like the use of walk-up music for MLB hitters? Yes No Vote Vote to see results Yes 71% (4,678) No 29% (1,922) Total votes: 6,600"
+    "Do you like the use of walk-up music for MLB hitters? Yes No Vote Vote to see results Yes 71% (4,703) No 29% (1,932) Total votes: 6,635"
    ],
    "image": "https://cdn.mlbtraderumors.com/files/2027/01/JordanDavis-1024x725.jpg",
    "players": []
